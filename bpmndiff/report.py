@@ -85,6 +85,18 @@ def _render_a_text(result: dict) -> str:
     lines.append(f"             {ref['stats']['nodes']} nodes, {ref['stats']['edges']} flows")
     lines.append(f" Variant   : {var['name']}  ({var['format']}, {_short(var['source'])})")
     lines.append(f"             {var['stats']['nodes']} nodes, {var['stats']['edges']} flows")
+    preprocessing = result.get("label_preprocessing")
+    if preprocessing:
+        low_confidence = sum(
+            decision.get("confidence") == "low"
+            for decision in preprocessing.get("decisions", [])
+        )
+        lines.append("")
+        lines.append(
+            f" Label preprocessing: {preprocessing.get('changed_labels', 0)} "
+            f"changed; {low_confidence} low-confidence suggestion(s) left unchanged "
+            f"({preprocessing.get('model', 'LLM')})"
+        )
     lines.append("")
     lines.append(
         " Alignment : "
@@ -273,6 +285,41 @@ def _render_a_markdown(result: dict) -> str:
         f"- Operations: `{fusion['operation_counts']}`",
         f"- Needs review: {fusion['needs_review']}",
     ]
+    preprocessing = result.get("label_preprocessing")
+    if preprocessing:
+        lines += [
+            "",
+            "## Label preprocessing",
+            "",
+            f"- Model: `{preprocessing.get('model', 'n/a')}`",
+            f"- Changed labels: {preprocessing.get('changed_labels', 0)}",
+        ]
+        changes = [
+            decision
+            for decision in preprocessing.get("decisions", [])
+            if decision.get("changed")
+        ]
+        if changes:
+            rows = [
+                [
+                    decision.get("side", ""),
+                    decision.get("element_kind", ""),
+                    decision.get("original_label", "").replace("|", "\\|"),
+                    decision.get("final_label", "").replace("|", "\\|"),
+                    decision.get("confidence", ""),
+                    " ".join(decision.get("reason", "").split()).replace("|", "\\|"),
+                ]
+                for decision in changes
+            ]
+            lines += [
+                "",
+                _md_table(
+                    ["Model", "Kind", "Original label", "Normalized label", "Confidence", "Reason"],
+                    rows,
+                ),
+            ]
+        else:
+            lines += ["", "_No labels were changed._"]
     return "\n".join(lines)
 
 

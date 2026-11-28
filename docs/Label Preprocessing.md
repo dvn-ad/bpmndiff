@@ -1,0 +1,17 @@
+# Predefined Renaming Guidelines (Label Preprocessing)
+
+Tabel berikut merupakan aturan standardisasi penamaan ulang (*renaming guidelines*) yang digunakan pada tahap *preprocessing* sebelum melakukan perbandingan (*process model comparison*) atau penggabungan model proses bisnis (*process model merging*).
+
+| Comparison Result | Renaming Guideline | Penjelasan & Contoh Penerapan |
+| :--- | :--- | :--- |
+| **Identity** | Preserve the original label | Pertahankan label asli jika kedua label sudah sama persis.<br>• *Contoh:* `"Verify Invoice"` & `"Verify Invoice"` $\rightarrow$ **`"Verify Invoice"`** |
+| **Inclusion** | Select the most complete and descriptive label | Pilih label yang paling lengkap dan deskriptif jika salah satu label mencakup makna label lainnya.<br>• *Contoh:* `"Check Order"` vs `"Check Customer Order Details"` $\rightarrow$ **`"Check Customer Order Details"`** |
+| **Abbreviation** | Replace the abbreviation with its expanded form | Ubah singkatan menjadi bentuk kepanjangannya.<br>• *Contoh:* `"Prep. Document"` $\rightarrow$ **`"Prepare Document"`** |
+| **Acronym** | Replace the acronym with its expanded form | Ubah akronim menjadi bentuk kepanjangannya.<br>• *Contoh:* `"Approve PO"` $\rightarrow$ **`"Approve Purchase Order"`** |
+| **Synonymy** | Select the preferred domain term | Pilih istilah standar yang paling disepakati dalam domain bisnis jika kedua label bersinonim.<br>• *Contoh:* `"Client"` vs `"Customer"` $\rightarrow$ **`"Customer"`** |
+| **Morphological variation** | Convert the label to its singular form | Ubah bentuk kata benda/kerja yang berbentuk jamak atau berimbuhan menjadi bentuk dasar/tunggal (*singular*).<br>• *Contoh:* `"Approve Invoices"` $\rightarrow$ **`"Approve Invoice"`** |
+| **Typographical variation** | Normalize formatting inconsistencies | Seragamkan inkonsistensi tanda baca atau format penulisan.<br>• *Contoh:* `"E-mail"` dan `"Email"` $\rightarrow$ **`"Email"`** |
+| **Typographical error** | Correct spelling mistakes | Perbaiki kesalahan ketik (*typo*).<br>• *Contoh:* `"Recieve Payment"` $\rightarrow$ **`"Receive Payment"`** |
+| **Paraphrase** | Select the most concise and semantically clear expression | Pilih kalimat yang paling ringkas dan paling jelas maknanya jika dua label menyampaikan maksud yang sama dengan struktur kalimat berbeda.<br>• *Contoh:* `"Make a verification of the user data"` vs `"Verify User Data"` $\rightarrow$ **`"Verify User Data"`** |
+| **Homonymy** | Generate two distinct labels that clearly disambiguate the meanings of the homonymous elements | Buat dua label baru yang berbeda untuk memperjelas makna jika dua aktivitas memakai kata yang sama tetapi memiliki arti berbeda di konteks masing-masing.<br>• *Contoh:* `"Process Application"` (lamaran kerja) & `"Process Application"` (pengajuan kredit) $\rightarrow$ **`"Process Job Application"`** dan **`"Process Credit Application"`** |
+| **Isolated element** | Preserve the original label if it is correct; otherwise, correct typographical or formatting errors | Untuk elemen yang hanya muncul di satu model (tidak memiliki pasangan di model lain), pertahankan label aslinya jika sudah benar; perbaiki jika terdapat *typo* atau kesalahan format.<br>• *Contoh:* `"Archve File"` $\rightarrow$ **`"Archive File"`** |

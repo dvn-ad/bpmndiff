@@ -1,0 +1,163 @@
+{
+  "schema_version": "change-v1",
+  "dataset": "bpmndiff-taxonomy-synthetic-v1",
+  "base_id": "56",
+  "variant": "k2_keep",
+  "k": 2,
+  "id_policy": "keep",
+  "fixtures": [
+    "boundary_event_scaffold"
+  ],
+  "mutations": [
+    {
+      "kind": "boundary_change",
+      "node_id": "Mut_Patient_Search_Deadline",
+      "before": {
+        "attached_to": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+        "cancel_activity": true
+      },
+      "after": {
+        "attached_to": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+        "cancel_activity": false
+      }
+    },
+    {
+      "kind": "move_lane",
+      "node_id": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+      "before": "FO",
+      "after": "System"
+    }
+  ],
+  "operations": [
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "BOUNDARY_CHANGE",
+        "legacy_type": "BOUNDARY_CHANGE",
+        "category": 1,
+        "category_name": "Steps (tasks and events)",
+        "element": "boundary_event",
+        "before": {
+          "id": "Mut_Patient_Search_Deadline",
+          "name": "Patient search deadline reached",
+          "kind": "boundary_event",
+          "task_type": "abstract",
+          "event_definition": "timer",
+          "marker": "none",
+          "lane": "FO",
+          "pool": "Search for patient data information"
+        },
+        "after": {
+          "id": "Mut_Patient_Search_Deadline",
+          "name": "Patient search deadline reached",
+          "kind": "boundary_event",
+          "task_type": "abstract",
+          "event_definition": "timer",
+          "marker": "none",
+          "lane": "FO",
+          "pool": "Search for patient data information"
+        },
+        "detail": "attached: \"Id_1164e919-3f27-4d09-9a69-2a33a2e98847\" -> \"Id_1164e919-3f27-4d09-9a69-2a33a2e98847\", interrupting: True -> False",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "attached: \"Id_1164e919-3f27-4d09-9a69-2a33a2e98847\" -> \"Id_1164e919-3f27-4d09-9a69-2a33a2e98847\", interrupting: True -> False",
+            "value": {
+              "before": {
+                "id": "Mut_Patient_Search_Deadline",
+                "name": "Patient search deadline reached",
+                "kind": "boundary_event",
+                "task_type": "abstract",
+                "event_definition": "timer",
+                "marker": "none",
+                "lane": "FO",
+                "pool": "Search for patient data information"
+              },
+              "after": {
+                "id": "Mut_Patient_Search_Deadline",
+                "name": "Patient search deadline reached",
+                "kind": "boundary_event",
+                "task_type": "abstract",
+                "event_definition": "timer",
+                "marker": "none",
+                "lane": "FO",
+                "pool": "Search for patient data information"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "MOVE_LANE",
+        "legacy_type": "CHANGE_SWIMLANE",
+        "category": 2,
+        "category_name": "Actors (lanes and pools)",
+        "element": "swimlane",
+        "before": {
+          "id": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+          "name": "Enters the patient's name",
+          "kind": "task",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "lane": "FO",
+          "pool": "Search for patient data information"
+        },
+        "after": {
+          "id": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+          "name": "Enters the patient's name",
+          "kind": "task",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "lane": "System",
+          "pool": "Search for patient data information"
+        },
+        "detail": "Enters the patient's name: \"FO\" -> \"System\"",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "Enters the patient's name: \"FO\" -> \"System\"",
+            "value": {
+              "before": {
+                "id": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+                "name": "Enters the patient's name",
+                "kind": "task",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "none",
+                "lane": "FO",
+                "pool": "Search for patient data information"
+              },
+              "after": {
+                "id": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+                "name": "Enters the patient's name",
+                "kind": "task",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "none",
+                "lane": "System",
+                "pool": "Search for patient data information"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

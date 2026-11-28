@@ -6,3 +6,4 @@ tasks/
 .agents/
 AGENTS.md
 .vscode/
+.env

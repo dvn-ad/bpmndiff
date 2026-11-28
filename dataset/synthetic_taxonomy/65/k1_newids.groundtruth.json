@@ -1,0 +1,83 @@
+{
+  "schema_version": "change-v1",
+  "dataset": "bpmndiff-taxonomy-synthetic-v1",
+  "base_id": "65",
+  "variant": "k1_newids",
+  "k": 1,
+  "id_policy": "newids",
+  "fixtures": [],
+  "mutations": [
+    {
+      "kind": "marker_change",
+      "node_id": "Id_082521f7-2373-493e-b116-ed46f8443646",
+      "marker": "loop"
+    }
+  ],
+  "operations": [
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "MARKER_CHANGE",
+        "legacy_type": "MARKER_CHANGE",
+        "category": 1,
+        "category_name": "Steps (tasks and events)",
+        "element": "node",
+        "before": {
+          "id": "Id_082521f7-2373-493e-b116-ed46f8443646",
+          "name": "Sreads the Registration database",
+          "kind": "task",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "lane": "System",
+          "pool": "Emergency room Triage"
+        },
+        "after": {
+          "id": "Id_7e0be10d6fca05d6",
+          "name": "Sreads the Registration database",
+          "kind": "task",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "loop",
+          "lane": "System",
+          "pool": "Emergency room Triage"
+        },
+        "detail": "marker: \"none\" -> \"loop\"",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "marker: \"none\" -> \"loop\"",
+            "value": {
+              "before": {
+                "id": "Id_082521f7-2373-493e-b116-ed46f8443646",
+                "name": "Sreads the Registration database",
+                "kind": "task",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "none",
+                "lane": "System",
+                "pool": "Emergency room Triage"
+              },
+              "after": {
+                "id": "Id_7e0be10d6fca05d6",
+                "name": "Sreads the Registration database",
+                "kind": "task",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "loop",
+                "lane": "System",
+                "pool": "Emergency room Triage"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

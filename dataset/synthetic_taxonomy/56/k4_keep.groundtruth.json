@@ -1,0 +1,775 @@
+{
+  "schema_version": "change-v1",
+  "dataset": "bpmndiff-taxonomy-synthetic-v1",
+  "base_id": "56",
+  "variant": "k4_keep",
+  "k": 4,
+  "id_policy": "keep",
+  "fixtures": [
+    "empty_lane_scaffold"
+  ],
+  "mutations": [
+    {
+      "kind": "delete_lane",
+      "lane_id": "Mut_Patient_Records_Lane",
+      "name": "Patient Records"
+    },
+    {
+      "kind": "parallelize",
+      "first_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+      "second_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+      "split_id": "Mut_Parallel_Split",
+      "join_id": "Mut_Parallel_Join",
+      "added_flows": [
+        "Mut_Parallel_Split_to_Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+        "Mut_Parallel_Split_to_Id_b95890b5-92e4-432a-b709-a96b40733427",
+        "Id_b95890b5-92e4-432a-b709-a96b40733427_to_Mut_Parallel_Join"
+      ]
+    },
+    {
+      "kind": "extract_subprocess",
+      "subprocess_id": "Mut_Subprocess",
+      "task_ids": [
+        "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+        "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598"
+      ]
+    },
+    {
+      "kind": "message_flow_change",
+      "flow_id": "Mut_Patient_Search_Message",
+      "source": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+      "target": "Id_929e6ad2-eab7-48ad-8b91-8b8399bddfae",
+      "name": "Patient search request"
+    }
+  ],
+  "operations": [
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_NODE",
+        "legacy_type": "INSERT",
+        "category": 1,
+        "category_name": "Steps (tasks and events)",
+        "element": "node",
+        "before": null,
+        "after": {
+          "id": "Mut_Parallel_Join",
+          "name": "Patient search complete",
+          "kind": "and",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "lane": "System",
+          "pool": "Search for patient data information"
+        },
+        "detail": "added and: Patient search complete",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "added and: Patient search complete",
+            "value": {
+              "before": null,
+              "after": {
+                "id": "Mut_Parallel_Join",
+                "name": "Patient search complete",
+                "kind": "and",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "none",
+                "lane": "System",
+                "pool": "Search for patient data information"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_NODE",
+        "legacy_type": "INSERT",
+        "category": 1,
+        "category_name": "Steps (tasks and events)",
+        "element": "node",
+        "before": null,
+        "after": {
+          "id": "Mut_Parallel_Split",
+          "name": "Start patient search",
+          "kind": "and",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "lane": "System",
+          "pool": "Search for patient data information"
+        },
+        "detail": "added and: Start patient search",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "added and: Start patient search",
+            "value": {
+              "before": null,
+              "after": {
+                "id": "Mut_Parallel_Split",
+                "name": "Start patient search",
+                "kind": "and",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "none",
+                "lane": "System",
+                "pool": "Search for patient data information"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_NODE",
+        "legacy_type": "INSERT",
+        "category": 1,
+        "category_name": "Steps (tasks and events)",
+        "element": "node",
+        "before": null,
+        "after": {
+          "id": "Mut_Subprocess",
+          "name": "Retrieve patient search results",
+          "kind": "subprocess",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "lane": "System",
+          "pool": "Search for patient data information"
+        },
+        "detail": "added subprocess: Retrieve patient search results",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "added subprocess: Retrieve patient search results",
+            "value": {
+              "before": null,
+              "after": {
+                "id": "Mut_Subprocess",
+                "name": "Retrieve patient search results",
+                "kind": "subprocess",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "none",
+                "lane": "System",
+                "pool": "Search for patient data information"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "DELETE_LANE",
+        "legacy_type": "DELETE_LANE",
+        "category": 2,
+        "category_name": "Actors (lanes and pools)",
+        "element": "swimlane",
+        "before": {
+          "name": "Patient Records"
+        },
+        "after": null,
+        "detail": "lane removed: \"Patient Records\"",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "lane removed: \"Patient Records\"",
+            "value": {
+              "before": {
+                "name": "Patient Records"
+              },
+              "after": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "DELETE_FLOW",
+        "legacy_type": "DELETE_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": {
+          "source": "<start event>",
+          "target": "Wants Search for patient data information",
+          "source_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+          "target_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+          "condition": "",
+          "is_default": false
+        },
+        "after": null,
+        "detail": "flow removed from \"<start event>\" to \"Wants Search for patient data information\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow removed from \"<start event>\" to \"Wants Search for patient data information\" (1x)",
+            "value": {
+              "before": {
+                "source": "<start event>",
+                "target": "Wants Search for patient data information",
+                "source_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+                "target_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+                "condition": "",
+                "is_default": false
+              },
+              "after": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "DELETE_FLOW",
+        "legacy_type": "DELETE_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": {
+          "source": "Displays the Search for patient data information form",
+          "target": "Enters the patient's name",
+          "source_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+          "target_id": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+          "condition": "",
+          "is_default": false
+        },
+        "after": null,
+        "detail": "flow removed from \"Displays the Search for patient data information form\" to \"Enters the patient's name\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow removed from \"Displays the Search for patient data information form\" to \"Enters the patient's name\" (1x)",
+            "value": {
+              "before": {
+                "source": "Displays the Search for patient data information form",
+                "target": "Enters the patient's name",
+                "source_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+                "target_id": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+                "condition": "",
+                "is_default": false
+              },
+              "after": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "DELETE_FLOW",
+        "legacy_type": "DELETE_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": {
+          "source": "Wants Search for patient data information",
+          "target": "Displays the Search for patient data information form",
+          "source_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+          "target_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+          "condition": "",
+          "is_default": false
+        },
+        "after": null,
+        "detail": "flow removed from \"Wants Search for patient data information\" to \"Displays the Search for patient data information form\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow removed from \"Wants Search for patient data information\" to \"Displays the Search for patient data information form\" (1x)",
+            "value": {
+              "before": {
+                "source": "Wants Search for patient data information",
+                "target": "Displays the Search for patient data information form",
+                "source_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+                "target_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+                "condition": "",
+                "is_default": false
+              },
+              "after": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_FLOW",
+        "legacy_type": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "<start event>",
+          "target": "Start patient search",
+          "source_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+          "target_id": "Mut_Parallel_Split",
+          "condition": "",
+          "is_default": false
+        },
+        "detail": "flow added from \"<start event>\" to \"Start patient search\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow added from \"<start event>\" to \"Start patient search\" (1x)",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "<start event>",
+                "target": "Start patient search",
+                "source_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+                "target_id": "Mut_Parallel_Split",
+                "condition": "",
+                "is_default": false
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_FLOW",
+        "legacy_type": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Displays the Search for patient data information form",
+          "target": "Patient search complete",
+          "source_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+          "target_id": "Mut_Parallel_Join",
+          "condition": "",
+          "is_default": false
+        },
+        "detail": "flow added from \"Displays the Search for patient data information form\" to \"Patient search complete\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow added from \"Displays the Search for patient data information form\" to \"Patient search complete\" (1x)",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "Displays the Search for patient data information form",
+                "target": "Patient search complete",
+                "source_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+                "target_id": "Mut_Parallel_Join",
+                "condition": "",
+                "is_default": false
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_FLOW",
+        "legacy_type": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Patient search complete",
+          "target": "Enters the patient's name",
+          "source_id": "Mut_Parallel_Join",
+          "target_id": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+          "condition": "",
+          "is_default": false
+        },
+        "detail": "flow added from \"Patient search complete\" to \"Enters the patient's name\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow added from \"Patient search complete\" to \"Enters the patient's name\" (1x)",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "Patient search complete",
+                "target": "Enters the patient's name",
+                "source_id": "Mut_Parallel_Join",
+                "target_id": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+                "condition": "",
+                "is_default": false
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_FLOW",
+        "legacy_type": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Start patient search",
+          "target": "Displays the Search for patient data information form",
+          "source_id": "Mut_Parallel_Split",
+          "target_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+          "condition": "",
+          "is_default": false
+        },
+        "detail": "flow added from \"Start patient search\" to \"Displays the Search for patient data information form\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow added from \"Start patient search\" to \"Displays the Search for patient data information form\" (1x)",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "Start patient search",
+                "target": "Displays the Search for patient data information form",
+                "source_id": "Mut_Parallel_Split",
+                "target_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+                "condition": "",
+                "is_default": false
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_FLOW",
+        "legacy_type": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Start patient search",
+          "target": "Wants Search for patient data information",
+          "source_id": "Mut_Parallel_Split",
+          "target_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+          "condition": "",
+          "is_default": false
+        },
+        "detail": "flow added from \"Start patient search\" to \"Wants Search for patient data information\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow added from \"Start patient search\" to \"Wants Search for patient data information\" (1x)",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "Start patient search",
+                "target": "Wants Search for patient data information",
+                "source_id": "Mut_Parallel_Split",
+                "target_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+                "condition": "",
+                "is_default": false
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_FLOW",
+        "legacy_type": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Wants Search for patient data information",
+          "target": "Patient search complete",
+          "source_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+          "target_id": "Mut_Parallel_Join",
+          "condition": "",
+          "is_default": false
+        },
+        "detail": "flow added from \"Wants Search for patient data information\" to \"Patient search complete\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow added from \"Wants Search for patient data information\" to \"Patient search complete\" (1x)",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "Wants Search for patient data information",
+                "target": "Patient search complete",
+                "source_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+                "target_id": "Mut_Parallel_Join",
+                "condition": "",
+                "is_default": false
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "PARALLELIZE",
+        "legacy_type": "PARALLELIZE",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "node",
+        "before": {
+          "nodes": [
+            "Wants Search for patient data information",
+            "Displays the Search for patient data information form"
+          ],
+          "node_ids": [
+            "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "Id_b95890b5-92e4-432a-b709-a96b40733427"
+          ]
+        },
+        "after": {
+          "nodes": [
+            "Wants Search for patient data information",
+            "Displays the Search for patient data information form"
+          ],
+          "node_ids": [
+            "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "Id_b95890b5-92e4-432a-b709-a96b40733427"
+          ]
+        },
+        "detail": "\"Wants Search for patient data information\" and \"Displays the Search for patient data information form\" parallelized",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "\"Wants Search for patient data information\" and \"Displays the Search for patient data information form\" parallelized",
+            "value": {
+              "before": {
+                "nodes": [
+                  "Wants Search for patient data information",
+                  "Displays the Search for patient data information form"
+                ],
+                "node_ids": [
+                  "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+                  "Id_b95890b5-92e4-432a-b709-a96b40733427"
+                ]
+              },
+              "after": {
+                "nodes": [
+                  "Wants Search for patient data information",
+                  "Displays the Search for patient data information form"
+                ],
+                "node_ids": [
+                  "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+                  "Id_b95890b5-92e4-432a-b709-a96b40733427"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "EXTRACT_SUBPROCESS",
+        "legacy_type": "EXTRACT_SUBPROCESS",
+        "category": 4,
+        "category_name": "Sub-process structure",
+        "element": "subprocess",
+        "before": {
+          "tasks": [
+            "Queries the Patient database,",
+            "Displays the query results to a table"
+          ],
+          "task_ids": [
+            "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+            "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598"
+          ]
+        },
+        "after": {
+          "subprocess": "Retrieve patient search results",
+          "subprocess_id": "Mut_Subprocess"
+        },
+        "detail": "elements ['Queries the Patient database,', 'Displays the query results to a table'] extracted into sub-process \"Retrieve patient search results\"",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "elements ['Queries the Patient database,', 'Displays the query results to a table'] extracted into sub-process \"Retrieve patient search results\"",
+            "value": {
+              "before": {
+                "tasks": [
+                  "Queries the Patient database,",
+                  "Displays the query results to a table"
+                ],
+                "task_ids": [
+                  "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+                  "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598"
+                ]
+              },
+              "after": {
+                "subprocess": "Retrieve patient search results",
+                "subprocess_id": "Mut_Subprocess"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "MESSAGE_FLOW_CHANGE",
+        "legacy_type": "MESSAGE_FLOW_CHANGE",
+        "category": 5,
+        "category_name": "Data and cross-pool communication",
+        "element": "message_flow",
+        "before": null,
+        "after": {
+          "source": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+          "target": "Id_929e6ad2-eab7-48ad-8b91-8b8399bddfae",
+          "name": "Patient search request"
+        },
+        "detail": "message flow added: \"Patient search request\"",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "message flow added: \"Patient search request\"",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+                "target": "Id_929e6ad2-eab7-48ad-8b91-8b8399bddfae",
+                "name": "Patient search request"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

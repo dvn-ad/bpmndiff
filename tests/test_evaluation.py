@@ -186,6 +186,11 @@ class EndToEndTests(unittest.TestCase):
             self.assertIn("## Metrics", markdown)
             self.assertIn("## Ground truth operations", markdown)
             self.assertIn("## Diff report", markdown)
+            ground_truth = markdown.split("## Ground truth operations", 1)[1].split(
+                "## Diff report", 1
+            )[0]
+            self.assertNotIn("Mut_", ground_truth)
+            self.assertNotIn("Taxonomy", ground_truth)
 
     def test_pair_report_index(self):
         index = json.loads(

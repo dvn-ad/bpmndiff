@@ -1,0 +1,93 @@
+{
+  "schema_version": "change-v1",
+  "dataset": "bpmndiff-taxonomy-synthetic-v1",
+  "base_id": "57",
+  "variant": "k2_newids",
+  "k": 2,
+  "id_policy": "newids",
+  "fixtures": [],
+  "mutations": [
+    {
+      "kind": "rename_lane",
+      "before": "FO",
+      "after": "Front Office"
+    },
+    {
+      "kind": "insert_lane",
+      "lane_id": "Mut_Room_Coordinator_Lane",
+      "name": "Room Coordinator"
+    }
+  ],
+  "operations": [
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_LANE",
+        "legacy_type": "INSERT_LANE",
+        "category": 2,
+        "category_name": "Actors (lanes and pools)",
+        "element": "swimlane",
+        "before": null,
+        "after": {
+          "name": "Room Coordinator"
+        },
+        "detail": "lane added: \"Room Coordinator\"",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "lane added: \"Room Coordinator\"",
+            "value": {
+              "before": null,
+              "after": {
+                "name": "Room Coordinator"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "RENAME_LANE",
+        "legacy_type": "RENAME_SWIMLANE",
+        "category": 2,
+        "category_name": "Actors (lanes and pools)",
+        "element": "swimlane",
+        "before": {
+          "name": "FO"
+        },
+        "after": {
+          "name": "Front Office"
+        },
+        "detail": "\"FO\" -> \"Front Office\"",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "\"FO\" -> \"Front Office\"",
+            "value": {
+              "before": {
+                "name": "FO"
+              },
+              "after": {
+                "name": "Front Office"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

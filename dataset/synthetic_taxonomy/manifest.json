@@ -1,0 +1,1318 @@
+{
+  "schema": "bpmndiff-taxonomy-synthetic-v1",
+  "seed": "bpmndiff-taxonomy",
+  "base_dataset": "dataset/BPMN Diagrams Dataset of Functional Requirements/Converted XPDL",
+  "taxonomy_operations": [
+    "BOUNDARY_CHANGE",
+    "DATA_CHANGE",
+    "DELETE_FLOW",
+    "DELETE_LANE",
+    "DELETE_NODE",
+    "EXTRACT_SUBPROCESS",
+    "FLOW_CONDITION_CHANGE",
+    "GATEWAY_TYPE_CHANGE",
+    "INLINE_SUBPROCESS",
+    "INSERT_FLOW",
+    "INSERT_LANE",
+    "INSERT_NODE",
+    "MARKER_CHANGE",
+    "MESSAGE_FLOW_CHANGE",
+    "MOVE_LANE",
+    "NODE_TYPE_CHANGE",
+    "PARALLELIZE",
+    "RENAME_LANE",
+    "RENAME_NODE",
+    "REORDER",
+    "SEQUENTIALIZE"
+  ],
+  "bases": [
+    {
+      "base_id": "56",
+      "source": "dataset/BPMN Diagrams Dataset of Functional Requirements/Converted XPDL/56.bpmn",
+      "reference": "56/reference.bpmn",
+      "reference_model": {
+        "name": "56.bpmn",
+        "nodes": 11,
+        "edges": 11,
+        "lanes": [
+          "FO",
+          "System"
+        ]
+      },
+      "variants": [
+        {
+          "variant": "k1_keep",
+          "k": 1,
+          "id_policy": "keep",
+          "reference": "56/reference_k1.bpmn",
+          "path": "56/k1_keep.bpmn",
+          "ground_truth": "56/k1_keep.groundtruth.json",
+          "fixtures": [],
+          "mutations": [
+            "insert_node"
+          ],
+          "node_map": {
+            "Id_92cb515c-ae81-4364-a587-772f1bcc50f5": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+            "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "Id_1164e919-3f27-4d09-9a69-2a33a2e98847": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+            "Id_b95890b5-92e4-432a-b709-a96b40733427": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+            "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49": "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+            "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598": "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598",
+            "Id_b210868a-cf5c-4157-b86e-b21d426d3851": "Id_b210868a-cf5c-4157-b86e-b21d426d3851",
+            "Id_ac3f7a9c-28e9-4a90-8928-edfd64206da8": "Id_ac3f7a9c-28e9-4a90-8928-edfd64206da8",
+            "Id_a7308178-06d5-4269-8dc8-3ff4655e05ad": "Id_a7308178-06d5-4269-8dc8-3ff4655e05ad",
+            "Id_ffd9beac-13dd-4c0f-9c58-f3f304cf90f3": "Id_ffd9beac-13dd-4c0f-9c58-f3f304cf90f3",
+            "Id_99e847f2-ec4a-4d8d-b149-59c7295b1b81": "Id_99e847f2-ec4a-4d8d-b149-59c7295b1b81"
+          },
+          "lane_map": {
+            "FO": "FO",
+            "System": "System"
+          },
+          "counts": {
+            "operations": 4,
+            "nodes": 12,
+            "edges": 12
+          }
+        },
+        {
+          "variant": "k1_newids",
+          "k": 1,
+          "id_policy": "newids",
+          "reference": "56/reference_k1.bpmn",
+          "path": "56/k1_newids.bpmn",
+          "ground_truth": "56/k1_newids.groundtruth.json",
+          "fixtures": [],
+          "mutations": [
+            "insert_node"
+          ],
+          "node_map": {
+            "Id_b9cc2b174373c7be": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+            "Id_1706b659cbee8e20": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "Id_ac33922144cf5570": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+            "Id_59ac57bac8bb44e4": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+            "Id_e4dd216ef5c94ebe": "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+            "Id_757d69f8ddce64e0": "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598",
+            "Id_c0251aa92aba63f7": "Id_b210868a-cf5c-4157-b86e-b21d426d3851",
+            "Id_73e612d37944a0a3": "Id_ac3f7a9c-28e9-4a90-8928-edfd64206da8",
+            "Id_517ada30df50a4d7": "Id_a7308178-06d5-4269-8dc8-3ff4655e05ad",
+            "Id_08f0c2211bda0bd5": "Id_ffd9beac-13dd-4c0f-9c58-f3f304cf90f3",
+            "Id_dcffc5dc12990bba": "Id_99e847f2-ec4a-4d8d-b149-59c7295b1b81"
+          },
+          "lane_map": {
+            "FO": "FO",
+            "System": "System"
+          },
+          "counts": {
+            "operations": 4,
+            "nodes": 12,
+            "edges": 12
+          }
+        },
+        {
+          "variant": "k2_keep",
+          "k": 2,
+          "id_policy": "keep",
+          "reference": "56/reference_k2.bpmn",
+          "path": "56/k2_keep.bpmn",
+          "ground_truth": "56/k2_keep.groundtruth.json",
+          "fixtures": [
+            "boundary_event_scaffold"
+          ],
+          "mutations": [
+            "boundary_change",
+            "move_lane"
+          ],
+          "node_map": {
+            "Id_92cb515c-ae81-4364-a587-772f1bcc50f5": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+            "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "Id_1164e919-3f27-4d09-9a69-2a33a2e98847": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+            "Id_b95890b5-92e4-432a-b709-a96b40733427": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+            "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49": "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+            "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598": "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598",
+            "Id_b210868a-cf5c-4157-b86e-b21d426d3851": "Id_b210868a-cf5c-4157-b86e-b21d426d3851",
+            "Id_ac3f7a9c-28e9-4a90-8928-edfd64206da8": "Id_ac3f7a9c-28e9-4a90-8928-edfd64206da8",
+            "Id_a7308178-06d5-4269-8dc8-3ff4655e05ad": "Id_a7308178-06d5-4269-8dc8-3ff4655e05ad",
+            "Id_ffd9beac-13dd-4c0f-9c58-f3f304cf90f3": "Id_ffd9beac-13dd-4c0f-9c58-f3f304cf90f3",
+            "Id_99e847f2-ec4a-4d8d-b149-59c7295b1b81": "Id_99e847f2-ec4a-4d8d-b149-59c7295b1b81",
+            "Mut_Patient_Search_Deadline": "Mut_Patient_Search_Deadline"
+          },
+          "lane_map": {
+            "FO": "FO",
+            "System": "System"
+          },
+          "counts": {
+            "operations": 2,
+            "nodes": 12,
+            "edges": 11
+          }
+        },
+        {
+          "variant": "k2_newids",
+          "k": 2,
+          "id_policy": "newids",
+          "reference": "56/reference_k2.bpmn",
+          "path": "56/k2_newids.bpmn",
+          "ground_truth": "56/k2_newids.groundtruth.json",
+          "fixtures": [
+            "boundary_event_scaffold"
+          ],
+          "mutations": [
+            "boundary_change",
+            "move_lane"
+          ],
+          "node_map": {
+            "Id_031ec539fd4f5605": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+            "Id_133ee148309a6261": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "Id_236097a2f127d42d": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+            "Id_7224e87dee0a185a": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+            "Id_eec07140ac9f4699": "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+            "Id_561052268acb1198": "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598",
+            "Id_8f2330faae98d663": "Id_b210868a-cf5c-4157-b86e-b21d426d3851",
+            "Id_c9e84ad5defb1690": "Id_ac3f7a9c-28e9-4a90-8928-edfd64206da8",
+            "Id_beaf696a98aaffc1": "Id_a7308178-06d5-4269-8dc8-3ff4655e05ad",
+            "Id_b44f209e069b8941": "Id_ffd9beac-13dd-4c0f-9c58-f3f304cf90f3",
+            "Id_d68dc3eeba367e28": "Id_99e847f2-ec4a-4d8d-b149-59c7295b1b81",
+            "Id_c19658c24681b696": "Mut_Patient_Search_Deadline"
+          },
+          "lane_map": {
+            "FO": "FO",
+            "System": "System"
+          },
+          "counts": {
+            "operations": 2,
+            "nodes": 12,
+            "edges": 11
+          }
+        },
+        {
+          "variant": "k4_keep",
+          "k": 4,
+          "id_policy": "keep",
+          "reference": "56/reference_k4.bpmn",
+          "path": "56/k4_keep.bpmn",
+          "ground_truth": "56/k4_keep.groundtruth.json",
+          "fixtures": [
+            "empty_lane_scaffold"
+          ],
+          "mutations": [
+            "delete_lane",
+            "parallelize",
+            "extract_subprocess",
+            "message_flow_change"
+          ],
+          "node_map": {
+            "Id_92cb515c-ae81-4364-a587-772f1bcc50f5": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+            "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "Id_1164e919-3f27-4d09-9a69-2a33a2e98847": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+            "Id_b95890b5-92e4-432a-b709-a96b40733427": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+            "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49": "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+            "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598": "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598",
+            "Id_b210868a-cf5c-4157-b86e-b21d426d3851": "Id_b210868a-cf5c-4157-b86e-b21d426d3851",
+            "Id_ac3f7a9c-28e9-4a90-8928-edfd64206da8": "Id_ac3f7a9c-28e9-4a90-8928-edfd64206da8",
+            "Id_a7308178-06d5-4269-8dc8-3ff4655e05ad": "Id_a7308178-06d5-4269-8dc8-3ff4655e05ad",
+            "Id_ffd9beac-13dd-4c0f-9c58-f3f304cf90f3": "Id_ffd9beac-13dd-4c0f-9c58-f3f304cf90f3",
+            "Id_99e847f2-ec4a-4d8d-b149-59c7295b1b81": "Id_99e847f2-ec4a-4d8d-b149-59c7295b1b81"
+          },
+          "lane_map": {
+            "FO": "FO",
+            "System": "System"
+          },
+          "counts": {
+            "operations": 16,
+            "nodes": 14,
+            "edges": 14
+          }
+        },
+        {
+          "variant": "k4_newids",
+          "k": 4,
+          "id_policy": "newids",
+          "reference": "56/reference_k4.bpmn",
+          "path": "56/k4_newids.bpmn",
+          "ground_truth": "56/k4_newids.groundtruth.json",
+          "fixtures": [
+            "empty_lane_scaffold"
+          ],
+          "mutations": [
+            "delete_lane",
+            "parallelize",
+            "extract_subprocess",
+            "message_flow_change"
+          ],
+          "node_map": {
+            "Id_64688f1be61a3652": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+            "Id_0e7aa526b09517fe": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "Id_d4a3179ca2c9d0f3": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+            "Id_ecb021fe3a31398d": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+            "Id_eb31ed39376e289e": "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+            "Id_de28b8971315af16": "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598",
+            "Id_4ca6bfa74ef11a2b": "Id_b210868a-cf5c-4157-b86e-b21d426d3851",
+            "Id_46a3b064c1d15ff1": "Id_ac3f7a9c-28e9-4a90-8928-edfd64206da8",
+            "Id_01a699ced486f83f": "Id_a7308178-06d5-4269-8dc8-3ff4655e05ad",
+            "Id_31bb1b225375c9db": "Id_ffd9beac-13dd-4c0f-9c58-f3f304cf90f3",
+            "Id_f5f294bcbcc4949c": "Id_99e847f2-ec4a-4d8d-b149-59c7295b1b81"
+          },
+          "lane_map": {
+            "FO": "FO",
+            "System": "System"
+          },
+          "counts": {
+            "operations": 16,
+            "nodes": 14,
+            "edges": 14
+          }
+        }
+      ]
+    },
+    {
+      "base_id": "57",
+      "source": "dataset/BPMN Diagrams Dataset of Functional Requirements/Converted XPDL/57.bpmn",
+      "reference": "57/reference.bpmn",
+      "reference_model": {
+        "name": "57.bpmn",
+        "nodes": 8,
+        "edges": 7,
+        "lanes": [
+          "FO",
+          "System"
+        ]
+      },
+      "variants": [
+        {
+          "variant": "k1_keep",
+          "k": 1,
+          "id_policy": "keep",
+          "reference": "57/reference_k1.bpmn",
+          "path": "57/k1_keep.bpmn",
+          "ground_truth": "57/k1_keep.groundtruth.json",
+          "fixtures": [],
+          "mutations": [
+            "delete_node"
+          ],
+          "node_map": {
+            "Id_92cb515c-ae81-4364-a587-772f1bcc50f5": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+            "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "Id_b95890b5-92e4-432a-b709-a96b40733427": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+            "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+            "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49": "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+            "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598": "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598",
+            "Id_b210868a-cf5c-4157-b86e-b21d426d3851": "Id_b210868a-cf5c-4157-b86e-b21d426d3851"
+          },
+          "lane_map": {
+            "FO": "FO",
+            "System": "System"
+          },
+          "counts": {
+            "operations": 2,
+            "nodes": 7,
+            "edges": 6
+          }
+        },
+        {
+          "variant": "k1_newids",
+          "k": 1,
+          "id_policy": "newids",
+          "reference": "57/reference_k1.bpmn",
+          "path": "57/k1_newids.bpmn",
+          "ground_truth": "57/k1_newids.groundtruth.json",
+          "fixtures": [],
+          "mutations": [
+            "delete_node"
+          ],
+          "node_map": {
+            "Id_31d46696d499ce67": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+            "Id_220940279a297c01": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "Id_da13fdc09fd474d0": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+            "Id_49e8ba40bac29c0c": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+            "Id_6be8fefc32e9d60b": "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+            "Id_676ba43f855551cd": "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598",
+            "Id_04ee6271ca62cde1": "Id_b210868a-cf5c-4157-b86e-b21d426d3851"
+          },
+          "lane_map": {
+            "FO": "FO",
+            "System": "System"
+          },
+          "counts": {
+            "operations": 2,
+            "nodes": 7,
+            "edges": 6
+          }
+        },
+        {
+          "variant": "k2_keep",
+          "k": 2,
+          "id_policy": "keep",
+          "reference": "57/reference_k2.bpmn",
+          "path": "57/k2_keep.bpmn",
+          "ground_truth": "57/k2_keep.groundtruth.json",
+          "fixtures": [],
+          "mutations": [
+            "rename_lane",
+            "insert_lane"
+          ],
+          "node_map": {
+            "Id_92cb515c-ae81-4364-a587-772f1bcc50f5": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+            "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "Id_1164e919-3f27-4d09-9a69-2a33a2e98847": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+            "Id_b95890b5-92e4-432a-b709-a96b40733427": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+            "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+            "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49": "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+            "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598": "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598",
+            "Id_b210868a-cf5c-4157-b86e-b21d426d3851": "Id_b210868a-cf5c-4157-b86e-b21d426d3851"
+          },
+          "lane_map": {
+            "System": "System",
+            "Front Office": "FO"
+          },
+          "counts": {
+            "operations": 2,
+            "nodes": 8,
+            "edges": 7
+          }
+        },
+        {
+          "variant": "k2_newids",
+          "k": 2,
+          "id_policy": "newids",
+          "reference": "57/reference_k2.bpmn",
+          "path": "57/k2_newids.bpmn",
+          "ground_truth": "57/k2_newids.groundtruth.json",
+          "fixtures": [],
+          "mutations": [
+            "rename_lane",
+            "insert_lane"
+          ],
+          "node_map": {
+            "Id_ff72a58319b8d105": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+            "Id_a10e84da7a67904a": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "Id_4845dca3d4d53c1f": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+            "Id_db8fb6d9f7f9c76b": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+            "Id_4fe17d801bcb2b5b": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+            "Id_3db148d9218f1bf5": "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+            "Id_54946f2377a84dcb": "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598",
+            "Id_ed5995a55f158883": "Id_b210868a-cf5c-4157-b86e-b21d426d3851"
+          },
+          "lane_map": {
+            "System": "System",
+            "Front Office": "FO"
+          },
+          "counts": {
+            "operations": 2,
+            "nodes": 8,
+            "edges": 7
+          }
+        },
+        {
+          "variant": "k4_keep",
+          "k": 4,
+          "id_policy": "keep",
+          "reference": "57/reference_k4.bpmn",
+          "path": "57/k4_keep.bpmn",
+          "ground_truth": "57/k4_keep.groundtruth.json",
+          "fixtures": [
+            "parallel_scaffold",
+            "subprocess_scaffold"
+          ],
+          "mutations": [
+            "sequentialize",
+            "inline_subprocess",
+            "insert_node",
+            "data_change"
+          ],
+          "node_map": {
+            "Id_92cb515c-ae81-4364-a587-772f1bcc50f5": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+            "Id_1164e919-3f27-4d09-9a69-2a33a2e98847": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+            "Id_b95890b5-92e4-432a-b709-a96b40733427": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+            "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49": "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+            "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598": "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598",
+            "Id_b210868a-cf5c-4157-b86e-b21d426d3851": "Id_b210868a-cf5c-4157-b86e-b21d426d3851",
+            "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+          },
+          "lane_map": {
+            "FO": "FO",
+            "System": "System"
+          },
+          "counts": {
+            "operations": 13,
+            "nodes": 9,
+            "edges": 8
+          }
+        },
+        {
+          "variant": "k4_newids",
+          "k": 4,
+          "id_policy": "newids",
+          "reference": "57/reference_k4.bpmn",
+          "path": "57/k4_newids.bpmn",
+          "ground_truth": "57/k4_newids.groundtruth.json",
+          "fixtures": [
+            "parallel_scaffold",
+            "subprocess_scaffold"
+          ],
+          "mutations": [
+            "sequentialize",
+            "inline_subprocess",
+            "insert_node",
+            "data_change"
+          ],
+          "node_map": {
+            "Id_16727a9a68df34b7": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+            "Id_92c975f141bb2fd4": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+            "Id_d7d13da0d3e0d7d6": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+            "Id_fb277e08fd503aef": "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+            "Id_3b061f12594c41f6": "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598",
+            "Id_76691dd46b99d8f7": "Id_b210868a-cf5c-4157-b86e-b21d426d3851",
+            "Id_6091b7f1f603c290": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "Id_2f01bfe3e2587d4d": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+          },
+          "lane_map": {
+            "FO": "FO",
+            "System": "System"
+          },
+          "counts": {
+            "operations": 13,
+            "nodes": 9,
+            "edges": 8
+          }
+        }
+      ]
+    },
+    {
+      "base_id": "58",
+      "source": "dataset/BPMN Diagrams Dataset of Functional Requirements/Converted XPDL/58.bpmn",
+      "reference": "58/reference.bpmn",
+      "reference_model": {
+        "name": "58.bpmn",
+        "nodes": 23,
+        "edges": 24,
+        "lanes": [
+          "Cashier",
+          "System"
+        ]
+      },
+      "variants": [
+        {
+          "variant": "k1_keep",
+          "k": 1,
+          "id_policy": "keep",
+          "reference": "58/reference_k1.bpmn",
+          "path": "58/k1_keep.bpmn",
+          "ground_truth": "58/k1_keep.groundtruth.json",
+          "fixtures": [],
+          "mutations": [
+            "rename_node"
+          ],
+          "node_map": {
+            "Id_92cb515c-ae81-4364-a587-772f1bcc50f5": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+            "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+            "Id_b210868a-cf5c-4157-b86e-b21d426d3851": "Id_b210868a-cf5c-4157-b86e-b21d426d3851",
+            "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+            "Id_e024b86e-10e6-46f3-891a-4cf17601323b": "Id_e024b86e-10e6-46f3-891a-4cf17601323b",
+            "Id_259b95ad-426d-4d16-8f7b-6371212aaf57": "Id_259b95ad-426d-4d16-8f7b-6371212aaf57",
+            "Id_c9ee3cd8-78da-417a-9cf9-0edac7cbbf33": "Id_c9ee3cd8-78da-417a-9cf9-0edac7cbbf33",
+            "Id_6bc7314b-ee04-4f16-af27-1f79dcebf3d1": "Id_6bc7314b-ee04-4f16-af27-1f79dcebf3d1",
+            "Id_2235724b-6ca2-46d2-95a0-ab88837d316f": "Id_2235724b-6ca2-46d2-95a0-ab88837d316f",
+            "Id_05603d03-8106-47d8-a069-8e37915278b5": "Id_05603d03-8106-47d8-a069-8e37915278b5",
+            "Id_467aec19-4802-4dfb-959a-96d262adf979": "Id_467aec19-4802-4dfb-959a-96d262adf979",
+            "Id_883fd3b8-cdea-4fa5-bf5a-c8924b712021": "Id_883fd3b8-cdea-4fa5-bf5a-c8924b712021",
+            "Id_b8597b55-b0fd-4a78-8049-693d8d2203c7": "Id_b8597b55-b0fd-4a78-8049-693d8d2203c7",
+            "Id_eb1c9f06-7a54-4aff-91bb-e0594c6b655a": "Id_eb1c9f06-7a54-4aff-91bb-e0594c6b655a",
+            "Id_65aaccf1-8026-4183-bb2c-7a5746f87b67": "Id_65aaccf1-8026-4183-bb2c-7a5746f87b67",
+            "Id_5a51b47a-2646-4727-bfe8-11cb6cf8135a": "Id_5a51b47a-2646-4727-bfe8-11cb6cf8135a",
+            "Id_9cecd4c0-b94d-457c-99d3-52cc97ee020f": "Id_9cecd4c0-b94d-457c-99d3-52cc97ee020f",
+            "Id_5347b8df-2a52-44ed-9503-4f9b9d6a5243": "Id_5347b8df-2a52-44ed-9503-4f9b9d6a5243",
+            "Id_89298069-ad05-4a3d-983b-b4c085ac8852": "Id_89298069-ad05-4a3d-983b-b4c085ac8852",
+            "Id_e06571e0-a23d-405d-9bde-427856a91d60": "Id_e06571e0-a23d-405d-9bde-427856a91d60",
+            "Id_691d30ec-9bd8-420f-afc5-26b933f76c01": "Id_691d30ec-9bd8-420f-afc5-26b933f76c01",
+            "Id_ee3de915-745e-439b-bb67-c19333dfb907": "Id_ee3de915-745e-439b-bb67-c19333dfb907"
+          },
+          "lane_map": {
+            "Cashier": "Cashier",
+            "System": "System"
+          },
+          "counts": {
+            "operations": 1,
+            "nodes": 23,
+            "edges": 24
+          }
+        },
+        {
+          "variant": "k1_newids",
+          "k": 1,
+          "id_policy": "newids",
+          "reference": "58/reference_k1.bpmn",
+          "path": "58/k1_newids.bpmn",
+          "ground_truth": "58/k1_newids.groundtruth.json",
+          "fixtures": [],
+          "mutations": [
+            "rename_node"
+          ],
+          "node_map": {
+            "Id_f9a89a0713d7b732": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+            "Id_7669013ee32ae2b1": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "Id_cb6b8bd3a87997b2": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+            "Id_7552745a25719fcc": "Id_b210868a-cf5c-4157-b86e-b21d426d3851",
+            "Id_7ad3f447a978ff0b": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+            "Id_e7a5c64f4abf801d": "Id_e024b86e-10e6-46f3-891a-4cf17601323b",
+            "Id_c27c6d97bb46dff1": "Id_259b95ad-426d-4d16-8f7b-6371212aaf57",
+            "Id_26dbb11136042add": "Id_c9ee3cd8-78da-417a-9cf9-0edac7cbbf33",
+            "Id_50efc6cf52f16287": "Id_6bc7314b-ee04-4f16-af27-1f79dcebf3d1",
+            "Id_4fa34c80082be0f4": "Id_2235724b-6ca2-46d2-95a0-ab88837d316f",
+            "Id_f7bef457e2c9171d": "Id_05603d03-8106-47d8-a069-8e37915278b5",
+            "Id_5469f4c53fd2d331": "Id_467aec19-4802-4dfb-959a-96d262adf979",
+            "Id_8dc7d524582e3501": "Id_883fd3b8-cdea-4fa5-bf5a-c8924b712021",
+            "Id_25ca2b35af3b1ff8": "Id_b8597b55-b0fd-4a78-8049-693d8d2203c7",
+            "Id_6bc32cf27c4d231b": "Id_eb1c9f06-7a54-4aff-91bb-e0594c6b655a",
+            "Id_95cc240d43672d23": "Id_65aaccf1-8026-4183-bb2c-7a5746f87b67",
+            "Id_8ead0ebd9b4a2881": "Id_5a51b47a-2646-4727-bfe8-11cb6cf8135a",
+            "Id_17ee870a891ebdcc": "Id_9cecd4c0-b94d-457c-99d3-52cc97ee020f",
+            "Id_e9219723ca17d44e": "Id_5347b8df-2a52-44ed-9503-4f9b9d6a5243",
+            "Id_1e01992de8889e5e": "Id_89298069-ad05-4a3d-983b-b4c085ac8852",
+            "Id_60714a757fd38bc1": "Id_e06571e0-a23d-405d-9bde-427856a91d60",
+            "Id_341edadde0210b06": "Id_691d30ec-9bd8-420f-afc5-26b933f76c01",
+            "Id_395d865abed985d9": "Id_ee3de915-745e-439b-bb67-c19333dfb907"
+          },
+          "lane_map": {
+            "Cashier": "Cashier",
+            "System": "System"
+          },
+          "counts": {
+            "operations": 1,
+            "nodes": 23,
+            "edges": 24
+          }
+        },
+        {
+          "variant": "k2_keep",
+          "k": 2,
+          "id_policy": "keep",
+          "reference": "58/reference_k2.bpmn",
+          "path": "58/k2_keep.bpmn",
+          "ground_truth": "58/k2_keep.groundtruth.json",
+          "fixtures": [],
+          "mutations": [
+            "rename_node",
+            "flow_condition_change"
+          ],
+          "node_map": {
+            "Id_92cb515c-ae81-4364-a587-772f1bcc50f5": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+            "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+            "Id_b210868a-cf5c-4157-b86e-b21d426d3851": "Id_b210868a-cf5c-4157-b86e-b21d426d3851",
+            "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+            "Id_e024b86e-10e6-46f3-891a-4cf17601323b": "Id_e024b86e-10e6-46f3-891a-4cf17601323b",
+            "Id_259b95ad-426d-4d16-8f7b-6371212aaf57": "Id_259b95ad-426d-4d16-8f7b-6371212aaf57",
+            "Id_c9ee3cd8-78da-417a-9cf9-0edac7cbbf33": "Id_c9ee3cd8-78da-417a-9cf9-0edac7cbbf33",
+            "Id_6bc7314b-ee04-4f16-af27-1f79dcebf3d1": "Id_6bc7314b-ee04-4f16-af27-1f79dcebf3d1",
+            "Id_2235724b-6ca2-46d2-95a0-ab88837d316f": "Id_2235724b-6ca2-46d2-95a0-ab88837d316f",
+            "Id_05603d03-8106-47d8-a069-8e37915278b5": "Id_05603d03-8106-47d8-a069-8e37915278b5",
+            "Id_467aec19-4802-4dfb-959a-96d262adf979": "Id_467aec19-4802-4dfb-959a-96d262adf979",
+            "Id_883fd3b8-cdea-4fa5-bf5a-c8924b712021": "Id_883fd3b8-cdea-4fa5-bf5a-c8924b712021",
+            "Id_b8597b55-b0fd-4a78-8049-693d8d2203c7": "Id_b8597b55-b0fd-4a78-8049-693d8d2203c7",
+            "Id_eb1c9f06-7a54-4aff-91bb-e0594c6b655a": "Id_eb1c9f06-7a54-4aff-91bb-e0594c6b655a",
+            "Id_65aaccf1-8026-4183-bb2c-7a5746f87b67": "Id_65aaccf1-8026-4183-bb2c-7a5746f87b67",
+            "Id_5a51b47a-2646-4727-bfe8-11cb6cf8135a": "Id_5a51b47a-2646-4727-bfe8-11cb6cf8135a",
+            "Id_9cecd4c0-b94d-457c-99d3-52cc97ee020f": "Id_9cecd4c0-b94d-457c-99d3-52cc97ee020f",
+            "Id_5347b8df-2a52-44ed-9503-4f9b9d6a5243": "Id_5347b8df-2a52-44ed-9503-4f9b9d6a5243",
+            "Id_89298069-ad05-4a3d-983b-b4c085ac8852": "Id_89298069-ad05-4a3d-983b-b4c085ac8852",
+            "Id_e06571e0-a23d-405d-9bde-427856a91d60": "Id_e06571e0-a23d-405d-9bde-427856a91d60",
+            "Id_691d30ec-9bd8-420f-afc5-26b933f76c01": "Id_691d30ec-9bd8-420f-afc5-26b933f76c01",
+            "Id_ee3de915-745e-439b-bb67-c19333dfb907": "Id_ee3de915-745e-439b-bb67-c19333dfb907"
+          },
+          "lane_map": {
+            "Cashier": "Cashier",
+            "System": "System"
+          },
+          "counts": {
+            "operations": 2,
+            "nodes": 23,
+            "edges": 24
+          }
+        },
+        {
+          "variant": "k2_newids",
+          "k": 2,
+          "id_policy": "newids",
+          "reference": "58/reference_k2.bpmn",
+          "path": "58/k2_newids.bpmn",
+          "ground_truth": "58/k2_newids.groundtruth.json",
+          "fixtures": [],
+          "mutations": [
+            "rename_node",
+            "flow_condition_change"
+          ],
+          "node_map": {
+            "Id_dfb68e13dc591291": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+            "Id_1fa3cd45b01009f2": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "Id_417dae23c366d937": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+            "Id_f170d7580f3c3a65": "Id_b210868a-cf5c-4157-b86e-b21d426d3851",
+            "Id_24efb8804e10afe7": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+            "Id_deeeb5c2db3ff14f": "Id_e024b86e-10e6-46f3-891a-4cf17601323b",
+            "Id_017bd36405f76633": "Id_259b95ad-426d-4d16-8f7b-6371212aaf57",
+            "Id_28dba7f4eb5dd6f9": "Id_c9ee3cd8-78da-417a-9cf9-0edac7cbbf33",
+            "Id_0a04c0281f36e7a1": "Id_6bc7314b-ee04-4f16-af27-1f79dcebf3d1",
+            "Id_3ca406ca81944386": "Id_2235724b-6ca2-46d2-95a0-ab88837d316f",
+            "Id_f552d1596e6c5d38": "Id_05603d03-8106-47d8-a069-8e37915278b5",
+            "Id_fb5ed8dd0e8c48a2": "Id_467aec19-4802-4dfb-959a-96d262adf979",
+            "Id_e7c8f90bb2c866f8": "Id_883fd3b8-cdea-4fa5-bf5a-c8924b712021",
+            "Id_34e46e541d5852d8": "Id_b8597b55-b0fd-4a78-8049-693d8d2203c7",
+            "Id_5d934ec52afcd310": "Id_eb1c9f06-7a54-4aff-91bb-e0594c6b655a",
+            "Id_1144bedc7529015f": "Id_65aaccf1-8026-4183-bb2c-7a5746f87b67",
+            "Id_182f39a09acf6c36": "Id_5a51b47a-2646-4727-bfe8-11cb6cf8135a",
+            "Id_df1bb63a9619fcbd": "Id_9cecd4c0-b94d-457c-99d3-52cc97ee020f",
+            "Id_5d6088ba1da36557": "Id_5347b8df-2a52-44ed-9503-4f9b9d6a5243",
+            "Id_926c3caf94be0dbf": "Id_89298069-ad05-4a3d-983b-b4c085ac8852",
+            "Id_e86e1639c10e4cb4": "Id_e06571e0-a23d-405d-9bde-427856a91d60",
+            "Id_5e3681b9a42c299f": "Id_691d30ec-9bd8-420f-afc5-26b933f76c01",
+            "Id_cb09f34b745c58c4": "Id_ee3de915-745e-439b-bb67-c19333dfb907"
+          },
+          "lane_map": {
+            "Cashier": "Cashier",
+            "System": "System"
+          },
+          "counts": {
+            "operations": 2,
+            "nodes": 23,
+            "edges": 24
+          }
+        },
+        {
+          "variant": "k4_keep",
+          "k": 4,
+          "id_policy": "keep",
+          "reference": "58/reference_k4.bpmn",
+          "path": "58/k4_keep.bpmn",
+          "ground_truth": "58/k4_keep.groundtruth.json",
+          "fixtures": [],
+          "mutations": [
+            "move_lane",
+            "rename_node",
+            "flow_condition_change",
+            "delete_node"
+          ],
+          "node_map": {
+            "Id_92cb515c-ae81-4364-a587-772f1bcc50f5": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+            "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+            "Id_b210868a-cf5c-4157-b86e-b21d426d3851": "Id_b210868a-cf5c-4157-b86e-b21d426d3851",
+            "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+            "Id_e024b86e-10e6-46f3-891a-4cf17601323b": "Id_e024b86e-10e6-46f3-891a-4cf17601323b",
+            "Id_c9ee3cd8-78da-417a-9cf9-0edac7cbbf33": "Id_c9ee3cd8-78da-417a-9cf9-0edac7cbbf33",
+            "Id_6bc7314b-ee04-4f16-af27-1f79dcebf3d1": "Id_6bc7314b-ee04-4f16-af27-1f79dcebf3d1",
+            "Id_2235724b-6ca2-46d2-95a0-ab88837d316f": "Id_2235724b-6ca2-46d2-95a0-ab88837d316f",
+            "Id_05603d03-8106-47d8-a069-8e37915278b5": "Id_05603d03-8106-47d8-a069-8e37915278b5",
+            "Id_467aec19-4802-4dfb-959a-96d262adf979": "Id_467aec19-4802-4dfb-959a-96d262adf979",
+            "Id_883fd3b8-cdea-4fa5-bf5a-c8924b712021": "Id_883fd3b8-cdea-4fa5-bf5a-c8924b712021",
+            "Id_b8597b55-b0fd-4a78-8049-693d8d2203c7": "Id_b8597b55-b0fd-4a78-8049-693d8d2203c7",
+            "Id_eb1c9f06-7a54-4aff-91bb-e0594c6b655a": "Id_eb1c9f06-7a54-4aff-91bb-e0594c6b655a",
+            "Id_65aaccf1-8026-4183-bb2c-7a5746f87b67": "Id_65aaccf1-8026-4183-bb2c-7a5746f87b67",
+            "Id_5a51b47a-2646-4727-bfe8-11cb6cf8135a": "Id_5a51b47a-2646-4727-bfe8-11cb6cf8135a",
+            "Id_9cecd4c0-b94d-457c-99d3-52cc97ee020f": "Id_9cecd4c0-b94d-457c-99d3-52cc97ee020f",
+            "Id_5347b8df-2a52-44ed-9503-4f9b9d6a5243": "Id_5347b8df-2a52-44ed-9503-4f9b9d6a5243",
+            "Id_89298069-ad05-4a3d-983b-b4c085ac8852": "Id_89298069-ad05-4a3d-983b-b4c085ac8852",
+            "Id_e06571e0-a23d-405d-9bde-427856a91d60": "Id_e06571e0-a23d-405d-9bde-427856a91d60",
+            "Id_691d30ec-9bd8-420f-afc5-26b933f76c01": "Id_691d30ec-9bd8-420f-afc5-26b933f76c01",
+            "Id_ee3de915-745e-439b-bb67-c19333dfb907": "Id_ee3de915-745e-439b-bb67-c19333dfb907"
+          },
+          "lane_map": {
+            "Cashier": "Cashier",
+            "System": "System"
+          },
+          "counts": {
+            "operations": 5,
+            "nodes": 22,
+            "edges": 23
+          }
+        },
+        {
+          "variant": "k4_newids",
+          "k": 4,
+          "id_policy": "newids",
+          "reference": "58/reference_k4.bpmn",
+          "path": "58/k4_newids.bpmn",
+          "ground_truth": "58/k4_newids.groundtruth.json",
+          "fixtures": [],
+          "mutations": [
+            "move_lane",
+            "rename_node",
+            "flow_condition_change",
+            "delete_node"
+          ],
+          "node_map": {
+            "Id_5808eb9d2ca1aecd": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+            "Id_41ea732b70269140": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "Id_afb8a55ab5d1d570": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+            "Id_6dc9ed38f881128b": "Id_b210868a-cf5c-4157-b86e-b21d426d3851",
+            "Id_cf86ec4e2b47929d": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+            "Id_75e4572495089f3d": "Id_e024b86e-10e6-46f3-891a-4cf17601323b",
+            "Id_9208b6617ddc01b4": "Id_c9ee3cd8-78da-417a-9cf9-0edac7cbbf33",
+            "Id_52d9f6f841b92f1d": "Id_6bc7314b-ee04-4f16-af27-1f79dcebf3d1",
+            "Id_f7499dbcc9931994": "Id_2235724b-6ca2-46d2-95a0-ab88837d316f",
+            "Id_edfe7bcd57952f2a": "Id_05603d03-8106-47d8-a069-8e37915278b5",
+            "Id_8eafa80be592dd67": "Id_467aec19-4802-4dfb-959a-96d262adf979",
+            "Id_ba27afb758bb4650": "Id_883fd3b8-cdea-4fa5-bf5a-c8924b712021",
+            "Id_5a1dce55d965d934": "Id_b8597b55-b0fd-4a78-8049-693d8d2203c7",
+            "Id_93dd4b6b7430cc2a": "Id_eb1c9f06-7a54-4aff-91bb-e0594c6b655a",
+            "Id_c233fcf941423aef": "Id_65aaccf1-8026-4183-bb2c-7a5746f87b67",
+            "Id_b533d3152840770a": "Id_5a51b47a-2646-4727-bfe8-11cb6cf8135a",
+            "Id_814874a8fe2330df": "Id_9cecd4c0-b94d-457c-99d3-52cc97ee020f",
+            "Id_4beae3b7697601da": "Id_5347b8df-2a52-44ed-9503-4f9b9d6a5243",
+            "Id_0e2c1001ae0d62a8": "Id_89298069-ad05-4a3d-983b-b4c085ac8852",
+            "Id_341e31c194690801": "Id_e06571e0-a23d-405d-9bde-427856a91d60",
+            "Id_e471b64c315be574": "Id_691d30ec-9bd8-420f-afc5-26b933f76c01",
+            "Id_939841070adc33e1": "Id_ee3de915-745e-439b-bb67-c19333dfb907"
+          },
+          "lane_map": {
+            "Cashier": "Cashier",
+            "System": "System"
+          },
+          "counts": {
+            "operations": 5,
+            "nodes": 22,
+            "edges": 23
+          }
+        }
+      ]
+    },
+    {
+      "base_id": "63",
+      "source": "dataset/BPMN Diagrams Dataset of Functional Requirements/Converted XPDL/63.bpmn",
+      "reference": "63/reference.bpmn",
+      "reference_model": {
+        "name": "63.bpmn",
+        "nodes": 13,
+        "edges": 13,
+        "lanes": [
+          "ED",
+          "System"
+        ]
+      },
+      "variants": [
+        {
+          "variant": "k1_keep",
+          "k": 1,
+          "id_policy": "keep",
+          "reference": "63/reference_k1.bpmn",
+          "path": "63/k1_keep.bpmn",
+          "ground_truth": "63/k1_keep.groundtruth.json",
+          "fixtures": [],
+          "mutations": [
+            "node_type_change"
+          ],
+          "node_map": {
+            "Id_92cb515c-ae81-4364-a587-772f1bcc50f5": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+            "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "Id_b95890b5-92e4-432a-b709-a96b40733427": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+            "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+            "Id_b210868a-cf5c-4157-b86e-b21d426d3851": "Id_b210868a-cf5c-4157-b86e-b21d426d3851",
+            "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+            "Id_082521f7-2373-493e-b116-ed46f8443646": "Id_082521f7-2373-493e-b116-ed46f8443646",
+            "Id_d7a120da-02a8-4de0-b984-e63dd5cda792": "Id_d7a120da-02a8-4de0-b984-e63dd5cda792",
+            "Id_e024b86e-10e6-46f3-891a-4cf17601323b": "Id_e024b86e-10e6-46f3-891a-4cf17601323b",
+            "Id_259b95ad-426d-4d16-8f7b-6371212aaf57": "Id_259b95ad-426d-4d16-8f7b-6371212aaf57",
+            "Id_ccb484c1-0a50-4c27-be4e-ac809400520e": "Id_ccb484c1-0a50-4c27-be4e-ac809400520e",
+            "Id_7a3f28d2-8c48-4551-9672-ee6753bda510": "Id_7a3f28d2-8c48-4551-9672-ee6753bda510",
+            "Id_e5fb9f12-f98a-4a68-8087-c5d428355b13": "Id_e5fb9f12-f98a-4a68-8087-c5d428355b13"
+          },
+          "lane_map": {
+            "ED": "ED",
+            "System": "System"
+          },
+          "counts": {
+            "operations": 1,
+            "nodes": 13,
+            "edges": 13
+          }
+        },
+        {
+          "variant": "k1_newids",
+          "k": 1,
+          "id_policy": "newids",
+          "reference": "63/reference_k1.bpmn",
+          "path": "63/k1_newids.bpmn",
+          "ground_truth": "63/k1_newids.groundtruth.json",
+          "fixtures": [],
+          "mutations": [
+            "node_type_change"
+          ],
+          "node_map": {
+            "Id_65730290b2430ceb": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+            "Id_b71b72ad0ab1fc14": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "Id_3228e8f4af5f9c37": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+            "Id_c3042d99ccd94101": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+            "Id_630b9e6c48aea649": "Id_b210868a-cf5c-4157-b86e-b21d426d3851",
+            "Id_3c9ce03ef2283d5b": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+            "Id_9a5ba5da9fc3cef7": "Id_082521f7-2373-493e-b116-ed46f8443646",
+            "Id_118a36c3e7f8e7f6": "Id_d7a120da-02a8-4de0-b984-e63dd5cda792",
+            "Id_b94dd7d86c74bbf5": "Id_e024b86e-10e6-46f3-891a-4cf17601323b",
+            "Id_b694691032470250": "Id_259b95ad-426d-4d16-8f7b-6371212aaf57",
+            "Id_dbef881c6cfa76ed": "Id_ccb484c1-0a50-4c27-be4e-ac809400520e",
+            "Id_ac56264b0805395c": "Id_7a3f28d2-8c48-4551-9672-ee6753bda510",
+            "Id_75e6e02870cbccf7": "Id_e5fb9f12-f98a-4a68-8087-c5d428355b13"
+          },
+          "lane_map": {
+            "ED": "ED",
+            "System": "System"
+          },
+          "counts": {
+            "operations": 1,
+            "nodes": 13,
+            "edges": 13
+          }
+        },
+        {
+          "variant": "k2_keep",
+          "k": 2,
+          "id_policy": "keep",
+          "reference": "63/reference_k2.bpmn",
+          "path": "63/k2_keep.bpmn",
+          "ground_truth": "63/k2_keep.groundtruth.json",
+          "fixtures": [],
+          "mutations": [
+            "delete_flow",
+            "insert_flow"
+          ],
+          "node_map": {
+            "Id_92cb515c-ae81-4364-a587-772f1bcc50f5": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+            "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "Id_b95890b5-92e4-432a-b709-a96b40733427": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+            "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+            "Id_b210868a-cf5c-4157-b86e-b21d426d3851": "Id_b210868a-cf5c-4157-b86e-b21d426d3851",
+            "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+            "Id_082521f7-2373-493e-b116-ed46f8443646": "Id_082521f7-2373-493e-b116-ed46f8443646",
+            "Id_d7a120da-02a8-4de0-b984-e63dd5cda792": "Id_d7a120da-02a8-4de0-b984-e63dd5cda792",
+            "Id_e024b86e-10e6-46f3-891a-4cf17601323b": "Id_e024b86e-10e6-46f3-891a-4cf17601323b",
+            "Id_259b95ad-426d-4d16-8f7b-6371212aaf57": "Id_259b95ad-426d-4d16-8f7b-6371212aaf57",
+            "Id_ccb484c1-0a50-4c27-be4e-ac809400520e": "Id_ccb484c1-0a50-4c27-be4e-ac809400520e",
+            "Id_7a3f28d2-8c48-4551-9672-ee6753bda510": "Id_7a3f28d2-8c48-4551-9672-ee6753bda510",
+            "Id_e5fb9f12-f98a-4a68-8087-c5d428355b13": "Id_e5fb9f12-f98a-4a68-8087-c5d428355b13"
+          },
+          "lane_map": {
+            "ED": "ED",
+            "System": "System"
+          },
+          "counts": {
+            "operations": 2,
+            "nodes": 13,
+            "edges": 13
+          }
+        },
+        {
+          "variant": "k2_newids",
+          "k": 2,
+          "id_policy": "newids",
+          "reference": "63/reference_k2.bpmn",
+          "path": "63/k2_newids.bpmn",
+          "ground_truth": "63/k2_newids.groundtruth.json",
+          "fixtures": [],
+          "mutations": [
+            "delete_flow",
+            "insert_flow"
+          ],
+          "node_map": {
+            "Id_2489b3b1b065c192": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+            "Id_fc718f9143c23355": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "Id_6e589c00f0ba2e79": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+            "Id_afcbdea43cd2060a": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+            "Id_f2270d9ccf72b9d3": "Id_b210868a-cf5c-4157-b86e-b21d426d3851",
+            "Id_b06fc16a394f4830": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+            "Id_a374d333166d4799": "Id_082521f7-2373-493e-b116-ed46f8443646",
+            "Id_a6824e042e845ad7": "Id_d7a120da-02a8-4de0-b984-e63dd5cda792",
+            "Id_38ba32621d6f3967": "Id_e024b86e-10e6-46f3-891a-4cf17601323b",
+            "Id_2ff538c62843d414": "Id_259b95ad-426d-4d16-8f7b-6371212aaf57",
+            "Id_69aee2bffb63caa5": "Id_ccb484c1-0a50-4c27-be4e-ac809400520e",
+            "Id_fcf9e171ba1c6f18": "Id_7a3f28d2-8c48-4551-9672-ee6753bda510",
+            "Id_87b8b10cf99fff92": "Id_e5fb9f12-f98a-4a68-8087-c5d428355b13"
+          },
+          "lane_map": {
+            "ED": "ED",
+            "System": "System"
+          },
+          "counts": {
+            "operations": 2,
+            "nodes": 13,
+            "edges": 13
+          }
+        },
+        {
+          "variant": "k4_keep",
+          "k": 4,
+          "id_policy": "keep",
+          "reference": "63/reference_k4.bpmn",
+          "path": "63/k4_keep.bpmn",
+          "ground_truth": "63/k4_keep.groundtruth.json",
+          "fixtures": [],
+          "mutations": [
+            "insert_lane",
+            "delete_node",
+            "marker_change",
+            "gateway_type_change"
+          ],
+          "node_map": {
+            "Id_92cb515c-ae81-4364-a587-772f1bcc50f5": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+            "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "Id_b95890b5-92e4-432a-b709-a96b40733427": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+            "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+            "Id_b210868a-cf5c-4157-b86e-b21d426d3851": "Id_b210868a-cf5c-4157-b86e-b21d426d3851",
+            "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+            "Id_d7a120da-02a8-4de0-b984-e63dd5cda792": "Id_d7a120da-02a8-4de0-b984-e63dd5cda792",
+            "Id_e024b86e-10e6-46f3-891a-4cf17601323b": "Id_e024b86e-10e6-46f3-891a-4cf17601323b",
+            "Id_259b95ad-426d-4d16-8f7b-6371212aaf57": "Id_259b95ad-426d-4d16-8f7b-6371212aaf57",
+            "Id_ccb484c1-0a50-4c27-be4e-ac809400520e": "Id_ccb484c1-0a50-4c27-be4e-ac809400520e",
+            "Id_7a3f28d2-8c48-4551-9672-ee6753bda510": "Id_7a3f28d2-8c48-4551-9672-ee6753bda510",
+            "Id_e5fb9f12-f98a-4a68-8087-c5d428355b13": "Id_e5fb9f12-f98a-4a68-8087-c5d428355b13"
+          },
+          "lane_map": {
+            "ED": "ED",
+            "System": "System"
+          },
+          "counts": {
+            "operations": 5,
+            "nodes": 12,
+            "edges": 12
+          }
+        },
+        {
+          "variant": "k4_newids",
+          "k": 4,
+          "id_policy": "newids",
+          "reference": "63/reference_k4.bpmn",
+          "path": "63/k4_newids.bpmn",
+          "ground_truth": "63/k4_newids.groundtruth.json",
+          "fixtures": [],
+          "mutations": [
+            "insert_lane",
+            "delete_node",
+            "marker_change",
+            "gateway_type_change"
+          ],
+          "node_map": {
+            "Id_3d831ef18fd0bb0d": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+            "Id_1b061d8afcf53dcb": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "Id_ecd807f27a789b68": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+            "Id_29ca402d3d4d6eba": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+            "Id_c27d293bfe4f0f1c": "Id_b210868a-cf5c-4157-b86e-b21d426d3851",
+            "Id_66140d03cfe2c045": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+            "Id_9af0ddb136f1a692": "Id_d7a120da-02a8-4de0-b984-e63dd5cda792",
+            "Id_89cfa858d550408e": "Id_e024b86e-10e6-46f3-891a-4cf17601323b",
+            "Id_057308eb393fdb46": "Id_259b95ad-426d-4d16-8f7b-6371212aaf57",
+            "Id_cea72b4452c0deca": "Id_ccb484c1-0a50-4c27-be4e-ac809400520e",
+            "Id_67385ec8b86d8ab9": "Id_7a3f28d2-8c48-4551-9672-ee6753bda510",
+            "Id_47c23b3860efe70a": "Id_e5fb9f12-f98a-4a68-8087-c5d428355b13"
+          },
+          "lane_map": {
+            "ED": "ED",
+            "System": "System"
+          },
+          "counts": {
+            "operations": 5,
+            "nodes": 12,
+            "edges": 12
+          }
+        }
+      ]
+    },
+    {
+      "base_id": "65",
+      "source": "dataset/BPMN Diagrams Dataset of Functional Requirements/Converted XPDL/65.bpmn",
+      "reference": "65/reference.bpmn",
+      "reference_model": {
+        "name": "65.bpmn",
+        "nodes": 22,
+        "edges": 26,
+        "lanes": [
+          "ED",
+          "System"
+        ]
+      },
+      "variants": [
+        {
+          "variant": "k1_keep",
+          "k": 1,
+          "id_policy": "keep",
+          "reference": "65/reference_k1.bpmn",
+          "path": "65/k1_keep.bpmn",
+          "ground_truth": "65/k1_keep.groundtruth.json",
+          "fixtures": [],
+          "mutations": [
+            "marker_change"
+          ],
+          "node_map": {
+            "Id_92cb515c-ae81-4364-a587-772f1bcc50f5": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+            "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "Id_b95890b5-92e4-432a-b709-a96b40733427": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+            "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+            "Id_b210868a-cf5c-4157-b86e-b21d426d3851": "Id_b210868a-cf5c-4157-b86e-b21d426d3851",
+            "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+            "Id_082521f7-2373-493e-b116-ed46f8443646": "Id_082521f7-2373-493e-b116-ed46f8443646",
+            "Id_8a71f31d-70b3-48c5-bc2c-eea96af4d56f": "Id_8a71f31d-70b3-48c5-bc2c-eea96af4d56f",
+            "Id_7bcfb632-b79c-4c0f-b3d7-4da10fd0b486": "Id_7bcfb632-b79c-4c0f-b3d7-4da10fd0b486",
+            "Id_778fd50a-2f20-4db3-9a8b-ea705dc632c1": "Id_778fd50a-2f20-4db3-9a8b-ea705dc632c1",
+            "Id_c4d65e81-c03c-4448-b16e-30e66f1889ea": "Id_c4d65e81-c03c-4448-b16e-30e66f1889ea",
+            "Id_6fe753e9-ea2f-4694-a19f-d7585b540d01": "Id_6fe753e9-ea2f-4694-a19f-d7585b540d01",
+            "Id_d877f453-58b4-46a1-aa8c-b53c44b2a526": "Id_d877f453-58b4-46a1-aa8c-b53c44b2a526",
+            "Id_b2834f10-e7c5-4c97-92b1-ed0e4758ef8a": "Id_b2834f10-e7c5-4c97-92b1-ed0e4758ef8a",
+            "Id_0b5b77be-75b0-45a9-bd17-b1997420ce28": "Id_0b5b77be-75b0-45a9-bd17-b1997420ce28",
+            "Id_30480a4a-9208-4c99-a015-5b6c33e47dfd": "Id_30480a4a-9208-4c99-a015-5b6c33e47dfd",
+            "Id_be8fff2e-b098-45e2-b716-8f162b0c4ced": "Id_be8fff2e-b098-45e2-b716-8f162b0c4ced",
+            "Id_69abd614-343f-4d22-a7e2-5d546051dc02": "Id_69abd614-343f-4d22-a7e2-5d546051dc02",
+            "Id_39e26069-902c-4ec6-84c8-f2431c97c4d8": "Id_39e26069-902c-4ec6-84c8-f2431c97c4d8",
+            "Id_febfcfab-7199-445f-ac65-16405d5968d7": "Id_febfcfab-7199-445f-ac65-16405d5968d7",
+            "Id_00c1c0de-a945-4c67-8347-f9569d10f77f": "Id_00c1c0de-a945-4c67-8347-f9569d10f77f",
+            "Id_a61c944a-4e06-416c-8054-72710c5547db": "Id_a61c944a-4e06-416c-8054-72710c5547db"
+          },
+          "lane_map": {
+            "ED": "ED",
+            "System": "System"
+          },
+          "counts": {
+            "operations": 1,
+            "nodes": 22,
+            "edges": 26
+          }
+        },
+        {
+          "variant": "k1_newids",
+          "k": 1,
+          "id_policy": "newids",
+          "reference": "65/reference_k1.bpmn",
+          "path": "65/k1_newids.bpmn",
+          "ground_truth": "65/k1_newids.groundtruth.json",
+          "fixtures": [],
+          "mutations": [
+            "marker_change"
+          ],
+          "node_map": {
+            "Id_327cf003386f6f48": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+            "Id_77e43d0d479463dd": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "Id_8e6c980c9c8ec06e": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+            "Id_094ee9a55728292b": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+            "Id_613110dda2ebbfee": "Id_b210868a-cf5c-4157-b86e-b21d426d3851",
+            "Id_cc2bef59e2405e49": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+            "Id_7e0be10d6fca05d6": "Id_082521f7-2373-493e-b116-ed46f8443646",
+            "Id_9da828e0f4cf99b0": "Id_8a71f31d-70b3-48c5-bc2c-eea96af4d56f",
+            "Id_6fd1513debe27d84": "Id_7bcfb632-b79c-4c0f-b3d7-4da10fd0b486",
+            "Id_25e4c4490f617b4c": "Id_778fd50a-2f20-4db3-9a8b-ea705dc632c1",
+            "Id_1d6d4b4303d5ec7d": "Id_c4d65e81-c03c-4448-b16e-30e66f1889ea",
+            "Id_2b982170636d3314": "Id_6fe753e9-ea2f-4694-a19f-d7585b540d01",
+            "Id_3e6c9991de1d7772": "Id_d877f453-58b4-46a1-aa8c-b53c44b2a526",
+            "Id_bbfd5bd92a6f12a1": "Id_b2834f10-e7c5-4c97-92b1-ed0e4758ef8a",
+            "Id_a7c98334ad2962a9": "Id_0b5b77be-75b0-45a9-bd17-b1997420ce28",
+            "Id_ff39cd9bf9ffe3f8": "Id_30480a4a-9208-4c99-a015-5b6c33e47dfd",
+            "Id_1003708db0bb8dd1": "Id_be8fff2e-b098-45e2-b716-8f162b0c4ced",
+            "Id_ff8dfdcdf97ad1ae": "Id_69abd614-343f-4d22-a7e2-5d546051dc02",
+            "Id_9a8bbe45488acc6c": "Id_39e26069-902c-4ec6-84c8-f2431c97c4d8",
+            "Id_876b41ad5367d34b": "Id_febfcfab-7199-445f-ac65-16405d5968d7",
+            "Id_caf88b03ffdbc39f": "Id_00c1c0de-a945-4c67-8347-f9569d10f77f",
+            "Id_2cdd9da1c38ff4b2": "Id_a61c944a-4e06-416c-8054-72710c5547db"
+          },
+          "lane_map": {
+            "ED": "ED",
+            "System": "System"
+          },
+          "counts": {
+            "operations": 1,
+            "nodes": 22,
+            "edges": 26
+          }
+        },
+        {
+          "variant": "k2_keep",
+          "k": 2,
+          "id_policy": "keep",
+          "reference": "65/reference_k2.bpmn",
+          "path": "65/k2_keep.bpmn",
+          "ground_truth": "65/k2_keep.groundtruth.json",
+          "fixtures": [],
+          "mutations": [
+            "reorder",
+            "data_change"
+          ],
+          "node_map": {
+            "Id_92cb515c-ae81-4364-a587-772f1bcc50f5": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+            "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "Id_b95890b5-92e4-432a-b709-a96b40733427": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+            "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+            "Id_b210868a-cf5c-4157-b86e-b21d426d3851": "Id_b210868a-cf5c-4157-b86e-b21d426d3851",
+            "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+            "Id_082521f7-2373-493e-b116-ed46f8443646": "Id_082521f7-2373-493e-b116-ed46f8443646",
+            "Id_8a71f31d-70b3-48c5-bc2c-eea96af4d56f": "Id_8a71f31d-70b3-48c5-bc2c-eea96af4d56f",
+            "Id_7bcfb632-b79c-4c0f-b3d7-4da10fd0b486": "Id_7bcfb632-b79c-4c0f-b3d7-4da10fd0b486",
+            "Id_778fd50a-2f20-4db3-9a8b-ea705dc632c1": "Id_778fd50a-2f20-4db3-9a8b-ea705dc632c1",
+            "Id_c4d65e81-c03c-4448-b16e-30e66f1889ea": "Id_c4d65e81-c03c-4448-b16e-30e66f1889ea",
+            "Id_6fe753e9-ea2f-4694-a19f-d7585b540d01": "Id_6fe753e9-ea2f-4694-a19f-d7585b540d01",
+            "Id_d877f453-58b4-46a1-aa8c-b53c44b2a526": "Id_d877f453-58b4-46a1-aa8c-b53c44b2a526",
+            "Id_b2834f10-e7c5-4c97-92b1-ed0e4758ef8a": "Id_b2834f10-e7c5-4c97-92b1-ed0e4758ef8a",
+            "Id_0b5b77be-75b0-45a9-bd17-b1997420ce28": "Id_0b5b77be-75b0-45a9-bd17-b1997420ce28",
+            "Id_30480a4a-9208-4c99-a015-5b6c33e47dfd": "Id_30480a4a-9208-4c99-a015-5b6c33e47dfd",
+            "Id_be8fff2e-b098-45e2-b716-8f162b0c4ced": "Id_be8fff2e-b098-45e2-b716-8f162b0c4ced",
+            "Id_69abd614-343f-4d22-a7e2-5d546051dc02": "Id_69abd614-343f-4d22-a7e2-5d546051dc02",
+            "Id_39e26069-902c-4ec6-84c8-f2431c97c4d8": "Id_39e26069-902c-4ec6-84c8-f2431c97c4d8",
+            "Id_febfcfab-7199-445f-ac65-16405d5968d7": "Id_febfcfab-7199-445f-ac65-16405d5968d7",
+            "Id_00c1c0de-a945-4c67-8347-f9569d10f77f": "Id_00c1c0de-a945-4c67-8347-f9569d10f77f",
+            "Id_a61c944a-4e06-416c-8054-72710c5547db": "Id_a61c944a-4e06-416c-8054-72710c5547db"
+          },
+          "lane_map": {
+            "ED": "ED",
+            "System": "System"
+          },
+          "counts": {
+            "operations": 8,
+            "nodes": 22,
+            "edges": 26
+          }
+        },
+        {
+          "variant": "k2_newids",
+          "k": 2,
+          "id_policy": "newids",
+          "reference": "65/reference_k2.bpmn",
+          "path": "65/k2_newids.bpmn",
+          "ground_truth": "65/k2_newids.groundtruth.json",
+          "fixtures": [],
+          "mutations": [
+            "reorder",
+            "data_change"
+          ],
+          "node_map": {
+            "Id_cf2b68db9d934079": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+            "Id_15d11332fecaf44e": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "Id_44954b8f717630a2": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+            "Id_500b9fe11f0b9051": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+            "Id_df42544cc8026722": "Id_b210868a-cf5c-4157-b86e-b21d426d3851",
+            "Id_6aaab091c93acaa4": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+            "Id_06e8222390782ad7": "Id_082521f7-2373-493e-b116-ed46f8443646",
+            "Id_327e5ec56043b07b": "Id_8a71f31d-70b3-48c5-bc2c-eea96af4d56f",
+            "Id_38ed93243a45433b": "Id_7bcfb632-b79c-4c0f-b3d7-4da10fd0b486",
+            "Id_858a03c913f5eb5a": "Id_778fd50a-2f20-4db3-9a8b-ea705dc632c1",
+            "Id_628ca1b0047726d1": "Id_c4d65e81-c03c-4448-b16e-30e66f1889ea",
+            "Id_41bf8d2106cecf51": "Id_6fe753e9-ea2f-4694-a19f-d7585b540d01",
+            "Id_6c28c88349100b0c": "Id_d877f453-58b4-46a1-aa8c-b53c44b2a526",
+            "Id_28f3d5ac67fd1e7c": "Id_b2834f10-e7c5-4c97-92b1-ed0e4758ef8a",
+            "Id_5c1da891a72e9a63": "Id_0b5b77be-75b0-45a9-bd17-b1997420ce28",
+            "Id_accf3bb5a09cc968": "Id_30480a4a-9208-4c99-a015-5b6c33e47dfd",
+            "Id_a8c179ccec8f770c": "Id_be8fff2e-b098-45e2-b716-8f162b0c4ced",
+            "Id_ab593cc5ace3bc8f": "Id_69abd614-343f-4d22-a7e2-5d546051dc02",
+            "Id_f2f0c781d5c6da73": "Id_39e26069-902c-4ec6-84c8-f2431c97c4d8",
+            "Id_17a8024a9ae1dc07": "Id_febfcfab-7199-445f-ac65-16405d5968d7",
+            "Id_d40b242c9d255e16": "Id_00c1c0de-a945-4c67-8347-f9569d10f77f",
+            "Id_789b5e1cf2e190c9": "Id_a61c944a-4e06-416c-8054-72710c5547db"
+          },
+          "lane_map": {
+            "ED": "ED",
+            "System": "System"
+          },
+          "counts": {
+            "operations": 8,
+            "nodes": 22,
+            "edges": 26
+          }
+        },
+        {
+          "variant": "k4_keep",
+          "k": 4,
+          "id_policy": "keep",
+          "reference": "65/reference_k4.bpmn",
+          "path": "65/k4_keep.bpmn",
+          "ground_truth": "65/k4_keep.groundtruth.json",
+          "fixtures": [
+            "boundary_event_scaffold"
+          ],
+          "mutations": [
+            "boundary_change",
+            "rename_lane",
+            "insert_flow",
+            "delete_flow"
+          ],
+          "node_map": {
+            "Id_92cb515c-ae81-4364-a587-772f1bcc50f5": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+            "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "Id_b95890b5-92e4-432a-b709-a96b40733427": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+            "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+            "Id_b210868a-cf5c-4157-b86e-b21d426d3851": "Id_b210868a-cf5c-4157-b86e-b21d426d3851",
+            "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+            "Id_082521f7-2373-493e-b116-ed46f8443646": "Id_082521f7-2373-493e-b116-ed46f8443646",
+            "Id_8a71f31d-70b3-48c5-bc2c-eea96af4d56f": "Id_8a71f31d-70b3-48c5-bc2c-eea96af4d56f",
+            "Id_7bcfb632-b79c-4c0f-b3d7-4da10fd0b486": "Id_7bcfb632-b79c-4c0f-b3d7-4da10fd0b486",
+            "Id_778fd50a-2f20-4db3-9a8b-ea705dc632c1": "Id_778fd50a-2f20-4db3-9a8b-ea705dc632c1",
+            "Id_c4d65e81-c03c-4448-b16e-30e66f1889ea": "Id_c4d65e81-c03c-4448-b16e-30e66f1889ea",
+            "Id_6fe753e9-ea2f-4694-a19f-d7585b540d01": "Id_6fe753e9-ea2f-4694-a19f-d7585b540d01",
+            "Id_d877f453-58b4-46a1-aa8c-b53c44b2a526": "Id_d877f453-58b4-46a1-aa8c-b53c44b2a526",
+            "Id_b2834f10-e7c5-4c97-92b1-ed0e4758ef8a": "Id_b2834f10-e7c5-4c97-92b1-ed0e4758ef8a",
+            "Id_0b5b77be-75b0-45a9-bd17-b1997420ce28": "Id_0b5b77be-75b0-45a9-bd17-b1997420ce28",
+            "Id_30480a4a-9208-4c99-a015-5b6c33e47dfd": "Id_30480a4a-9208-4c99-a015-5b6c33e47dfd",
+            "Id_be8fff2e-b098-45e2-b716-8f162b0c4ced": "Id_be8fff2e-b098-45e2-b716-8f162b0c4ced",
+            "Id_69abd614-343f-4d22-a7e2-5d546051dc02": "Id_69abd614-343f-4d22-a7e2-5d546051dc02",
+            "Id_39e26069-902c-4ec6-84c8-f2431c97c4d8": "Id_39e26069-902c-4ec6-84c8-f2431c97c4d8",
+            "Id_febfcfab-7199-445f-ac65-16405d5968d7": "Id_febfcfab-7199-445f-ac65-16405d5968d7",
+            "Id_00c1c0de-a945-4c67-8347-f9569d10f77f": "Id_00c1c0de-a945-4c67-8347-f9569d10f77f",
+            "Id_a61c944a-4e06-416c-8054-72710c5547db": "Id_a61c944a-4e06-416c-8054-72710c5547db",
+            "Mut_Triage_Deadline": "Mut_Triage_Deadline"
+          },
+          "lane_map": {
+            "System": "System",
+            "Emergency Desk": "ED"
+          },
+          "counts": {
+            "operations": 4,
+            "nodes": 23,
+            "edges": 26
+          }
+        },
+        {
+          "variant": "k4_newids",
+          "k": 4,
+          "id_policy": "newids",
+          "reference": "65/reference_k4.bpmn",
+          "path": "65/k4_newids.bpmn",
+          "ground_truth": "65/k4_newids.groundtruth.json",
+          "fixtures": [
+            "boundary_event_scaffold"
+          ],
+          "mutations": [
+            "boundary_change",
+            "rename_lane",
+            "insert_flow",
+            "delete_flow"
+          ],
+          "node_map": {
+            "Id_f54c6bbff9e24188": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+            "Id_cc3911e8a95642ec": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "Id_4613fbfb3ef07c98": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+            "Id_0b0aacfdfb0eb6cb": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+            "Id_f367a1b3bee2b50b": "Id_b210868a-cf5c-4157-b86e-b21d426d3851",
+            "Id_24cc506f5b6534b7": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+            "Id_5eb3e937ded6d785": "Id_082521f7-2373-493e-b116-ed46f8443646",
+            "Id_4c7e1d951531c901": "Id_8a71f31d-70b3-48c5-bc2c-eea96af4d56f",
+            "Id_4b9d853b63b62d4b": "Id_7bcfb632-b79c-4c0f-b3d7-4da10fd0b486",
+            "Id_fe6dfa668ab83cbb": "Id_778fd50a-2f20-4db3-9a8b-ea705dc632c1",
+            "Id_e21cb0fb5a88b9f5": "Id_c4d65e81-c03c-4448-b16e-30e66f1889ea",
+            "Id_fafdc53a25f38f48": "Id_6fe753e9-ea2f-4694-a19f-d7585b540d01",
+            "Id_871ed5b3f61043db": "Id_d877f453-58b4-46a1-aa8c-b53c44b2a526",
+            "Id_ea4b771b05f69dcb": "Id_b2834f10-e7c5-4c97-92b1-ed0e4758ef8a",
+            "Id_93cb901cb511b79b": "Id_0b5b77be-75b0-45a9-bd17-b1997420ce28",
+            "Id_7b53a9f8040a935b": "Id_30480a4a-9208-4c99-a015-5b6c33e47dfd",
+            "Id_953e551ba2358a5a": "Id_be8fff2e-b098-45e2-b716-8f162b0c4ced",
+            "Id_bdddce074993a8e7": "Id_69abd614-343f-4d22-a7e2-5d546051dc02",
+            "Id_849ec2be6663d51f": "Id_39e26069-902c-4ec6-84c8-f2431c97c4d8",
+            "Id_5792e5c3c4587144": "Id_febfcfab-7199-445f-ac65-16405d5968d7",
+            "Id_75944a15a2960eff": "Id_00c1c0de-a945-4c67-8347-f9569d10f77f",
+            "Id_192e79dbf6dd45aa": "Id_a61c944a-4e06-416c-8054-72710c5547db",
+            "Id_3053599eae35db47": "Mut_Triage_Deadline"
+          },
+          "lane_map": {
+            "System": "System",
+            "Emergency Desk": "ED"
+          },
+          "counts": {
+            "operations": 4,
+            "nodes": 23,
+            "edges": 26
+          }
+        }
+      ]
+    }
+  ]
+}

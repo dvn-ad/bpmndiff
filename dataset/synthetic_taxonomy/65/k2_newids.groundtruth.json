@@ -1,0 +1,375 @@
+{
+  "schema_version": "change-v1",
+  "dataset": "bpmndiff-taxonomy-synthetic-v1",
+  "base_id": "65",
+  "variant": "k2_newids",
+  "k": 2,
+  "id_policy": "newids",
+  "fixtures": [],
+  "mutations": [
+    {
+      "kind": "reorder",
+      "first_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+      "second_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+    },
+    {
+      "kind": "data_change",
+      "data_id": "Mut_Triage_Assessment",
+      "name": "Triage Assessment"
+    }
+  ],
+  "operations": [
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "DELETE_FLOW",
+        "legacy_type": "DELETE_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": {
+          "source": "<start event>",
+          "target": "Wants to create an Emergency room Triage",
+          "source_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+          "target_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+          "condition": "",
+          "is_default": false
+        },
+        "after": null,
+        "detail": "flow removed from \"<start event>\" to \"Wants to create an Emergency room Triage\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow removed from \"<start event>\" to \"Wants to create an Emergency room Triage\" (1x)",
+            "value": {
+              "before": {
+                "source": "<start event>",
+                "target": "Wants to create an Emergency room Triage",
+                "source_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+                "target_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+                "condition": "",
+                "is_default": false
+              },
+              "after": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "DELETE_FLOW",
+        "legacy_type": "DELETE_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": {
+          "source": "Displays the Emergency room Triage form",
+          "target": "Enters register number of a patient",
+          "source_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+          "target_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+          "condition": "",
+          "is_default": false
+        },
+        "after": null,
+        "detail": "flow removed from \"Displays the Emergency room Triage form\" to \"Enters register number of a patient\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow removed from \"Displays the Emergency room Triage form\" to \"Enters register number of a patient\" (1x)",
+            "value": {
+              "before": {
+                "source": "Displays the Emergency room Triage form",
+                "target": "Enters register number of a patient",
+                "source_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+                "target_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+                "condition": "",
+                "is_default": false
+              },
+              "after": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "DELETE_FLOW",
+        "legacy_type": "DELETE_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": {
+          "source": "Wants to create an Emergency room Triage",
+          "target": "Displays the Emergency room Triage form",
+          "source_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+          "target_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+          "condition": "",
+          "is_default": false
+        },
+        "after": null,
+        "detail": "flow removed from \"Wants to create an Emergency room Triage\" to \"Displays the Emergency room Triage form\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow removed from \"Wants to create an Emergency room Triage\" to \"Displays the Emergency room Triage form\" (1x)",
+            "value": {
+              "before": {
+                "source": "Wants to create an Emergency room Triage",
+                "target": "Displays the Emergency room Triage form",
+                "source_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+                "target_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+                "condition": "",
+                "is_default": false
+              },
+              "after": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_FLOW",
+        "legacy_type": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "<start event>",
+          "target": "Displays the Emergency room Triage form",
+          "source_id": "Id_cf2b68db9d934079",
+          "target_id": "Id_500b9fe11f0b9051",
+          "condition": "",
+          "is_default": false
+        },
+        "detail": "flow added from \"<start event>\" to \"Displays the Emergency room Triage form\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow added from \"<start event>\" to \"Displays the Emergency room Triage form\" (1x)",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "<start event>",
+                "target": "Displays the Emergency room Triage form",
+                "source_id": "Id_cf2b68db9d934079",
+                "target_id": "Id_500b9fe11f0b9051",
+                "condition": "",
+                "is_default": false
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_FLOW",
+        "legacy_type": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Displays the Emergency room Triage form",
+          "target": "Wants to create an Emergency room Triage",
+          "source_id": "Id_500b9fe11f0b9051",
+          "target_id": "Id_15d11332fecaf44e",
+          "condition": "",
+          "is_default": false
+        },
+        "detail": "flow added from \"Displays the Emergency room Triage form\" to \"Wants to create an Emergency room Triage\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow added from \"Displays the Emergency room Triage form\" to \"Wants to create an Emergency room Triage\" (1x)",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "Displays the Emergency room Triage form",
+                "target": "Wants to create an Emergency room Triage",
+                "source_id": "Id_500b9fe11f0b9051",
+                "target_id": "Id_15d11332fecaf44e",
+                "condition": "",
+                "is_default": false
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_FLOW",
+        "legacy_type": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Wants to create an Emergency room Triage",
+          "target": "Enters register number of a patient",
+          "source_id": "Id_15d11332fecaf44e",
+          "target_id": "Id_6aaab091c93acaa4",
+          "condition": "",
+          "is_default": false
+        },
+        "detail": "flow added from \"Wants to create an Emergency room Triage\" to \"Enters register number of a patient\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow added from \"Wants to create an Emergency room Triage\" to \"Enters register number of a patient\" (1x)",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "Wants to create an Emergency room Triage",
+                "target": "Enters register number of a patient",
+                "source_id": "Id_15d11332fecaf44e",
+                "target_id": "Id_6aaab091c93acaa4",
+                "condition": "",
+                "is_default": false
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "REORDER",
+        "legacy_type": "REORDER",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "node",
+        "before": {
+          "first": "Wants to create an Emergency room Triage",
+          "second": "Displays the Emergency room Triage form",
+          "first_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+          "second_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+        },
+        "after": {
+          "first": "Displays the Emergency room Triage form",
+          "second": "Wants to create an Emergency room Triage",
+          "first_id": "Id_500b9fe11f0b9051",
+          "second_id": "Id_15d11332fecaf44e"
+        },
+        "detail": "execution order swapped between \"Wants to create an Emergency room Triage\" and \"Displays the Emergency room Triage form\"",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "execution order swapped between \"Wants to create an Emergency room Triage\" and \"Displays the Emergency room Triage form\"",
+            "value": {
+              "before": {
+                "first": "Wants to create an Emergency room Triage",
+                "second": "Displays the Emergency room Triage form",
+                "first_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+                "second_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+              },
+              "after": {
+                "first": "Displays the Emergency room Triage form",
+                "second": "Wants to create an Emergency room Triage",
+                "first_id": "Id_500b9fe11f0b9051",
+                "second_id": "Id_15d11332fecaf44e"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "DATA_CHANGE",
+        "legacy_type": "DATA_CHANGE",
+        "category": 5,
+        "category_name": "Data and cross-pool communication",
+        "element": "data",
+        "before": null,
+        "after": {
+          "id": "Id_75718aa383d7f089",
+          "name": "Triage Assessment",
+          "kind": "data_object",
+          "connected_nodes": []
+        },
+        "detail": "data object added: \"Triage Assessment\"",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "data object added: \"Triage Assessment\"",
+            "value": {
+              "before": null,
+              "after": {
+                "id": "Id_75718aa383d7f089",
+                "name": "Triage Assessment",
+                "kind": "data_object",
+                "connected_nodes": []
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

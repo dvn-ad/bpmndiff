@@ -1,0 +1,113 @@
+{
+  "schema_version": "change-v1",
+  "dataset": "bpmndiff-taxonomy-synthetic-v1",
+  "base_id": "63",
+  "variant": "k2_keep",
+  "k": 2,
+  "id_policy": "keep",
+  "fixtures": [],
+  "mutations": [
+    {
+      "kind": "delete_flow",
+      "flow_id": "Id_14e6c8c4-2f0b-4f12-9e4b-62e572470b82",
+      "source": "Id_082521f7-2373-493e-b116-ed46f8443646",
+      "target": "Id_b95890b5-92e4-432a-b709-a96b40733427"
+    },
+    {
+      "kind": "insert_flow",
+      "flow_id": "Mut_Duplicate_Sequence_Flow",
+      "source": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+      "target": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+    }
+  ],
+  "operations": [
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "DELETE_FLOW",
+        "legacy_type": "DELETE_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": {
+          "source": "Queries database",
+          "target": "Displays the query result",
+          "source_id": "Id_082521f7-2373-493e-b116-ed46f8443646",
+          "target_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+          "condition": "",
+          "is_default": false
+        },
+        "after": null,
+        "detail": "flow removed from \"Queries database\" to \"Displays the query result\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow removed from \"Queries database\" to \"Displays the query result\" (1x)",
+            "value": {
+              "before": {
+                "source": "Queries database",
+                "target": "Displays the query result",
+                "source_id": "Id_082521f7-2373-493e-b116-ed46f8443646",
+                "target_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+                "condition": "",
+                "is_default": false
+              },
+              "after": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_FLOW",
+        "legacy_type": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Wants to Update Patient Information",
+          "target": "Displays form of Updates Patient Information",
+          "source_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+          "target_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+          "condition": "",
+          "is_default": false
+        },
+        "detail": "flow added from \"Wants to Update Patient Information\" to \"Displays form of Updates Patient Information\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow added from \"Wants to Update Patient Information\" to \"Displays form of Updates Patient Information\" (1x)",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "Wants to Update Patient Information",
+                "target": "Displays form of Updates Patient Information",
+                "source_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+                "target_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+                "condition": "",
+                "is_default": false
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

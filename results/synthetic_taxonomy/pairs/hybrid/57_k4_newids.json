@@ -1,0 +1,4753 @@
+{
+  "schema": "bpmndiff-pair-evaluation-v1",
+  "pair": {
+    "base_id": "57",
+    "variant": "k4_newids",
+    "k": 4,
+    "id_policy": "newids",
+    "scenario": "new_ids",
+    "mode": "hybrid",
+    "reference": "57/reference_k4.bpmn",
+    "variant_path": "57/k4_newids.bpmn",
+    "ground_truth": "57/k4_newids.groundtruth.json"
+  },
+  "metrics": {
+    "overall": {
+      "tp": 13,
+      "fp": 0,
+      "fn": 0,
+      "support": 13,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "by_change_type": {
+      "INSERT_NODE": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "DELETE_NODE": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "support": 3,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "INSERT_FLOW": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "support": 5,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "DELETE_FLOW": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "SEQUENTIALIZE": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "INLINE_SUBPROCESS": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "DATA_CHANGE": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    }
+  },
+  "false_positives": [],
+  "false_negatives": [],
+  "normalized_keys": {
+    "predicted": [
+      {
+        "change_type": "DATA_CHANGE",
+        "identity": [
+          "Room Search Request"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "DELETE_FLOW",
+        "identity": [
+          "Id_b95890b5-92e4-432a-b709-a96b40733427",
+          "Id_1164e919-3f27-4d09-9a69-2a33a2e98847"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "DELETE_NODE",
+        "identity": [
+          "Mut_Parallel_Join"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "DELETE_NODE",
+        "identity": [
+          "Mut_Parallel_Split"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "DELETE_NODE",
+        "identity": [
+          "Mut_Subprocess"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "INLINE_SUBPROCESS",
+        "identity": [
+          "Mut_Subprocess"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "INSERT_FLOW",
+        "identity": [
+          "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+          "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "INSERT_FLOW",
+        "identity": [
+          "Id_2eb58390b19ea443",
+          "Id_1164e919-3f27-4d09-9a69-2a33a2e98847"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "INSERT_FLOW",
+        "identity": [
+          "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+          "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "INSERT_FLOW",
+        "identity": [
+          "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598",
+          "Id_b210868a-cf5c-4157-b86e-b21d426d3851"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "INSERT_FLOW",
+        "identity": [
+          "Id_b95890b5-92e4-432a-b709-a96b40733427",
+          "Id_2eb58390b19ea443"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "INSERT_NODE",
+        "identity": [
+          "Id_2eb58390b19ea443"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "SEQUENTIALIZE",
+        "identity": [
+          "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+          "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598"
+        ],
+        "count": 1
+      }
+    ],
+    "ground_truth": [
+      {
+        "change_type": "DATA_CHANGE",
+        "identity": [
+          "Room Search Request"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "DELETE_FLOW",
+        "identity": [
+          "Id_b95890b5-92e4-432a-b709-a96b40733427",
+          "Id_1164e919-3f27-4d09-9a69-2a33a2e98847"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "DELETE_NODE",
+        "identity": [
+          "Mut_Parallel_Join"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "DELETE_NODE",
+        "identity": [
+          "Mut_Parallel_Split"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "DELETE_NODE",
+        "identity": [
+          "Mut_Subprocess"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "INLINE_SUBPROCESS",
+        "identity": [
+          "Mut_Subprocess"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "INSERT_FLOW",
+        "identity": [
+          "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+          "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "INSERT_FLOW",
+        "identity": [
+          "Id_2eb58390b19ea443",
+          "Id_1164e919-3f27-4d09-9a69-2a33a2e98847"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "INSERT_FLOW",
+        "identity": [
+          "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+          "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "INSERT_FLOW",
+        "identity": [
+          "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598",
+          "Id_b210868a-cf5c-4157-b86e-b21d426d3851"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "INSERT_FLOW",
+        "identity": [
+          "Id_b95890b5-92e4-432a-b709-a96b40733427",
+          "Id_2eb58390b19ea443"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "INSERT_NODE",
+        "identity": [
+          "Id_2eb58390b19ea443"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "SEQUENTIALIZE",
+        "identity": [
+          "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+          "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598"
+        ],
+        "count": 1
+      }
+    ]
+  },
+  "predicted_operations": [
+    {
+      "op": "DELETE_NODE",
+      "legacy_op": "DELETE",
+      "category": 1,
+      "category_name": "Steps (tasks and events)",
+      "element": "node",
+      "before": {
+        "id": "Mut_Parallel_Join",
+        "name": "Room search complete",
+        "kind": "and",
+        "kind_label": "parallel gateway (AND)",
+        "task_type": "abstract",
+        "event_definition": "none",
+        "marker": "none",
+        "attached_to": null,
+        "cancel_activity": true,
+        "lane": "System",
+        "pool": "Looking for room data"
+      },
+      "after": null,
+      "detail": "removed parallel gateway (AND)",
+      "label": "unmatched",
+      "confidence": "high",
+      "needs_review": false,
+      "schema_version": "change-v1",
+      "change": {
+        "type": "DELETE_NODE",
+        "legacy_type": "DELETE",
+        "category": 1,
+        "category_name": "Steps (tasks and events)",
+        "element": "node",
+        "before": {
+          "id": "Mut_Parallel_Join",
+          "name": "Room search complete",
+          "kind": "and",
+          "kind_label": "parallel gateway (AND)",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "attached_to": null,
+          "cancel_activity": true,
+          "lane": "System",
+          "pool": "Looking for room data"
+        },
+        "after": null,
+        "detail": "removed parallel gateway (AND)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [
+          {
+            "reference_node_id": "Mut_Parallel_Join",
+            "variant_node_id": null,
+            "label": "unmatched",
+            "score": 0.0,
+            "reason": "",
+            "confidence": "high",
+            "needs_review": false
+          }
+        ],
+        "structural_context": [
+          {
+            "reference": {
+              "node_id": "Mut_Parallel_Join",
+              "predecessor_ids": [
+                "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+                "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598"
+              ],
+              "successor_ids": [
+                "Id_b210868a-cf5c-4157-b86e-b21d426d3851"
+              ],
+              "in_degree": 2,
+              "out_degree": 1
+            },
+            "variant": null,
+            "matched_neighbors": []
+          }
+        ],
+        "observations": [
+          {
+            "source": "alignment",
+            "description": "Alignment label: unmatched."
+          },
+          {
+            "source": "graph",
+            "description": "Direct predecessor and successor context for aligned nodes."
+          },
+          {
+            "source": "operation",
+            "description": "removed parallel gateway (AND)",
+            "value": {
+              "before": {
+                "id": "Mut_Parallel_Join",
+                "name": "Room search complete",
+                "kind": "and",
+                "kind_label": "parallel gateway (AND)",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "none",
+                "attached_to": null,
+                "cancel_activity": true,
+                "lane": "System",
+                "pool": "Looking for room data"
+              },
+              "after": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "op": "DELETE_NODE",
+      "legacy_op": "DELETE",
+      "category": 1,
+      "category_name": "Steps (tasks and events)",
+      "element": "node",
+      "before": {
+        "id": "Mut_Parallel_Split",
+        "name": "Start room search",
+        "kind": "and",
+        "kind_label": "parallel gateway (AND)",
+        "task_type": "abstract",
+        "event_definition": "none",
+        "marker": "none",
+        "attached_to": null,
+        "cancel_activity": true,
+        "lane": "System",
+        "pool": "Looking for room data"
+      },
+      "after": null,
+      "detail": "removed parallel gateway (AND)",
+      "label": "unmatched",
+      "confidence": "high",
+      "needs_review": false,
+      "schema_version": "change-v1",
+      "change": {
+        "type": "DELETE_NODE",
+        "legacy_type": "DELETE",
+        "category": 1,
+        "category_name": "Steps (tasks and events)",
+        "element": "node",
+        "before": {
+          "id": "Mut_Parallel_Split",
+          "name": "Start room search",
+          "kind": "and",
+          "kind_label": "parallel gateway (AND)",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "attached_to": null,
+          "cancel_activity": true,
+          "lane": "System",
+          "pool": "Looking for room data"
+        },
+        "after": null,
+        "detail": "removed parallel gateway (AND)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [
+          {
+            "reference_node_id": "Mut_Parallel_Split",
+            "variant_node_id": null,
+            "label": "unmatched",
+            "score": 0.0,
+            "reason": "",
+            "confidence": "high",
+            "needs_review": false
+          }
+        ],
+        "structural_context": [
+          {
+            "reference": {
+              "node_id": "Mut_Parallel_Split",
+              "predecessor_ids": [
+                "Id_1164e919-3f27-4d09-9a69-2a33a2e98847"
+              ],
+              "successor_ids": [
+                "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+                "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598"
+              ],
+              "in_degree": 1,
+              "out_degree": 2
+            },
+            "variant": null,
+            "matched_neighbors": []
+          }
+        ],
+        "observations": [
+          {
+            "source": "alignment",
+            "description": "Alignment label: unmatched."
+          },
+          {
+            "source": "graph",
+            "description": "Direct predecessor and successor context for aligned nodes."
+          },
+          {
+            "source": "operation",
+            "description": "removed parallel gateway (AND)",
+            "value": {
+              "before": {
+                "id": "Mut_Parallel_Split",
+                "name": "Start room search",
+                "kind": "and",
+                "kind_label": "parallel gateway (AND)",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "none",
+                "attached_to": null,
+                "cancel_activity": true,
+                "lane": "System",
+                "pool": "Looking for room data"
+              },
+              "after": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "op": "DELETE_NODE",
+      "legacy_op": "DELETE",
+      "category": 1,
+      "category_name": "Steps (tasks and events)",
+      "element": "node",
+      "before": {
+        "id": "Mut_Subprocess",
+        "name": "Retrieve room availability",
+        "kind": "subprocess",
+        "kind_label": "subprocess",
+        "task_type": "abstract",
+        "event_definition": "none",
+        "marker": "none",
+        "attached_to": null,
+        "cancel_activity": true,
+        "lane": "System",
+        "pool": "Looking for room data"
+      },
+      "after": null,
+      "detail": "removed subprocess",
+      "label": "unmatched",
+      "confidence": "high",
+      "needs_review": false,
+      "schema_version": "change-v1",
+      "change": {
+        "type": "DELETE_NODE",
+        "legacy_type": "DELETE",
+        "category": 1,
+        "category_name": "Steps (tasks and events)",
+        "element": "node",
+        "before": {
+          "id": "Mut_Subprocess",
+          "name": "Retrieve room availability",
+          "kind": "subprocess",
+          "kind_label": "subprocess",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "attached_to": null,
+          "cancel_activity": true,
+          "lane": "System",
+          "pool": "Looking for room data"
+        },
+        "after": null,
+        "detail": "removed subprocess",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [
+          {
+            "reference_node_id": "Mut_Subprocess",
+            "variant_node_id": null,
+            "label": "unmatched",
+            "score": 0.0,
+            "reason": "",
+            "confidence": "high",
+            "needs_review": false
+          }
+        ],
+        "structural_context": [
+          {
+            "reference": {
+              "node_id": "Mut_Subprocess",
+              "predecessor_ids": [],
+              "successor_ids": [],
+              "in_degree": 0,
+              "out_degree": 0
+            },
+            "variant": null,
+            "matched_neighbors": []
+          }
+        ],
+        "observations": [
+          {
+            "source": "alignment",
+            "description": "Alignment label: unmatched."
+          },
+          {
+            "source": "graph",
+            "description": "Direct predecessor and successor context for aligned nodes."
+          },
+          {
+            "source": "operation",
+            "description": "removed subprocess",
+            "value": {
+              "before": {
+                "id": "Mut_Subprocess",
+                "name": "Retrieve room availability",
+                "kind": "subprocess",
+                "kind_label": "subprocess",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "none",
+                "attached_to": null,
+                "cancel_activity": true,
+                "lane": "System",
+                "pool": "Looking for room data"
+              },
+              "after": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "op": "INSERT_NODE",
+      "legacy_op": "INSERT",
+      "category": 1,
+      "category_name": "Steps (tasks and events)",
+      "element": "node",
+      "before": null,
+      "after": {
+        "id": "Id_2eb58390b19ea443",
+        "name": "Capture room requirements",
+        "kind": "task",
+        "kind_label": "task",
+        "task_type": "abstract",
+        "event_definition": "none",
+        "marker": "none",
+        "attached_to": null,
+        "cancel_activity": true,
+        "lane": "FO",
+        "pool": "Looking for room data"
+      },
+      "detail": "added task",
+      "label": "unmatched",
+      "confidence": "high",
+      "needs_review": false,
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_NODE",
+        "legacy_type": "INSERT",
+        "category": 1,
+        "category_name": "Steps (tasks and events)",
+        "element": "node",
+        "before": null,
+        "after": {
+          "id": "Id_2eb58390b19ea443",
+          "name": "Capture room requirements",
+          "kind": "task",
+          "kind_label": "task",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "attached_to": null,
+          "cancel_activity": true,
+          "lane": "FO",
+          "pool": "Looking for room data"
+        },
+        "detail": "added task",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [
+          {
+            "reference_node_id": null,
+            "variant_node_id": "Id_2eb58390b19ea443",
+            "label": "unmatched",
+            "score": 0.0,
+            "reason": "",
+            "confidence": "high",
+            "needs_review": false
+          }
+        ],
+        "structural_context": [
+          {
+            "reference": null,
+            "variant": {
+              "node_id": "Id_2eb58390b19ea443",
+              "predecessor_ids": [
+                "Id_d7d13da0d3e0d7d6"
+              ],
+              "successor_ids": [
+                "Id_92c975f141bb2fd4"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "matched_neighbors": []
+          }
+        ],
+        "observations": [
+          {
+            "source": "alignment",
+            "description": "Alignment label: unmatched."
+          },
+          {
+            "source": "graph",
+            "description": "Direct predecessor and successor context for aligned nodes."
+          },
+          {
+            "source": "operation",
+            "description": "added task",
+            "value": {
+              "before": null,
+              "after": {
+                "id": "Id_2eb58390b19ea443",
+                "name": "Capture room requirements",
+                "kind": "task",
+                "kind_label": "task",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "none",
+                "attached_to": null,
+                "cancel_activity": true,
+                "lane": "FO",
+                "pool": "Looking for room data"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "op": "DELETE_FLOW",
+      "legacy_op": "DELETE_FLOW",
+      "category": 3,
+      "category_name": "Sequence, flow, and branching",
+      "element": "flow",
+      "before": {
+        "source": "Displays the Looking for room data form",
+        "target": "Selects the room category",
+        "source_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+        "target_id": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847"
+      },
+      "after": null,
+      "detail": "flow removed (1x)",
+      "label": "unmatched",
+      "confidence": "high",
+      "needs_review": false,
+      "schema_version": "change-v1",
+      "change": {
+        "type": "DELETE_FLOW",
+        "legacy_type": "DELETE_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": {
+          "source": "Displays the Looking for room data form",
+          "target": "Selects the room category",
+          "source_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+          "target_id": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847"
+        },
+        "after": null,
+        "detail": "flow removed (1x)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [
+          {
+            "reference_node_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+            "variant_node_id": "Id_d7d13da0d3e0d7d6",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "exact normalised label",
+            "confidence": "high",
+            "needs_review": false
+          },
+          {
+            "reference_node_id": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+            "variant_node_id": "Id_92c975f141bb2fd4",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "exact normalised label",
+            "confidence": "high",
+            "needs_review": false
+          }
+        ],
+        "structural_context": [
+          {
+            "reference": {
+              "node_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+              "predecessor_ids": [
+                "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+              ],
+              "successor_ids": [
+                "Id_1164e919-3f27-4d09-9a69-2a33a2e98847"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_d7d13da0d3e0d7d6",
+              "predecessor_ids": [
+                "Id_2f01bfe3e2587d4d"
+              ],
+              "successor_ids": [
+                "Id_2eb58390b19ea443"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "matched_neighbors": [
+              {
+                "direction": "predecessor",
+                "reference_node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+                "variant_node_id": "Id_2f01bfe3e2587d4d"
+              }
+            ]
+          },
+          {
+            "reference": {
+              "node_id": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+              "predecessor_ids": [
+                "Id_b95890b5-92e4-432a-b709-a96b40733427"
+              ],
+              "successor_ids": [
+                "Mut_Parallel_Split"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_92c975f141bb2fd4",
+              "predecessor_ids": [
+                "Id_2eb58390b19ea443"
+              ],
+              "successor_ids": [
+                "Id_fb277e08fd503aef"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "matched_neighbors": []
+          }
+        ],
+        "observations": [
+          {
+            "source": "alignment",
+            "description": "exact normalised label"
+          },
+          {
+            "source": "alignment",
+            "description": "exact normalised label"
+          },
+          {
+            "source": "graph",
+            "description": "Direct predecessor and successor context for aligned nodes."
+          },
+          {
+            "source": "graph",
+            "description": "flow removed (1x)",
+            "value": {
+              "before": {
+                "source": "Displays the Looking for room data form",
+                "target": "Selects the room category",
+                "source_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+                "target_id": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847"
+              },
+              "after": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "op": "INSERT_FLOW",
+      "legacy_op": "INSERT_FLOW",
+      "category": 3,
+      "category_name": "Sequence, flow, and branching",
+      "element": "flow",
+      "before": null,
+      "after": {
+        "source": "Capture room requirements",
+        "target": "Selects the room category",
+        "source_id": "Id_2eb58390b19ea443",
+        "target_id": "Id_92c975f141bb2fd4"
+      },
+      "detail": "flow added (1x)",
+      "label": "unmatched",
+      "confidence": "high",
+      "needs_review": false,
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_FLOW",
+        "legacy_type": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Capture room requirements",
+          "target": "Selects the room category",
+          "source_id": "Id_2eb58390b19ea443",
+          "target_id": "Id_92c975f141bb2fd4"
+        },
+        "detail": "flow added (1x)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [
+          {
+            "reference_node_id": null,
+            "variant_node_id": "Id_2eb58390b19ea443",
+            "label": "unmatched",
+            "score": 0.0,
+            "reason": "",
+            "confidence": "high",
+            "needs_review": false
+          },
+          {
+            "reference_node_id": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+            "variant_node_id": "Id_92c975f141bb2fd4",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "exact normalised label",
+            "confidence": "high",
+            "needs_review": false
+          }
+        ],
+        "structural_context": [
+          {
+            "reference": null,
+            "variant": {
+              "node_id": "Id_2eb58390b19ea443",
+              "predecessor_ids": [
+                "Id_d7d13da0d3e0d7d6"
+              ],
+              "successor_ids": [
+                "Id_92c975f141bb2fd4"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "matched_neighbors": []
+          },
+          {
+            "reference": {
+              "node_id": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+              "predecessor_ids": [
+                "Id_b95890b5-92e4-432a-b709-a96b40733427"
+              ],
+              "successor_ids": [
+                "Mut_Parallel_Split"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_92c975f141bb2fd4",
+              "predecessor_ids": [
+                "Id_2eb58390b19ea443"
+              ],
+              "successor_ids": [
+                "Id_fb277e08fd503aef"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "matched_neighbors": []
+          }
+        ],
+        "observations": [
+          {
+            "source": "alignment",
+            "description": "Alignment label: unmatched."
+          },
+          {
+            "source": "alignment",
+            "description": "exact normalised label"
+          },
+          {
+            "source": "graph",
+            "description": "Direct predecessor and successor context for aligned nodes."
+          },
+          {
+            "source": "graph",
+            "description": "flow added (1x)",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "Capture room requirements",
+                "target": "Selects the room category",
+                "source_id": "Id_2eb58390b19ea443",
+                "target_id": "Id_92c975f141bb2fd4"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "op": "INSERT_FLOW",
+      "legacy_op": "INSERT_FLOW",
+      "category": 3,
+      "category_name": "Sequence, flow, and branching",
+      "element": "flow",
+      "before": null,
+      "after": {
+        "source": "Displays the Looking for room data form",
+        "target": "Capture room requirements",
+        "source_id": "Id_d7d13da0d3e0d7d6",
+        "target_id": "Id_2eb58390b19ea443"
+      },
+      "detail": "flow added (1x)",
+      "label": "unmatched",
+      "confidence": "high",
+      "needs_review": false,
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_FLOW",
+        "legacy_type": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Displays the Looking for room data form",
+          "target": "Capture room requirements",
+          "source_id": "Id_d7d13da0d3e0d7d6",
+          "target_id": "Id_2eb58390b19ea443"
+        },
+        "detail": "flow added (1x)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [
+          {
+            "reference_node_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+            "variant_node_id": "Id_d7d13da0d3e0d7d6",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "exact normalised label",
+            "confidence": "high",
+            "needs_review": false
+          },
+          {
+            "reference_node_id": null,
+            "variant_node_id": "Id_2eb58390b19ea443",
+            "label": "unmatched",
+            "score": 0.0,
+            "reason": "",
+            "confidence": "high",
+            "needs_review": false
+          }
+        ],
+        "structural_context": [
+          {
+            "reference": {
+              "node_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+              "predecessor_ids": [
+                "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+              ],
+              "successor_ids": [
+                "Id_1164e919-3f27-4d09-9a69-2a33a2e98847"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_d7d13da0d3e0d7d6",
+              "predecessor_ids": [
+                "Id_2f01bfe3e2587d4d"
+              ],
+              "successor_ids": [
+                "Id_2eb58390b19ea443"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "matched_neighbors": [
+              {
+                "direction": "predecessor",
+                "reference_node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+                "variant_node_id": "Id_2f01bfe3e2587d4d"
+              }
+            ]
+          },
+          {
+            "reference": null,
+            "variant": {
+              "node_id": "Id_2eb58390b19ea443",
+              "predecessor_ids": [
+                "Id_d7d13da0d3e0d7d6"
+              ],
+              "successor_ids": [
+                "Id_92c975f141bb2fd4"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "matched_neighbors": []
+          }
+        ],
+        "observations": [
+          {
+            "source": "alignment",
+            "description": "exact normalised label"
+          },
+          {
+            "source": "alignment",
+            "description": "Alignment label: unmatched."
+          },
+          {
+            "source": "graph",
+            "description": "Direct predecessor and successor context for aligned nodes."
+          },
+          {
+            "source": "graph",
+            "description": "flow added (1x)",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "Displays the Looking for room data form",
+                "target": "Capture room requirements",
+                "source_id": "Id_d7d13da0d3e0d7d6",
+                "target_id": "Id_2eb58390b19ea443"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "op": "INSERT_FLOW",
+      "legacy_op": "INSERT_FLOW",
+      "category": 3,
+      "category_name": "Sequence, flow, and branching",
+      "element": "flow",
+      "before": null,
+      "after": {
+        "source": "Displays the query results to a table",
+        "target": "<end event>",
+        "source_id": "Id_3b061f12594c41f6",
+        "target_id": "Id_76691dd46b99d8f7"
+      },
+      "detail": "flow added (1x)",
+      "label": "unmatched",
+      "confidence": "high",
+      "needs_review": false,
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_FLOW",
+        "legacy_type": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Displays the query results to a table",
+          "target": "<end event>",
+          "source_id": "Id_3b061f12594c41f6",
+          "target_id": "Id_76691dd46b99d8f7"
+        },
+        "detail": "flow added (1x)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [
+          {
+            "reference_node_id": "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598",
+            "variant_node_id": "Id_3b061f12594c41f6",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "exact normalised label",
+            "confidence": "high",
+            "needs_review": false
+          },
+          {
+            "reference_node_id": "Id_b210868a-cf5c-4157-b86e-b21d426d3851",
+            "variant_node_id": "Id_76691dd46b99d8f7",
+            "label": "identical",
+            "score": 0.38,
+            "reason": "structural context 0.00, degree 1.00",
+            "confidence": "medium",
+            "needs_review": false
+          }
+        ],
+        "structural_context": [
+          {
+            "reference": {
+              "node_id": "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598",
+              "predecessor_ids": [
+                "Mut_Parallel_Split"
+              ],
+              "successor_ids": [
+                "Mut_Parallel_Join"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_3b061f12594c41f6",
+              "predecessor_ids": [
+                "Id_fb277e08fd503aef"
+              ],
+              "successor_ids": [
+                "Id_76691dd46b99d8f7"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "matched_neighbors": []
+          },
+          {
+            "reference": {
+              "node_id": "Id_b210868a-cf5c-4157-b86e-b21d426d3851",
+              "predecessor_ids": [
+                "Mut_Parallel_Join"
+              ],
+              "successor_ids": [],
+              "in_degree": 1,
+              "out_degree": 0
+            },
+            "variant": {
+              "node_id": "Id_76691dd46b99d8f7",
+              "predecessor_ids": [
+                "Id_3b061f12594c41f6"
+              ],
+              "successor_ids": [],
+              "in_degree": 1,
+              "out_degree": 0
+            },
+            "matched_neighbors": []
+          }
+        ],
+        "observations": [
+          {
+            "source": "alignment",
+            "description": "exact normalised label"
+          },
+          {
+            "source": "alignment",
+            "description": "structural context 0.00, degree 1.00"
+          },
+          {
+            "source": "graph",
+            "description": "Direct predecessor and successor context for aligned nodes."
+          },
+          {
+            "source": "graph",
+            "description": "flow added (1x)",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "Displays the query results to a table",
+                "target": "<end event>",
+                "source_id": "Id_3b061f12594c41f6",
+                "target_id": "Id_76691dd46b99d8f7"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "op": "INSERT_FLOW",
+      "legacy_op": "INSERT_FLOW",
+      "category": 3,
+      "category_name": "Sequence, flow, and branching",
+      "element": "flow",
+      "before": null,
+      "after": {
+        "source": "Queries to the Rooms database",
+        "target": "Displays the query results to a table",
+        "source_id": "Id_fb277e08fd503aef",
+        "target_id": "Id_3b061f12594c41f6"
+      },
+      "detail": "flow added (1x)",
+      "label": "unmatched",
+      "confidence": "high",
+      "needs_review": false,
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_FLOW",
+        "legacy_type": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Queries to the Rooms database",
+          "target": "Displays the query results to a table",
+          "source_id": "Id_fb277e08fd503aef",
+          "target_id": "Id_3b061f12594c41f6"
+        },
+        "detail": "flow added (1x)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [
+          {
+            "reference_node_id": "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+            "variant_node_id": "Id_fb277e08fd503aef",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "exact normalised label",
+            "confidence": "high",
+            "needs_review": false
+          },
+          {
+            "reference_node_id": "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598",
+            "variant_node_id": "Id_3b061f12594c41f6",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "exact normalised label",
+            "confidence": "high",
+            "needs_review": false
+          }
+        ],
+        "structural_context": [
+          {
+            "reference": {
+              "node_id": "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+              "predecessor_ids": [
+                "Mut_Parallel_Split"
+              ],
+              "successor_ids": [
+                "Mut_Parallel_Join"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_fb277e08fd503aef",
+              "predecessor_ids": [
+                "Id_92c975f141bb2fd4"
+              ],
+              "successor_ids": [
+                "Id_3b061f12594c41f6"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "matched_neighbors": []
+          },
+          {
+            "reference": {
+              "node_id": "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598",
+              "predecessor_ids": [
+                "Mut_Parallel_Split"
+              ],
+              "successor_ids": [
+                "Mut_Parallel_Join"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_3b061f12594c41f6",
+              "predecessor_ids": [
+                "Id_fb277e08fd503aef"
+              ],
+              "successor_ids": [
+                "Id_76691dd46b99d8f7"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "matched_neighbors": []
+          }
+        ],
+        "observations": [
+          {
+            "source": "alignment",
+            "description": "exact normalised label"
+          },
+          {
+            "source": "alignment",
+            "description": "exact normalised label"
+          },
+          {
+            "source": "graph",
+            "description": "Direct predecessor and successor context for aligned nodes."
+          },
+          {
+            "source": "graph",
+            "description": "flow added (1x)",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "Queries to the Rooms database",
+                "target": "Displays the query results to a table",
+                "source_id": "Id_fb277e08fd503aef",
+                "target_id": "Id_3b061f12594c41f6"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "op": "INSERT_FLOW",
+      "legacy_op": "INSERT_FLOW",
+      "category": 3,
+      "category_name": "Sequence, flow, and branching",
+      "element": "flow",
+      "before": null,
+      "after": {
+        "source": "Selects the room category",
+        "target": "Queries to the Rooms database",
+        "source_id": "Id_92c975f141bb2fd4",
+        "target_id": "Id_fb277e08fd503aef"
+      },
+      "detail": "flow added (1x)",
+      "label": "unmatched",
+      "confidence": "high",
+      "needs_review": false,
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_FLOW",
+        "legacy_type": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Selects the room category",
+          "target": "Queries to the Rooms database",
+          "source_id": "Id_92c975f141bb2fd4",
+          "target_id": "Id_fb277e08fd503aef"
+        },
+        "detail": "flow added (1x)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [
+          {
+            "reference_node_id": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+            "variant_node_id": "Id_92c975f141bb2fd4",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "exact normalised label",
+            "confidence": "high",
+            "needs_review": false
+          },
+          {
+            "reference_node_id": "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+            "variant_node_id": "Id_fb277e08fd503aef",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "exact normalised label",
+            "confidence": "high",
+            "needs_review": false
+          }
+        ],
+        "structural_context": [
+          {
+            "reference": {
+              "node_id": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+              "predecessor_ids": [
+                "Id_b95890b5-92e4-432a-b709-a96b40733427"
+              ],
+              "successor_ids": [
+                "Mut_Parallel_Split"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_92c975f141bb2fd4",
+              "predecessor_ids": [
+                "Id_2eb58390b19ea443"
+              ],
+              "successor_ids": [
+                "Id_fb277e08fd503aef"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "matched_neighbors": []
+          },
+          {
+            "reference": {
+              "node_id": "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+              "predecessor_ids": [
+                "Mut_Parallel_Split"
+              ],
+              "successor_ids": [
+                "Mut_Parallel_Join"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_fb277e08fd503aef",
+              "predecessor_ids": [
+                "Id_92c975f141bb2fd4"
+              ],
+              "successor_ids": [
+                "Id_3b061f12594c41f6"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "matched_neighbors": []
+          }
+        ],
+        "observations": [
+          {
+            "source": "alignment",
+            "description": "exact normalised label"
+          },
+          {
+            "source": "alignment",
+            "description": "exact normalised label"
+          },
+          {
+            "source": "graph",
+            "description": "Direct predecessor and successor context for aligned nodes."
+          },
+          {
+            "source": "graph",
+            "description": "flow added (1x)",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "Selects the room category",
+                "target": "Queries to the Rooms database",
+                "source_id": "Id_92c975f141bb2fd4",
+                "target_id": "Id_fb277e08fd503aef"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "op": "SEQUENTIALIZE",
+      "legacy_op": "SEQUENTIALIZE",
+      "category": 3,
+      "category_name": "Sequence, flow, and branching",
+      "element": "node",
+      "before": {
+        "nodes": [
+          "Queries to the Rooms database",
+          "Displays the query results to a table"
+        ],
+        "node_ids": [
+          "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+          "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598"
+        ]
+      },
+      "after": {
+        "nodes": [
+          "Queries to the Rooms database",
+          "Displays the query results to a table"
+        ],
+        "node_ids": [
+          "Id_fb277e08fd503aef",
+          "Id_3b061f12594c41f6"
+        ]
+      },
+      "detail": "\"Queries to the Rooms database\" and \"Displays the query results to a table\" made sequential from parallel",
+      "confidence": "high",
+      "needs_review": false,
+      "schema_version": "change-v1",
+      "change": {
+        "type": "SEQUENTIALIZE",
+        "legacy_type": "SEQUENTIALIZE",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "node",
+        "before": {
+          "nodes": [
+            "Queries to the Rooms database",
+            "Displays the query results to a table"
+          ],
+          "node_ids": [
+            "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+            "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598"
+          ]
+        },
+        "after": {
+          "nodes": [
+            "Queries to the Rooms database",
+            "Displays the query results to a table"
+          ],
+          "node_ids": [
+            "Id_fb277e08fd503aef",
+            "Id_3b061f12594c41f6"
+          ]
+        },
+        "detail": "\"Queries to the Rooms database\" and \"Displays the query results to a table\" made sequential from parallel",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [
+          {
+            "reference_node_id": "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+            "variant_node_id": "Id_fb277e08fd503aef",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "exact normalised label",
+            "confidence": "high",
+            "needs_review": false
+          },
+          {
+            "reference_node_id": "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598",
+            "variant_node_id": "Id_3b061f12594c41f6",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "exact normalised label",
+            "confidence": "high",
+            "needs_review": false
+          }
+        ],
+        "structural_context": [
+          {
+            "reference": {
+              "node_id": "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+              "predecessor_ids": [
+                "Mut_Parallel_Split"
+              ],
+              "successor_ids": [
+                "Mut_Parallel_Join"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_fb277e08fd503aef",
+              "predecessor_ids": [
+                "Id_92c975f141bb2fd4"
+              ],
+              "successor_ids": [
+                "Id_3b061f12594c41f6"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "matched_neighbors": []
+          },
+          {
+            "reference": {
+              "node_id": "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598",
+              "predecessor_ids": [
+                "Mut_Parallel_Split"
+              ],
+              "successor_ids": [
+                "Mut_Parallel_Join"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_3b061f12594c41f6",
+              "predecessor_ids": [
+                "Id_fb277e08fd503aef"
+              ],
+              "successor_ids": [
+                "Id_76691dd46b99d8f7"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "matched_neighbors": []
+          }
+        ],
+        "observations": [
+          {
+            "source": "alignment",
+            "description": "exact normalised label"
+          },
+          {
+            "source": "alignment",
+            "description": "exact normalised label"
+          },
+          {
+            "source": "graph",
+            "description": "Direct predecessor and successor context for aligned nodes."
+          },
+          {
+            "source": "graph",
+            "description": "\"Queries to the Rooms database\" and \"Displays the query results to a table\" made sequential from parallel",
+            "value": {
+              "before": {
+                "nodes": [
+                  "Queries to the Rooms database",
+                  "Displays the query results to a table"
+                ],
+                "node_ids": [
+                  "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+                  "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598"
+                ]
+              },
+              "after": {
+                "nodes": [
+                  "Queries to the Rooms database",
+                  "Displays the query results to a table"
+                ],
+                "node_ids": [
+                  "Id_fb277e08fd503aef",
+                  "Id_3b061f12594c41f6"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "op": "INLINE_SUBPROCESS",
+      "legacy_op": "INLINE_SUBPROCESS",
+      "category": 4,
+      "category_name": "Sub-process structure",
+      "element": "subprocess",
+      "before": {
+        "subprocess": "Retrieve room availability",
+        "subprocess_id": "Mut_Subprocess"
+      },
+      "after": {
+        "tasks": [
+          "Reads the Room database",
+          "Wants Looking for room data"
+        ],
+        "task_ids": [
+          "Id_2f01bfe3e2587d4d",
+          "Id_6091b7f1f603c290"
+        ]
+      },
+      "detail": "sub-process \"Retrieve room availability\" inlined into root tasks ['Reads the Room database', 'Wants Looking for room data']",
+      "confidence": "high",
+      "needs_review": false,
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INLINE_SUBPROCESS",
+        "legacy_type": "INLINE_SUBPROCESS",
+        "category": 4,
+        "category_name": "Sub-process structure",
+        "element": "subprocess",
+        "before": {
+          "subprocess": "Retrieve room availability",
+          "subprocess_id": "Mut_Subprocess"
+        },
+        "after": {
+          "tasks": [
+            "Reads the Room database",
+            "Wants Looking for room data"
+          ],
+          "task_ids": [
+            "Id_2f01bfe3e2587d4d",
+            "Id_6091b7f1f603c290"
+          ]
+        },
+        "detail": "sub-process \"Retrieve room availability\" inlined into root tasks ['Reads the Room database', 'Wants Looking for room data']",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [
+          {
+            "reference_node_id": "Mut_Subprocess",
+            "variant_node_id": null,
+            "label": "unmatched",
+            "score": 0.0,
+            "reason": "",
+            "confidence": "high",
+            "needs_review": false
+          },
+          {
+            "reference_node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+            "variant_node_id": "Id_2f01bfe3e2587d4d",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "exact normalised label",
+            "confidence": "high",
+            "needs_review": false
+          },
+          {
+            "reference_node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "variant_node_id": "Id_6091b7f1f603c290",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "exact normalised label",
+            "confidence": "high",
+            "needs_review": false
+          }
+        ],
+        "structural_context": [
+          {
+            "reference": {
+              "node_id": "Mut_Subprocess",
+              "predecessor_ids": [],
+              "successor_ids": [],
+              "in_degree": 0,
+              "out_degree": 0
+            },
+            "variant": null,
+            "matched_neighbors": []
+          },
+          {
+            "reference": {
+              "node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+              "predecessor_ids": [
+                "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+              ],
+              "successor_ids": [
+                "Id_b95890b5-92e4-432a-b709-a96b40733427"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_2f01bfe3e2587d4d",
+              "predecessor_ids": [
+                "Id_6091b7f1f603c290"
+              ],
+              "successor_ids": [
+                "Id_d7d13da0d3e0d7d6"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "matched_neighbors": [
+              {
+                "direction": "predecessor",
+                "reference_node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+                "variant_node_id": "Id_6091b7f1f603c290"
+              },
+              {
+                "direction": "successor",
+                "reference_node_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+                "variant_node_id": "Id_d7d13da0d3e0d7d6"
+              }
+            ]
+          },
+          {
+            "reference": {
+              "node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+              "predecessor_ids": [
+                "Id_92cb515c-ae81-4364-a587-772f1bcc50f5"
+              ],
+              "successor_ids": [
+                "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_6091b7f1f603c290",
+              "predecessor_ids": [
+                "Id_16727a9a68df34b7"
+              ],
+              "successor_ids": [
+                "Id_2f01bfe3e2587d4d"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "matched_neighbors": [
+              {
+                "direction": "predecessor",
+                "reference_node_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+                "variant_node_id": "Id_16727a9a68df34b7"
+              },
+              {
+                "direction": "successor",
+                "reference_node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+                "variant_node_id": "Id_2f01bfe3e2587d4d"
+              }
+            ]
+          }
+        ],
+        "observations": [
+          {
+            "source": "alignment",
+            "description": "Alignment label: unmatched."
+          },
+          {
+            "source": "alignment",
+            "description": "exact normalised label"
+          },
+          {
+            "source": "alignment",
+            "description": "exact normalised label"
+          },
+          {
+            "source": "graph",
+            "description": "Direct predecessor and successor context for aligned nodes."
+          },
+          {
+            "source": "operation",
+            "description": "sub-process \"Retrieve room availability\" inlined into root tasks ['Reads the Room database', 'Wants Looking for room data']",
+            "value": {
+              "before": {
+                "subprocess": "Retrieve room availability",
+                "subprocess_id": "Mut_Subprocess"
+              },
+              "after": {
+                "tasks": [
+                  "Reads the Room database",
+                  "Wants Looking for room data"
+                ],
+                "task_ids": [
+                  "Id_2f01bfe3e2587d4d",
+                  "Id_6091b7f1f603c290"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "op": "DATA_CHANGE",
+      "legacy_op": "DATA_CHANGE",
+      "category": 5,
+      "category_name": "Data and cross-pool communication",
+      "element": "data",
+      "before": null,
+      "after": {
+        "id": "Id_6e81b73e94fc0c70",
+        "name": "Room Search Request",
+        "kind": "data_object",
+        "connected_nodes": []
+      },
+      "detail": "data object added: \"Room Search Request\"",
+      "confidence": "high",
+      "needs_review": false,
+      "schema_version": "change-v1",
+      "change": {
+        "type": "DATA_CHANGE",
+        "legacy_type": "DATA_CHANGE",
+        "category": 5,
+        "category_name": "Data and cross-pool communication",
+        "element": "data",
+        "before": null,
+        "after": {
+          "id": "Id_6e81b73e94fc0c70",
+          "name": "Room Search Request",
+          "kind": "data_object",
+          "connected_nodes": []
+        },
+        "detail": "data object added: \"Room Search Request\"",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "data",
+            "description": "data object added: \"Room Search Request\"",
+            "value": {
+              "before": null,
+              "after": {
+                "id": "Id_6e81b73e94fc0c70",
+                "name": "Room Search Request",
+                "kind": "data_object",
+                "connected_nodes": []
+              }
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "ground_truth_operations": [
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "DELETE_NODE",
+        "legacy_type": "DELETE",
+        "category": 1,
+        "category_name": "Steps (tasks and events)",
+        "element": "node",
+        "before": {
+          "id": "Mut_Parallel_Join",
+          "name": "Room search complete",
+          "kind": "and",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "lane": "System",
+          "pool": "Looking for room data"
+        },
+        "after": null,
+        "detail": "removed and: Room search complete",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "removed and: Room search complete",
+            "value": {
+              "before": {
+                "id": "Mut_Parallel_Join",
+                "name": "Room search complete",
+                "kind": "and",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "none",
+                "lane": "System",
+                "pool": "Looking for room data"
+              },
+              "after": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "DELETE_NODE",
+        "legacy_type": "DELETE",
+        "category": 1,
+        "category_name": "Steps (tasks and events)",
+        "element": "node",
+        "before": {
+          "id": "Mut_Parallel_Split",
+          "name": "Start room search",
+          "kind": "and",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "lane": "System",
+          "pool": "Looking for room data"
+        },
+        "after": null,
+        "detail": "removed and: Start room search",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "removed and: Start room search",
+            "value": {
+              "before": {
+                "id": "Mut_Parallel_Split",
+                "name": "Start room search",
+                "kind": "and",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "none",
+                "lane": "System",
+                "pool": "Looking for room data"
+              },
+              "after": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "DELETE_NODE",
+        "legacy_type": "DELETE",
+        "category": 1,
+        "category_name": "Steps (tasks and events)",
+        "element": "node",
+        "before": {
+          "id": "Mut_Subprocess",
+          "name": "Retrieve room availability",
+          "kind": "subprocess",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "lane": "System",
+          "pool": "Looking for room data"
+        },
+        "after": null,
+        "detail": "removed subprocess: Retrieve room availability",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "removed subprocess: Retrieve room availability",
+            "value": {
+              "before": {
+                "id": "Mut_Subprocess",
+                "name": "Retrieve room availability",
+                "kind": "subprocess",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "none",
+                "lane": "System",
+                "pool": "Looking for room data"
+              },
+              "after": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_NODE",
+        "legacy_type": "INSERT",
+        "category": 1,
+        "category_name": "Steps (tasks and events)",
+        "element": "node",
+        "before": null,
+        "after": {
+          "id": "Id_2eb58390b19ea443",
+          "name": "Capture room requirements",
+          "kind": "task",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "lane": "FO",
+          "pool": "Looking for room data"
+        },
+        "detail": "added task: Capture room requirements",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "added task: Capture room requirements",
+            "value": {
+              "before": null,
+              "after": {
+                "id": "Id_2eb58390b19ea443",
+                "name": "Capture room requirements",
+                "kind": "task",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "none",
+                "lane": "FO",
+                "pool": "Looking for room data"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "DELETE_FLOW",
+        "legacy_type": "DELETE_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": {
+          "source": "Displays the Looking for room data form",
+          "target": "Selects the room category",
+          "source_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+          "target_id": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+          "condition": "",
+          "is_default": false
+        },
+        "after": null,
+        "detail": "flow removed from \"Displays the Looking for room data form\" to \"Selects the room category\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow removed from \"Displays the Looking for room data form\" to \"Selects the room category\" (1x)",
+            "value": {
+              "before": {
+                "source": "Displays the Looking for room data form",
+                "target": "Selects the room category",
+                "source_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+                "target_id": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+                "condition": "",
+                "is_default": false
+              },
+              "after": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_FLOW",
+        "legacy_type": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Capture room requirements",
+          "target": "Selects the room category",
+          "source_id": "Id_2eb58390b19ea443",
+          "target_id": "Id_92c975f141bb2fd4",
+          "condition": "",
+          "is_default": false
+        },
+        "detail": "flow added from \"Capture room requirements\" to \"Selects the room category\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow added from \"Capture room requirements\" to \"Selects the room category\" (1x)",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "Capture room requirements",
+                "target": "Selects the room category",
+                "source_id": "Id_2eb58390b19ea443",
+                "target_id": "Id_92c975f141bb2fd4",
+                "condition": "",
+                "is_default": false
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_FLOW",
+        "legacy_type": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Displays the Looking for room data form",
+          "target": "Capture room requirements",
+          "source_id": "Id_d7d13da0d3e0d7d6",
+          "target_id": "Id_2eb58390b19ea443",
+          "condition": "",
+          "is_default": false
+        },
+        "detail": "flow added from \"Displays the Looking for room data form\" to \"Capture room requirements\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow added from \"Displays the Looking for room data form\" to \"Capture room requirements\" (1x)",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "Displays the Looking for room data form",
+                "target": "Capture room requirements",
+                "source_id": "Id_d7d13da0d3e0d7d6",
+                "target_id": "Id_2eb58390b19ea443",
+                "condition": "",
+                "is_default": false
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_FLOW",
+        "legacy_type": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Displays the query results to a table",
+          "target": "<end event>",
+          "source_id": "Id_3b061f12594c41f6",
+          "target_id": "Id_76691dd46b99d8f7",
+          "condition": "",
+          "is_default": false
+        },
+        "detail": "flow added from \"Displays the query results to a table\" to \"<end event>\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow added from \"Displays the query results to a table\" to \"<end event>\" (1x)",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "Displays the query results to a table",
+                "target": "<end event>",
+                "source_id": "Id_3b061f12594c41f6",
+                "target_id": "Id_76691dd46b99d8f7",
+                "condition": "",
+                "is_default": false
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_FLOW",
+        "legacy_type": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Queries to the Rooms database",
+          "target": "Displays the query results to a table",
+          "source_id": "Id_fb277e08fd503aef",
+          "target_id": "Id_3b061f12594c41f6",
+          "condition": "",
+          "is_default": false
+        },
+        "detail": "flow added from \"Queries to the Rooms database\" to \"Displays the query results to a table\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow added from \"Queries to the Rooms database\" to \"Displays the query results to a table\" (1x)",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "Queries to the Rooms database",
+                "target": "Displays the query results to a table",
+                "source_id": "Id_fb277e08fd503aef",
+                "target_id": "Id_3b061f12594c41f6",
+                "condition": "",
+                "is_default": false
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_FLOW",
+        "legacy_type": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Selects the room category",
+          "target": "Queries to the Rooms database",
+          "source_id": "Id_92c975f141bb2fd4",
+          "target_id": "Id_fb277e08fd503aef",
+          "condition": "",
+          "is_default": false
+        },
+        "detail": "flow added from \"Selects the room category\" to \"Queries to the Rooms database\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow added from \"Selects the room category\" to \"Queries to the Rooms database\" (1x)",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "Selects the room category",
+                "target": "Queries to the Rooms database",
+                "source_id": "Id_92c975f141bb2fd4",
+                "target_id": "Id_fb277e08fd503aef",
+                "condition": "",
+                "is_default": false
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "SEQUENTIALIZE",
+        "legacy_type": "SEQUENTIALIZE",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "node",
+        "before": {
+          "nodes": [
+            "Queries to the Rooms database",
+            "Displays the query results to a table"
+          ],
+          "node_ids": [
+            "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+            "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598"
+          ]
+        },
+        "after": {
+          "nodes": [
+            "Queries to the Rooms database",
+            "Displays the query results to a table"
+          ],
+          "node_ids": [
+            "Id_fb277e08fd503aef",
+            "Id_3b061f12594c41f6"
+          ]
+        },
+        "detail": "\"Queries to the Rooms database\" and \"Displays the query results to a table\" sequentialized",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "\"Queries to the Rooms database\" and \"Displays the query results to a table\" sequentialized",
+            "value": {
+              "before": {
+                "nodes": [
+                  "Queries to the Rooms database",
+                  "Displays the query results to a table"
+                ],
+                "node_ids": [
+                  "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+                  "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598"
+                ]
+              },
+              "after": {
+                "nodes": [
+                  "Queries to the Rooms database",
+                  "Displays the query results to a table"
+                ],
+                "node_ids": [
+                  "Id_fb277e08fd503aef",
+                  "Id_3b061f12594c41f6"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INLINE_SUBPROCESS",
+        "legacy_type": "INLINE_SUBPROCESS",
+        "category": 4,
+        "category_name": "Sub-process structure",
+        "element": "subprocess",
+        "before": {
+          "subprocess": "Retrieve room availability",
+          "subprocess_id": "Mut_Subprocess"
+        },
+        "after": {
+          "tasks": [
+            "Wants Looking for room data",
+            "Reads the Room database"
+          ],
+          "task_ids": [
+            "Id_6091b7f1f603c290",
+            "Id_2f01bfe3e2587d4d"
+          ]
+        },
+        "detail": "sub-process \"Retrieve room availability\" inlined",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "sub-process \"Retrieve room availability\" inlined",
+            "value": {
+              "before": {
+                "subprocess": "Retrieve room availability",
+                "subprocess_id": "Mut_Subprocess"
+              },
+              "after": {
+                "tasks": [
+                  "Wants Looking for room data",
+                  "Reads the Room database"
+                ],
+                "task_ids": [
+                  "Id_6091b7f1f603c290",
+                  "Id_2f01bfe3e2587d4d"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "DATA_CHANGE",
+        "legacy_type": "DATA_CHANGE",
+        "category": 5,
+        "category_name": "Data and cross-pool communication",
+        "element": "data",
+        "before": null,
+        "after": {
+          "id": "Id_6e81b73e94fc0c70",
+          "name": "Room Search Request",
+          "kind": "data_object",
+          "connected_nodes": []
+        },
+        "detail": "data object added: \"Room Search Request\"",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "data object added: \"Room Search Request\"",
+            "value": {
+              "before": null,
+              "after": {
+                "id": "Id_6e81b73e94fc0c70",
+                "name": "Room Search Request",
+                "kind": "data_object",
+                "connected_nodes": []
+              }
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "comparison": {
+    "mode": "A",
+    "alignment_strategy": "hybrid",
+    "reference": {
+      "id": "Id_5131e569-49e0-41c1-9c14-3898e24a35bc",
+      "name": "reference_k4.bpmn",
+      "source": "C:\\Users\\User\\Documents\\Kuliah\\Semester 5\\Sistem Enterprise\\bpmndiff\\dataset\\synthetic_taxonomy\\57\\reference_k4.bpmn",
+      "format": "bpmn",
+      "pool": "Looking for room data",
+      "stats": {
+        "nodes": 11,
+        "edges": 10,
+        "tasks": 7,
+        "gateways": 2,
+        "events": 2,
+        "lanes": 2,
+        "message_flows": 0,
+        "data_elements": 7
+      }
+    },
+    "variant": {
+      "id": "Id_4e6fc81b1f2a1dfe",
+      "name": "k4_newids.bpmn",
+      "source": "C:\\Users\\User\\Documents\\Kuliah\\Semester 5\\Sistem Enterprise\\bpmndiff\\dataset\\synthetic_taxonomy\\57\\k4_newids.bpmn",
+      "format": "bpmn",
+      "pool": "Looking for room data",
+      "stats": {
+        "nodes": 9,
+        "edges": 8,
+        "tasks": 7,
+        "gateways": 0,
+        "events": 2,
+        "lanes": 2,
+        "message_flows": 0,
+        "data_elements": 8
+      }
+    },
+    "alignment": {
+      "counts": {
+        "identical": 8,
+        "synonym": 0,
+        "meaning_changed": 0,
+        "unmatched": 4,
+        "matched": 8,
+        "needs_review": 0
+      },
+      "pairs": [
+        {
+          "a": "Displays the Looking for room data form",
+          "b": "Displays the Looking for room data form",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+          "b_id": "Id_d7d13da0d3e0d7d6"
+        },
+        {
+          "a": "Displays the query results to a table",
+          "b": "Displays the query results to a table",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598",
+          "b_id": "Id_3b061f12594c41f6"
+        },
+        {
+          "a": "Queries to the Rooms database",
+          "b": "Queries to the Rooms database",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+          "b_id": "Id_fb277e08fd503aef"
+        },
+        {
+          "a": "Reads the Room database",
+          "b": "Reads the Room database",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+          "b_id": "Id_2f01bfe3e2587d4d"
+        },
+        {
+          "a": "Selects the room category",
+          "b": "Selects the room category",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+          "b_id": "Id_92c975f141bb2fd4"
+        },
+        {
+          "a": "Wants Looking for room data",
+          "b": "Wants Looking for room data",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+          "b_id": "Id_6091b7f1f603c290"
+        },
+        {
+          "a": "<start event>",
+          "b": "<start event>",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "structural context 1.00, degree 1.00",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+          "b_id": "Id_16727a9a68df34b7"
+        },
+        {
+          "a": "<end event>",
+          "b": "<end event>",
+          "label": "identical",
+          "score": 0.38,
+          "reason": "structural context 0.00, degree 1.00",
+          "confidence": "medium",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_b210868a-cf5c-4157-b86e-b21d426d3851",
+          "b_id": "Id_76691dd46b99d8f7"
+        },
+        {
+          "a": "Start room search",
+          "b": null,
+          "label": "unmatched",
+          "score": 0.0,
+          "reason": "",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Mut_Parallel_Split"
+        },
+        {
+          "a": "Room search complete",
+          "b": null,
+          "label": "unmatched",
+          "score": 0.0,
+          "reason": "",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Mut_Parallel_Join"
+        },
+        {
+          "a": "Retrieve room availability",
+          "b": null,
+          "label": "unmatched",
+          "score": 0.0,
+          "reason": "",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Mut_Subprocess"
+        },
+        {
+          "a": null,
+          "b": "Capture room requirements",
+          "label": "unmatched",
+          "score": 0.0,
+          "reason": "",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "b_id": "Id_2eb58390b19ea443"
+        }
+      ]
+    },
+    "change_schema_version": "change-v1",
+    "operations": [
+      {
+        "op": "DELETE_NODE",
+        "legacy_op": "DELETE",
+        "category": 1,
+        "category_name": "Steps (tasks and events)",
+        "element": "node",
+        "before": {
+          "id": "Mut_Parallel_Join",
+          "name": "Room search complete",
+          "kind": "and",
+          "kind_label": "parallel gateway (AND)",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "attached_to": null,
+          "cancel_activity": true,
+          "lane": "System",
+          "pool": "Looking for room data"
+        },
+        "after": null,
+        "detail": "removed parallel gateway (AND)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false,
+        "schema_version": "change-v1",
+        "change": {
+          "type": "DELETE_NODE",
+          "legacy_type": "DELETE",
+          "category": 1,
+          "category_name": "Steps (tasks and events)",
+          "element": "node",
+          "before": {
+            "id": "Mut_Parallel_Join",
+            "name": "Room search complete",
+            "kind": "and",
+            "kind_label": "parallel gateway (AND)",
+            "task_type": "abstract",
+            "event_definition": "none",
+            "marker": "none",
+            "attached_to": null,
+            "cancel_activity": true,
+            "lane": "System",
+            "pool": "Looking for room data"
+          },
+          "after": null,
+          "detail": "removed parallel gateway (AND)",
+          "label": "unmatched",
+          "confidence": "high",
+          "needs_review": false
+        },
+        "evidence": {
+          "alignment": [
+            {
+              "reference_node_id": "Mut_Parallel_Join",
+              "variant_node_id": null,
+              "label": "unmatched",
+              "score": 0.0,
+              "reason": "",
+              "confidence": "high",
+              "needs_review": false
+            }
+          ],
+          "structural_context": [
+            {
+              "reference": {
+                "node_id": "Mut_Parallel_Join",
+                "predecessor_ids": [
+                  "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+                  "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598"
+                ],
+                "successor_ids": [
+                  "Id_b210868a-cf5c-4157-b86e-b21d426d3851"
+                ],
+                "in_degree": 2,
+                "out_degree": 1
+              },
+              "variant": null,
+              "matched_neighbors": []
+            }
+          ],
+          "observations": [
+            {
+              "source": "alignment",
+              "description": "Alignment label: unmatched."
+            },
+            {
+              "source": "graph",
+              "description": "Direct predecessor and successor context for aligned nodes."
+            },
+            {
+              "source": "operation",
+              "description": "removed parallel gateway (AND)",
+              "value": {
+                "before": {
+                  "id": "Mut_Parallel_Join",
+                  "name": "Room search complete",
+                  "kind": "and",
+                  "kind_label": "parallel gateway (AND)",
+                  "task_type": "abstract",
+                  "event_definition": "none",
+                  "marker": "none",
+                  "attached_to": null,
+                  "cancel_activity": true,
+                  "lane": "System",
+                  "pool": "Looking for room data"
+                },
+                "after": null
+              }
+            }
+          ]
+        }
+      },
+      {
+        "op": "DELETE_NODE",
+        "legacy_op": "DELETE",
+        "category": 1,
+        "category_name": "Steps (tasks and events)",
+        "element": "node",
+        "before": {
+          "id": "Mut_Parallel_Split",
+          "name": "Start room search",
+          "kind": "and",
+          "kind_label": "parallel gateway (AND)",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "attached_to": null,
+          "cancel_activity": true,
+          "lane": "System",
+          "pool": "Looking for room data"
+        },
+        "after": null,
+        "detail": "removed parallel gateway (AND)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false,
+        "schema_version": "change-v1",
+        "change": {
+          "type": "DELETE_NODE",
+          "legacy_type": "DELETE",
+          "category": 1,
+          "category_name": "Steps (tasks and events)",
+          "element": "node",
+          "before": {
+            "id": "Mut_Parallel_Split",
+            "name": "Start room search",
+            "kind": "and",
+            "kind_label": "parallel gateway (AND)",
+            "task_type": "abstract",
+            "event_definition": "none",
+            "marker": "none",
+            "attached_to": null,
+            "cancel_activity": true,
+            "lane": "System",
+            "pool": "Looking for room data"
+          },
+          "after": null,
+          "detail": "removed parallel gateway (AND)",
+          "label": "unmatched",
+          "confidence": "high",
+          "needs_review": false
+        },
+        "evidence": {
+          "alignment": [
+            {
+              "reference_node_id": "Mut_Parallel_Split",
+              "variant_node_id": null,
+              "label": "unmatched",
+              "score": 0.0,
+              "reason": "",
+              "confidence": "high",
+              "needs_review": false
+            }
+          ],
+          "structural_context": [
+            {
+              "reference": {
+                "node_id": "Mut_Parallel_Split",
+                "predecessor_ids": [
+                  "Id_1164e919-3f27-4d09-9a69-2a33a2e98847"
+                ],
+                "successor_ids": [
+                  "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+                  "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598"
+                ],
+                "in_degree": 1,
+                "out_degree": 2
+              },
+              "variant": null,
+              "matched_neighbors": []
+            }
+          ],
+          "observations": [
+            {
+              "source": "alignment",
+              "description": "Alignment label: unmatched."
+            },
+            {
+              "source": "graph",
+              "description": "Direct predecessor and successor context for aligned nodes."
+            },
+            {
+              "source": "operation",
+              "description": "removed parallel gateway (AND)",
+              "value": {
+                "before": {
+                  "id": "Mut_Parallel_Split",
+                  "name": "Start room search",
+                  "kind": "and",
+                  "kind_label": "parallel gateway (AND)",
+                  "task_type": "abstract",
+                  "event_definition": "none",
+                  "marker": "none",
+                  "attached_to": null,
+                  "cancel_activity": true,
+                  "lane": "System",
+                  "pool": "Looking for room data"
+                },
+                "after": null
+              }
+            }
+          ]
+        }
+      },
+      {
+        "op": "DELETE_NODE",
+        "legacy_op": "DELETE",
+        "category": 1,
+        "category_name": "Steps (tasks and events)",
+        "element": "node",
+        "before": {
+          "id": "Mut_Subprocess",
+          "name": "Retrieve room availability",
+          "kind": "subprocess",
+          "kind_label": "subprocess",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "attached_to": null,
+          "cancel_activity": true,
+          "lane": "System",
+          "pool": "Looking for room data"
+        },
+        "after": null,
+        "detail": "removed subprocess",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false,
+        "schema_version": "change-v1",
+        "change": {
+          "type": "DELETE_NODE",
+          "legacy_type": "DELETE",
+          "category": 1,
+          "category_name": "Steps (tasks and events)",
+          "element": "node",
+          "before": {
+            "id": "Mut_Subprocess",
+            "name": "Retrieve room availability",
+            "kind": "subprocess",
+            "kind_label": "subprocess",
+            "task_type": "abstract",
+            "event_definition": "none",
+            "marker": "none",
+            "attached_to": null,
+            "cancel_activity": true,
+            "lane": "System",
+            "pool": "Looking for room data"
+          },
+          "after": null,
+          "detail": "removed subprocess",
+          "label": "unmatched",
+          "confidence": "high",
+          "needs_review": false
+        },
+        "evidence": {
+          "alignment": [
+            {
+              "reference_node_id": "Mut_Subprocess",
+              "variant_node_id": null,
+              "label": "unmatched",
+              "score": 0.0,
+              "reason": "",
+              "confidence": "high",
+              "needs_review": false
+            }
+          ],
+          "structural_context": [
+            {
+              "reference": {
+                "node_id": "Mut_Subprocess",
+                "predecessor_ids": [],
+                "successor_ids": [],
+                "in_degree": 0,
+                "out_degree": 0
+              },
+              "variant": null,
+              "matched_neighbors": []
+            }
+          ],
+          "observations": [
+            {
+              "source": "alignment",
+              "description": "Alignment label: unmatched."
+            },
+            {
+              "source": "graph",
+              "description": "Direct predecessor and successor context for aligned nodes."
+            },
+            {
+              "source": "operation",
+              "description": "removed subprocess",
+              "value": {
+                "before": {
+                  "id": "Mut_Subprocess",
+                  "name": "Retrieve room availability",
+                  "kind": "subprocess",
+                  "kind_label": "subprocess",
+                  "task_type": "abstract",
+                  "event_definition": "none",
+                  "marker": "none",
+                  "attached_to": null,
+                  "cancel_activity": true,
+                  "lane": "System",
+                  "pool": "Looking for room data"
+                },
+                "after": null
+              }
+            }
+          ]
+        }
+      },
+      {
+        "op": "INSERT_NODE",
+        "legacy_op": "INSERT",
+        "category": 1,
+        "category_name": "Steps (tasks and events)",
+        "element": "node",
+        "before": null,
+        "after": {
+          "id": "Id_2eb58390b19ea443",
+          "name": "Capture room requirements",
+          "kind": "task",
+          "kind_label": "task",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "attached_to": null,
+          "cancel_activity": true,
+          "lane": "FO",
+          "pool": "Looking for room data"
+        },
+        "detail": "added task",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false,
+        "schema_version": "change-v1",
+        "change": {
+          "type": "INSERT_NODE",
+          "legacy_type": "INSERT",
+          "category": 1,
+          "category_name": "Steps (tasks and events)",
+          "element": "node",
+          "before": null,
+          "after": {
+            "id": "Id_2eb58390b19ea443",
+            "name": "Capture room requirements",
+            "kind": "task",
+            "kind_label": "task",
+            "task_type": "abstract",
+            "event_definition": "none",
+            "marker": "none",
+            "attached_to": null,
+            "cancel_activity": true,
+            "lane": "FO",
+            "pool": "Looking for room data"
+          },
+          "detail": "added task",
+          "label": "unmatched",
+          "confidence": "high",
+          "needs_review": false
+        },
+        "evidence": {
+          "alignment": [
+            {
+              "reference_node_id": null,
+              "variant_node_id": "Id_2eb58390b19ea443",
+              "label": "unmatched",
+              "score": 0.0,
+              "reason": "",
+              "confidence": "high",
+              "needs_review": false
+            }
+          ],
+          "structural_context": [
+            {
+              "reference": null,
+              "variant": {
+                "node_id": "Id_2eb58390b19ea443",
+                "predecessor_ids": [
+                  "Id_d7d13da0d3e0d7d6"
+                ],
+                "successor_ids": [
+                  "Id_92c975f141bb2fd4"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "matched_neighbors": []
+            }
+          ],
+          "observations": [
+            {
+              "source": "alignment",
+              "description": "Alignment label: unmatched."
+            },
+            {
+              "source": "graph",
+              "description": "Direct predecessor and successor context for aligned nodes."
+            },
+            {
+              "source": "operation",
+              "description": "added task",
+              "value": {
+                "before": null,
+                "after": {
+                  "id": "Id_2eb58390b19ea443",
+                  "name": "Capture room requirements",
+                  "kind": "task",
+                  "kind_label": "task",
+                  "task_type": "abstract",
+                  "event_definition": "none",
+                  "marker": "none",
+                  "attached_to": null,
+                  "cancel_activity": true,
+                  "lane": "FO",
+                  "pool": "Looking for room data"
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "op": "DELETE_FLOW",
+        "legacy_op": "DELETE_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": {
+          "source": "Displays the Looking for room data form",
+          "target": "Selects the room category",
+          "source_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+          "target_id": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847"
+        },
+        "after": null,
+        "detail": "flow removed (1x)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false,
+        "schema_version": "change-v1",
+        "change": {
+          "type": "DELETE_FLOW",
+          "legacy_type": "DELETE_FLOW",
+          "category": 3,
+          "category_name": "Sequence, flow, and branching",
+          "element": "flow",
+          "before": {
+            "source": "Displays the Looking for room data form",
+            "target": "Selects the room category",
+            "source_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+            "target_id": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847"
+          },
+          "after": null,
+          "detail": "flow removed (1x)",
+          "label": "unmatched",
+          "confidence": "high",
+          "needs_review": false
+        },
+        "evidence": {
+          "alignment": [
+            {
+              "reference_node_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+              "variant_node_id": "Id_d7d13da0d3e0d7d6",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "exact normalised label",
+              "confidence": "high",
+              "needs_review": false
+            },
+            {
+              "reference_node_id": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+              "variant_node_id": "Id_92c975f141bb2fd4",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "exact normalised label",
+              "confidence": "high",
+              "needs_review": false
+            }
+          ],
+          "structural_context": [
+            {
+              "reference": {
+                "node_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+                "predecessor_ids": [
+                  "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+                ],
+                "successor_ids": [
+                  "Id_1164e919-3f27-4d09-9a69-2a33a2e98847"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_d7d13da0d3e0d7d6",
+                "predecessor_ids": [
+                  "Id_2f01bfe3e2587d4d"
+                ],
+                "successor_ids": [
+                  "Id_2eb58390b19ea443"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "matched_neighbors": [
+                {
+                  "direction": "predecessor",
+                  "reference_node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+                  "variant_node_id": "Id_2f01bfe3e2587d4d"
+                }
+              ]
+            },
+            {
+              "reference": {
+                "node_id": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+                "predecessor_ids": [
+                  "Id_b95890b5-92e4-432a-b709-a96b40733427"
+                ],
+                "successor_ids": [
+                  "Mut_Parallel_Split"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_92c975f141bb2fd4",
+                "predecessor_ids": [
+                  "Id_2eb58390b19ea443"
+                ],
+                "successor_ids": [
+                  "Id_fb277e08fd503aef"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "matched_neighbors": []
+            }
+          ],
+          "observations": [
+            {
+              "source": "alignment",
+              "description": "exact normalised label"
+            },
+            {
+              "source": "alignment",
+              "description": "exact normalised label"
+            },
+            {
+              "source": "graph",
+              "description": "Direct predecessor and successor context for aligned nodes."
+            },
+            {
+              "source": "graph",
+              "description": "flow removed (1x)",
+              "value": {
+                "before": {
+                  "source": "Displays the Looking for room data form",
+                  "target": "Selects the room category",
+                  "source_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+                  "target_id": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847"
+                },
+                "after": null
+              }
+            }
+          ]
+        }
+      },
+      {
+        "op": "INSERT_FLOW",
+        "legacy_op": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Capture room requirements",
+          "target": "Selects the room category",
+          "source_id": "Id_2eb58390b19ea443",
+          "target_id": "Id_92c975f141bb2fd4"
+        },
+        "detail": "flow added (1x)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false,
+        "schema_version": "change-v1",
+        "change": {
+          "type": "INSERT_FLOW",
+          "legacy_type": "INSERT_FLOW",
+          "category": 3,
+          "category_name": "Sequence, flow, and branching",
+          "element": "flow",
+          "before": null,
+          "after": {
+            "source": "Capture room requirements",
+            "target": "Selects the room category",
+            "source_id": "Id_2eb58390b19ea443",
+            "target_id": "Id_92c975f141bb2fd4"
+          },
+          "detail": "flow added (1x)",
+          "label": "unmatched",
+          "confidence": "high",
+          "needs_review": false
+        },
+        "evidence": {
+          "alignment": [
+            {
+              "reference_node_id": null,
+              "variant_node_id": "Id_2eb58390b19ea443",
+              "label": "unmatched",
+              "score": 0.0,
+              "reason": "",
+              "confidence": "high",
+              "needs_review": false
+            },
+            {
+              "reference_node_id": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+              "variant_node_id": "Id_92c975f141bb2fd4",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "exact normalised label",
+              "confidence": "high",
+              "needs_review": false
+            }
+          ],
+          "structural_context": [
+            {
+              "reference": null,
+              "variant": {
+                "node_id": "Id_2eb58390b19ea443",
+                "predecessor_ids": [
+                  "Id_d7d13da0d3e0d7d6"
+                ],
+                "successor_ids": [
+                  "Id_92c975f141bb2fd4"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "matched_neighbors": []
+            },
+            {
+              "reference": {
+                "node_id": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+                "predecessor_ids": [
+                  "Id_b95890b5-92e4-432a-b709-a96b40733427"
+                ],
+                "successor_ids": [
+                  "Mut_Parallel_Split"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_92c975f141bb2fd4",
+                "predecessor_ids": [
+                  "Id_2eb58390b19ea443"
+                ],
+                "successor_ids": [
+                  "Id_fb277e08fd503aef"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "matched_neighbors": []
+            }
+          ],
+          "observations": [
+            {
+              "source": "alignment",
+              "description": "Alignment label: unmatched."
+            },
+            {
+              "source": "alignment",
+              "description": "exact normalised label"
+            },
+            {
+              "source": "graph",
+              "description": "Direct predecessor and successor context for aligned nodes."
+            },
+            {
+              "source": "graph",
+              "description": "flow added (1x)",
+              "value": {
+                "before": null,
+                "after": {
+                  "source": "Capture room requirements",
+                  "target": "Selects the room category",
+                  "source_id": "Id_2eb58390b19ea443",
+                  "target_id": "Id_92c975f141bb2fd4"
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "op": "INSERT_FLOW",
+        "legacy_op": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Displays the Looking for room data form",
+          "target": "Capture room requirements",
+          "source_id": "Id_d7d13da0d3e0d7d6",
+          "target_id": "Id_2eb58390b19ea443"
+        },
+        "detail": "flow added (1x)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false,
+        "schema_version": "change-v1",
+        "change": {
+          "type": "INSERT_FLOW",
+          "legacy_type": "INSERT_FLOW",
+          "category": 3,
+          "category_name": "Sequence, flow, and branching",
+          "element": "flow",
+          "before": null,
+          "after": {
+            "source": "Displays the Looking for room data form",
+            "target": "Capture room requirements",
+            "source_id": "Id_d7d13da0d3e0d7d6",
+            "target_id": "Id_2eb58390b19ea443"
+          },
+          "detail": "flow added (1x)",
+          "label": "unmatched",
+          "confidence": "high",
+          "needs_review": false
+        },
+        "evidence": {
+          "alignment": [
+            {
+              "reference_node_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+              "variant_node_id": "Id_d7d13da0d3e0d7d6",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "exact normalised label",
+              "confidence": "high",
+              "needs_review": false
+            },
+            {
+              "reference_node_id": null,
+              "variant_node_id": "Id_2eb58390b19ea443",
+              "label": "unmatched",
+              "score": 0.0,
+              "reason": "",
+              "confidence": "high",
+              "needs_review": false
+            }
+          ],
+          "structural_context": [
+            {
+              "reference": {
+                "node_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+                "predecessor_ids": [
+                  "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+                ],
+                "successor_ids": [
+                  "Id_1164e919-3f27-4d09-9a69-2a33a2e98847"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_d7d13da0d3e0d7d6",
+                "predecessor_ids": [
+                  "Id_2f01bfe3e2587d4d"
+                ],
+                "successor_ids": [
+                  "Id_2eb58390b19ea443"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "matched_neighbors": [
+                {
+                  "direction": "predecessor",
+                  "reference_node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+                  "variant_node_id": "Id_2f01bfe3e2587d4d"
+                }
+              ]
+            },
+            {
+              "reference": null,
+              "variant": {
+                "node_id": "Id_2eb58390b19ea443",
+                "predecessor_ids": [
+                  "Id_d7d13da0d3e0d7d6"
+                ],
+                "successor_ids": [
+                  "Id_92c975f141bb2fd4"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "matched_neighbors": []
+            }
+          ],
+          "observations": [
+            {
+              "source": "alignment",
+              "description": "exact normalised label"
+            },
+            {
+              "source": "alignment",
+              "description": "Alignment label: unmatched."
+            },
+            {
+              "source": "graph",
+              "description": "Direct predecessor and successor context for aligned nodes."
+            },
+            {
+              "source": "graph",
+              "description": "flow added (1x)",
+              "value": {
+                "before": null,
+                "after": {
+                  "source": "Displays the Looking for room data form",
+                  "target": "Capture room requirements",
+                  "source_id": "Id_d7d13da0d3e0d7d6",
+                  "target_id": "Id_2eb58390b19ea443"
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "op": "INSERT_FLOW",
+        "legacy_op": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Displays the query results to a table",
+          "target": "<end event>",
+          "source_id": "Id_3b061f12594c41f6",
+          "target_id": "Id_76691dd46b99d8f7"
+        },
+        "detail": "flow added (1x)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false,
+        "schema_version": "change-v1",
+        "change": {
+          "type": "INSERT_FLOW",
+          "legacy_type": "INSERT_FLOW",
+          "category": 3,
+          "category_name": "Sequence, flow, and branching",
+          "element": "flow",
+          "before": null,
+          "after": {
+            "source": "Displays the query results to a table",
+            "target": "<end event>",
+            "source_id": "Id_3b061f12594c41f6",
+            "target_id": "Id_76691dd46b99d8f7"
+          },
+          "detail": "flow added (1x)",
+          "label": "unmatched",
+          "confidence": "high",
+          "needs_review": false
+        },
+        "evidence": {
+          "alignment": [
+            {
+              "reference_node_id": "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598",
+              "variant_node_id": "Id_3b061f12594c41f6",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "exact normalised label",
+              "confidence": "high",
+              "needs_review": false
+            },
+            {
+              "reference_node_id": "Id_b210868a-cf5c-4157-b86e-b21d426d3851",
+              "variant_node_id": "Id_76691dd46b99d8f7",
+              "label": "identical",
+              "score": 0.38,
+              "reason": "structural context 0.00, degree 1.00",
+              "confidence": "medium",
+              "needs_review": false
+            }
+          ],
+          "structural_context": [
+            {
+              "reference": {
+                "node_id": "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598",
+                "predecessor_ids": [
+                  "Mut_Parallel_Split"
+                ],
+                "successor_ids": [
+                  "Mut_Parallel_Join"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_3b061f12594c41f6",
+                "predecessor_ids": [
+                  "Id_fb277e08fd503aef"
+                ],
+                "successor_ids": [
+                  "Id_76691dd46b99d8f7"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "matched_neighbors": []
+            },
+            {
+              "reference": {
+                "node_id": "Id_b210868a-cf5c-4157-b86e-b21d426d3851",
+                "predecessor_ids": [
+                  "Mut_Parallel_Join"
+                ],
+                "successor_ids": [],
+                "in_degree": 1,
+                "out_degree": 0
+              },
+              "variant": {
+                "node_id": "Id_76691dd46b99d8f7",
+                "predecessor_ids": [
+                  "Id_3b061f12594c41f6"
+                ],
+                "successor_ids": [],
+                "in_degree": 1,
+                "out_degree": 0
+              },
+              "matched_neighbors": []
+            }
+          ],
+          "observations": [
+            {
+              "source": "alignment",
+              "description": "exact normalised label"
+            },
+            {
+              "source": "alignment",
+              "description": "structural context 0.00, degree 1.00"
+            },
+            {
+              "source": "graph",
+              "description": "Direct predecessor and successor context for aligned nodes."
+            },
+            {
+              "source": "graph",
+              "description": "flow added (1x)",
+              "value": {
+                "before": null,
+                "after": {
+                  "source": "Displays the query results to a table",
+                  "target": "<end event>",
+                  "source_id": "Id_3b061f12594c41f6",
+                  "target_id": "Id_76691dd46b99d8f7"
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "op": "INSERT_FLOW",
+        "legacy_op": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Queries to the Rooms database",
+          "target": "Displays the query results to a table",
+          "source_id": "Id_fb277e08fd503aef",
+          "target_id": "Id_3b061f12594c41f6"
+        },
+        "detail": "flow added (1x)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false,
+        "schema_version": "change-v1",
+        "change": {
+          "type": "INSERT_FLOW",
+          "legacy_type": "INSERT_FLOW",
+          "category": 3,
+          "category_name": "Sequence, flow, and branching",
+          "element": "flow",
+          "before": null,
+          "after": {
+            "source": "Queries to the Rooms database",
+            "target": "Displays the query results to a table",
+            "source_id": "Id_fb277e08fd503aef",
+            "target_id": "Id_3b061f12594c41f6"
+          },
+          "detail": "flow added (1x)",
+          "label": "unmatched",
+          "confidence": "high",
+          "needs_review": false
+        },
+        "evidence": {
+          "alignment": [
+            {
+              "reference_node_id": "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+              "variant_node_id": "Id_fb277e08fd503aef",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "exact normalised label",
+              "confidence": "high",
+              "needs_review": false
+            },
+            {
+              "reference_node_id": "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598",
+              "variant_node_id": "Id_3b061f12594c41f6",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "exact normalised label",
+              "confidence": "high",
+              "needs_review": false
+            }
+          ],
+          "structural_context": [
+            {
+              "reference": {
+                "node_id": "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+                "predecessor_ids": [
+                  "Mut_Parallel_Split"
+                ],
+                "successor_ids": [
+                  "Mut_Parallel_Join"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_fb277e08fd503aef",
+                "predecessor_ids": [
+                  "Id_92c975f141bb2fd4"
+                ],
+                "successor_ids": [
+                  "Id_3b061f12594c41f6"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "matched_neighbors": []
+            },
+            {
+              "reference": {
+                "node_id": "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598",
+                "predecessor_ids": [
+                  "Mut_Parallel_Split"
+                ],
+                "successor_ids": [
+                  "Mut_Parallel_Join"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_3b061f12594c41f6",
+                "predecessor_ids": [
+                  "Id_fb277e08fd503aef"
+                ],
+                "successor_ids": [
+                  "Id_76691dd46b99d8f7"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "matched_neighbors": []
+            }
+          ],
+          "observations": [
+            {
+              "source": "alignment",
+              "description": "exact normalised label"
+            },
+            {
+              "source": "alignment",
+              "description": "exact normalised label"
+            },
+            {
+              "source": "graph",
+              "description": "Direct predecessor and successor context for aligned nodes."
+            },
+            {
+              "source": "graph",
+              "description": "flow added (1x)",
+              "value": {
+                "before": null,
+                "after": {
+                  "source": "Queries to the Rooms database",
+                  "target": "Displays the query results to a table",
+                  "source_id": "Id_fb277e08fd503aef",
+                  "target_id": "Id_3b061f12594c41f6"
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "op": "INSERT_FLOW",
+        "legacy_op": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Selects the room category",
+          "target": "Queries to the Rooms database",
+          "source_id": "Id_92c975f141bb2fd4",
+          "target_id": "Id_fb277e08fd503aef"
+        },
+        "detail": "flow added (1x)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false,
+        "schema_version": "change-v1",
+        "change": {
+          "type": "INSERT_FLOW",
+          "legacy_type": "INSERT_FLOW",
+          "category": 3,
+          "category_name": "Sequence, flow, and branching",
+          "element": "flow",
+          "before": null,
+          "after": {
+            "source": "Selects the room category",
+            "target": "Queries to the Rooms database",
+            "source_id": "Id_92c975f141bb2fd4",
+            "target_id": "Id_fb277e08fd503aef"
+          },
+          "detail": "flow added (1x)",
+          "label": "unmatched",
+          "confidence": "high",
+          "needs_review": false
+        },
+        "evidence": {
+          "alignment": [
+            {
+              "reference_node_id": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+              "variant_node_id": "Id_92c975f141bb2fd4",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "exact normalised label",
+              "confidence": "high",
+              "needs_review": false
+            },
+            {
+              "reference_node_id": "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+              "variant_node_id": "Id_fb277e08fd503aef",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "exact normalised label",
+              "confidence": "high",
+              "needs_review": false
+            }
+          ],
+          "structural_context": [
+            {
+              "reference": {
+                "node_id": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+                "predecessor_ids": [
+                  "Id_b95890b5-92e4-432a-b709-a96b40733427"
+                ],
+                "successor_ids": [
+                  "Mut_Parallel_Split"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_92c975f141bb2fd4",
+                "predecessor_ids": [
+                  "Id_2eb58390b19ea443"
+                ],
+                "successor_ids": [
+                  "Id_fb277e08fd503aef"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "matched_neighbors": []
+            },
+            {
+              "reference": {
+                "node_id": "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+                "predecessor_ids": [
+                  "Mut_Parallel_Split"
+                ],
+                "successor_ids": [
+                  "Mut_Parallel_Join"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_fb277e08fd503aef",
+                "predecessor_ids": [
+                  "Id_92c975f141bb2fd4"
+                ],
+                "successor_ids": [
+                  "Id_3b061f12594c41f6"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "matched_neighbors": []
+            }
+          ],
+          "observations": [
+            {
+              "source": "alignment",
+              "description": "exact normalised label"
+            },
+            {
+              "source": "alignment",
+              "description": "exact normalised label"
+            },
+            {
+              "source": "graph",
+              "description": "Direct predecessor and successor context for aligned nodes."
+            },
+            {
+              "source": "graph",
+              "description": "flow added (1x)",
+              "value": {
+                "before": null,
+                "after": {
+                  "source": "Selects the room category",
+                  "target": "Queries to the Rooms database",
+                  "source_id": "Id_92c975f141bb2fd4",
+                  "target_id": "Id_fb277e08fd503aef"
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "op": "SEQUENTIALIZE",
+        "legacy_op": "SEQUENTIALIZE",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "node",
+        "before": {
+          "nodes": [
+            "Queries to the Rooms database",
+            "Displays the query results to a table"
+          ],
+          "node_ids": [
+            "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+            "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598"
+          ]
+        },
+        "after": {
+          "nodes": [
+            "Queries to the Rooms database",
+            "Displays the query results to a table"
+          ],
+          "node_ids": [
+            "Id_fb277e08fd503aef",
+            "Id_3b061f12594c41f6"
+          ]
+        },
+        "detail": "\"Queries to the Rooms database\" and \"Displays the query results to a table\" made sequential from parallel",
+        "confidence": "high",
+        "needs_review": false,
+        "schema_version": "change-v1",
+        "change": {
+          "type": "SEQUENTIALIZE",
+          "legacy_type": "SEQUENTIALIZE",
+          "category": 3,
+          "category_name": "Sequence, flow, and branching",
+          "element": "node",
+          "before": {
+            "nodes": [
+              "Queries to the Rooms database",
+              "Displays the query results to a table"
+            ],
+            "node_ids": [
+              "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+              "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598"
+            ]
+          },
+          "after": {
+            "nodes": [
+              "Queries to the Rooms database",
+              "Displays the query results to a table"
+            ],
+            "node_ids": [
+              "Id_fb277e08fd503aef",
+              "Id_3b061f12594c41f6"
+            ]
+          },
+          "detail": "\"Queries to the Rooms database\" and \"Displays the query results to a table\" made sequential from parallel",
+          "confidence": "high",
+          "needs_review": false
+        },
+        "evidence": {
+          "alignment": [
+            {
+              "reference_node_id": "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+              "variant_node_id": "Id_fb277e08fd503aef",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "exact normalised label",
+              "confidence": "high",
+              "needs_review": false
+            },
+            {
+              "reference_node_id": "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598",
+              "variant_node_id": "Id_3b061f12594c41f6",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "exact normalised label",
+              "confidence": "high",
+              "needs_review": false
+            }
+          ],
+          "structural_context": [
+            {
+              "reference": {
+                "node_id": "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+                "predecessor_ids": [
+                  "Mut_Parallel_Split"
+                ],
+                "successor_ids": [
+                  "Mut_Parallel_Join"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_fb277e08fd503aef",
+                "predecessor_ids": [
+                  "Id_92c975f141bb2fd4"
+                ],
+                "successor_ids": [
+                  "Id_3b061f12594c41f6"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "matched_neighbors": []
+            },
+            {
+              "reference": {
+                "node_id": "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598",
+                "predecessor_ids": [
+                  "Mut_Parallel_Split"
+                ],
+                "successor_ids": [
+                  "Mut_Parallel_Join"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_3b061f12594c41f6",
+                "predecessor_ids": [
+                  "Id_fb277e08fd503aef"
+                ],
+                "successor_ids": [
+                  "Id_76691dd46b99d8f7"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "matched_neighbors": []
+            }
+          ],
+          "observations": [
+            {
+              "source": "alignment",
+              "description": "exact normalised label"
+            },
+            {
+              "source": "alignment",
+              "description": "exact normalised label"
+            },
+            {
+              "source": "graph",
+              "description": "Direct predecessor and successor context for aligned nodes."
+            },
+            {
+              "source": "graph",
+              "description": "\"Queries to the Rooms database\" and \"Displays the query results to a table\" made sequential from parallel",
+              "value": {
+                "before": {
+                  "nodes": [
+                    "Queries to the Rooms database",
+                    "Displays the query results to a table"
+                  ],
+                  "node_ids": [
+                    "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+                    "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598"
+                  ]
+                },
+                "after": {
+                  "nodes": [
+                    "Queries to the Rooms database",
+                    "Displays the query results to a table"
+                  ],
+                  "node_ids": [
+                    "Id_fb277e08fd503aef",
+                    "Id_3b061f12594c41f6"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "op": "INLINE_SUBPROCESS",
+        "legacy_op": "INLINE_SUBPROCESS",
+        "category": 4,
+        "category_name": "Sub-process structure",
+        "element": "subprocess",
+        "before": {
+          "subprocess": "Retrieve room availability",
+          "subprocess_id": "Mut_Subprocess"
+        },
+        "after": {
+          "tasks": [
+            "Reads the Room database",
+            "Wants Looking for room data"
+          ],
+          "task_ids": [
+            "Id_2f01bfe3e2587d4d",
+            "Id_6091b7f1f603c290"
+          ]
+        },
+        "detail": "sub-process \"Retrieve room availability\" inlined into root tasks ['Reads the Room database', 'Wants Looking for room data']",
+        "confidence": "high",
+        "needs_review": false,
+        "schema_version": "change-v1",
+        "change": {
+          "type": "INLINE_SUBPROCESS",
+          "legacy_type": "INLINE_SUBPROCESS",
+          "category": 4,
+          "category_name": "Sub-process structure",
+          "element": "subprocess",
+          "before": {
+            "subprocess": "Retrieve room availability",
+            "subprocess_id": "Mut_Subprocess"
+          },
+          "after": {
+            "tasks": [
+              "Reads the Room database",
+              "Wants Looking for room data"
+            ],
+            "task_ids": [
+              "Id_2f01bfe3e2587d4d",
+              "Id_6091b7f1f603c290"
+            ]
+          },
+          "detail": "sub-process \"Retrieve room availability\" inlined into root tasks ['Reads the Room database', 'Wants Looking for room data']",
+          "confidence": "high",
+          "needs_review": false
+        },
+        "evidence": {
+          "alignment": [
+            {
+              "reference_node_id": "Mut_Subprocess",
+              "variant_node_id": null,
+              "label": "unmatched",
+              "score": 0.0,
+              "reason": "",
+              "confidence": "high",
+              "needs_review": false
+            },
+            {
+              "reference_node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+              "variant_node_id": "Id_2f01bfe3e2587d4d",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "exact normalised label",
+              "confidence": "high",
+              "needs_review": false
+            },
+            {
+              "reference_node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+              "variant_node_id": "Id_6091b7f1f603c290",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "exact normalised label",
+              "confidence": "high",
+              "needs_review": false
+            }
+          ],
+          "structural_context": [
+            {
+              "reference": {
+                "node_id": "Mut_Subprocess",
+                "predecessor_ids": [],
+                "successor_ids": [],
+                "in_degree": 0,
+                "out_degree": 0
+              },
+              "variant": null,
+              "matched_neighbors": []
+            },
+            {
+              "reference": {
+                "node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+                "predecessor_ids": [
+                  "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+                ],
+                "successor_ids": [
+                  "Id_b95890b5-92e4-432a-b709-a96b40733427"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_2f01bfe3e2587d4d",
+                "predecessor_ids": [
+                  "Id_6091b7f1f603c290"
+                ],
+                "successor_ids": [
+                  "Id_d7d13da0d3e0d7d6"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "matched_neighbors": [
+                {
+                  "direction": "predecessor",
+                  "reference_node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+                  "variant_node_id": "Id_6091b7f1f603c290"
+                },
+                {
+                  "direction": "successor",
+                  "reference_node_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+                  "variant_node_id": "Id_d7d13da0d3e0d7d6"
+                }
+              ]
+            },
+            {
+              "reference": {
+                "node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+                "predecessor_ids": [
+                  "Id_92cb515c-ae81-4364-a587-772f1bcc50f5"
+                ],
+                "successor_ids": [
+                  "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_6091b7f1f603c290",
+                "predecessor_ids": [
+                  "Id_16727a9a68df34b7"
+                ],
+                "successor_ids": [
+                  "Id_2f01bfe3e2587d4d"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "matched_neighbors": [
+                {
+                  "direction": "predecessor",
+                  "reference_node_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+                  "variant_node_id": "Id_16727a9a68df34b7"
+                },
+                {
+                  "direction": "successor",
+                  "reference_node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+                  "variant_node_id": "Id_2f01bfe3e2587d4d"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            {
+              "source": "alignment",
+              "description": "Alignment label: unmatched."
+            },
+            {
+              "source": "alignment",
+              "description": "exact normalised label"
+            },
+            {
+              "source": "alignment",
+              "description": "exact normalised label"
+            },
+            {
+              "source": "graph",
+              "description": "Direct predecessor and successor context for aligned nodes."
+            },
+            {
+              "source": "operation",
+              "description": "sub-process \"Retrieve room availability\" inlined into root tasks ['Reads the Room database', 'Wants Looking for room data']",
+              "value": {
+                "before": {
+                  "subprocess": "Retrieve room availability",
+                  "subprocess_id": "Mut_Subprocess"
+                },
+                "after": {
+                  "tasks": [
+                    "Reads the Room database",
+                    "Wants Looking for room data"
+                  ],
+                  "task_ids": [
+                    "Id_2f01bfe3e2587d4d",
+                    "Id_6091b7f1f603c290"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "op": "DATA_CHANGE",
+        "legacy_op": "DATA_CHANGE",
+        "category": 5,
+        "category_name": "Data and cross-pool communication",
+        "element": "data",
+        "before": null,
+        "after": {
+          "id": "Id_6e81b73e94fc0c70",
+          "name": "Room Search Request",
+          "kind": "data_object",
+          "connected_nodes": []
+        },
+        "detail": "data object added: \"Room Search Request\"",
+        "confidence": "high",
+        "needs_review": false,
+        "schema_version": "change-v1",
+        "change": {
+          "type": "DATA_CHANGE",
+          "legacy_type": "DATA_CHANGE",
+          "category": 5,
+          "category_name": "Data and cross-pool communication",
+          "element": "data",
+          "before": null,
+          "after": {
+            "id": "Id_6e81b73e94fc0c70",
+            "name": "Room Search Request",
+            "kind": "data_object",
+            "connected_nodes": []
+          },
+          "detail": "data object added: \"Room Search Request\"",
+          "confidence": "high",
+          "needs_review": false
+        },
+        "evidence": {
+          "alignment": [],
+          "structural_context": [],
+          "observations": [
+            {
+              "source": "data",
+              "description": "data object added: \"Room Search Request\"",
+              "value": {
+                "before": null,
+                "after": {
+                  "id": "Id_6e81b73e94fc0c70",
+                  "name": "Room Search Request",
+                  "kind": "data_object",
+                  "connected_nodes": []
+                }
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "behavior": {
+      "equivalent": false,
+      "inconclusive": false,
+      "method": "trace_equivalence (tau-closure + subset construction)",
+      "counterexample": {
+        "direction": "variant_only",
+        "trace": [
+          "Wants Looking for room data",
+          "Reads the Room database",
+          "Displays the Looking for room data form",
+          "Capture room requirements",
+          "Selects the room category",
+          "Queries to the Rooms database",
+          "Displays the query results to a table"
+        ],
+        "detail": "only this model can execute the differing task and still complete"
+      },
+      "dfa_states": {
+        "reference": 8,
+        "variant": 8
+      },
+      "truncated": false,
+      "reference_lts": {
+        "states": 17,
+        "transitions": 22,
+        "final_states": 1,
+        "deadlock_states": 0,
+        "truncated": false
+      },
+      "variant_lts": {
+        "states": 10,
+        "transitions": 9,
+        "final_states": 1,
+        "deadlock_states": 0,
+        "truncated": false
+      },
+      "trace_samples": {
+        "reference": {
+          "count": 2,
+          "traces": [
+            [
+              "Wants Looking for room data",
+              "Reads the Room database",
+              "Displays the Looking for room data form",
+              "Selects the room category",
+              "Displays the query results to a table",
+              "Queries to the Rooms database"
+            ],
+            [
+              "Wants Looking for room data",
+              "Reads the Room database",
+              "Displays the Looking for room data form",
+              "Selects the room category",
+              "Queries to the Rooms database",
+              "Displays the query results to a table"
+            ]
+          ],
+          "truncated": false
+        },
+        "variant": {
+          "count": 1,
+          "traces": [
+            [
+              "Wants Looking for room data",
+              "Reads the Room database",
+              "Displays the Looking for room data form",
+              "Capture room requirements",
+              "Selects the room category",
+              "Queries to the Rooms database",
+              "Displays the query results to a table"
+            ]
+          ],
+          "truncated": false
+        }
+      }
+    },
+    "fragments": {
+      "count": 17,
+      "affected": [
+        {
+          "id": "R-root",
+          "entry": "(start)",
+          "exit": "(end)",
+          "size": 11,
+          "nodes": [
+            "Selects the room category",
+            "Queries to the Rooms database",
+            "Displays the query results to a table",
+            "Wants Looking for room data",
+            "<start event>",
+            "<end event>",
+            "Displays the Looking for room data form",
+            "Reads the Room database",
+            "Room search complete",
+            "Start room search",
+            "Retrieve room availability"
+          ],
+          "node_ids": [
+            "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+            "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+            "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598",
+            "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+            "Id_b210868a-cf5c-4157-b86e-b21d426d3851",
+            "Id_b95890b5-92e4-432a-b709-a96b40733427",
+            "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+            "Mut_Parallel_Join",
+            "Mut_Parallel_Split",
+            "Mut_Subprocess"
+          ],
+          "status": "checked",
+          "equivalent": false,
+          "method": "trace_equivalence (tau-closure + subset construction)",
+          "counterexample": {
+            "direction": "variant_only",
+            "trace": [
+              "Wants Looking for room data",
+              "Reads the Room database",
+              "Displays the Looking for room data form",
+              "Capture room requirements",
+              "Selects the room category",
+              "Queries to the Rooms database",
+              "Displays the query results to a table"
+            ],
+            "detail": "only this model can execute the differing task and still complete"
+          },
+          "states": {
+            "reference": 17,
+            "variant": 10
+          }
+        }
+      ]
+    },
+    "fusion": {
+      "overall": "behavioral_change",
+      "needs_review": false,
+      "element_verdicts": [
+        {
+          "a": "Displays the Looking for room data form",
+          "b": "Displays the Looking for room data form",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Displays the query results to a table",
+          "b": "Displays the query results to a table",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Queries to the Rooms database",
+          "b": "Queries to the Rooms database",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Reads the Room database",
+          "b": "Reads the Room database",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Selects the room category",
+          "b": "Selects the room category",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Wants Looking for room data",
+          "b": "Wants Looking for room data",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "<start event>",
+          "b": "<start event>",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "<end event>",
+          "b": "<end event>",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Start room search",
+          "b": null,
+          "label": "unmatched",
+          "verdict": "structural_change",
+          "behaviour_scope": "element",
+          "equivalent": false,
+          "needs_review": false
+        },
+        {
+          "a": "Room search complete",
+          "b": null,
+          "label": "unmatched",
+          "verdict": "structural_change",
+          "behaviour_scope": "element",
+          "equivalent": false,
+          "needs_review": false
+        },
+        {
+          "a": "Retrieve room availability",
+          "b": null,
+          "label": "unmatched",
+          "verdict": "structural_change",
+          "behaviour_scope": "element",
+          "equivalent": false,
+          "needs_review": false
+        },
+        {
+          "a": null,
+          "b": "Capture room requirements",
+          "label": "unmatched",
+          "verdict": "structural_change",
+          "behaviour_scope": "element",
+          "equivalent": false,
+          "needs_review": false
+        }
+      ],
+      "verdict_counts": {
+        "unchanged": 8,
+        "structural_change": 4
+      },
+      "operation_counts": {
+        "DELETE_NODE": 3,
+        "INSERT_NODE": 1,
+        "DELETE_FLOW": 1,
+        "INSERT_FLOW": 5,
+        "SEQUENTIALIZE": 1,
+        "INLINE_SUBPROCESS": 1,
+        "DATA_CHANGE": 1
+      },
+      "legacy_operation_counts": {
+        "DELETE": 3,
+        "INSERT": 1,
+        "DELETE_FLOW": 1,
+        "INSERT_FLOW": 5,
+        "SEQUENTIALIZE": 1,
+        "INLINE_SUBPROCESS": 1,
+        "DATA_CHANGE": 1
+      }
+    }
+  }
+}

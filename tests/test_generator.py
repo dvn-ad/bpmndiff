@@ -12,8 +12,13 @@ from pathlib import Path
 from bpmndiff.alignment import AlignmentConfig
 from bpmndiff.contract import validate_change_record
 from bpmndiff.diff import DiffOptions, diff_models
-from bpmndiff.evaluation import operation_key
-from bpmndiff.generator import DEFAULT_BASES, GeneratorError, generate_dataset
+from bpmndiff.evaluation import CHANGE_TYPES, operation_key
+from bpmndiff.generator import (
+    DEFAULT_BASES,
+    GeneratorError,
+    generate_dataset,
+    generate_taxonomy_dataset,
+)
 from bpmndiff.parsers import load_model
 
 REPO = Path(__file__).resolve().parents[1]
@@ -225,6 +230,249 @@ class FullPilotTests(unittest.TestCase):
                     truth_keys,
                     f"{base['base_id']}/{variant['variant']} differs from ground truth",
                 )
+
+
+class FullTaxonomyDatasetTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls) -> None:
+        cls._tmp = tempfile.TemporaryDirectory()
+        cls.root = Path(cls._tmp.name)
+        cls.out = cls.root / "taxonomy"
+        cls.manifest = generate_taxonomy_dataset(CONVERTED, cls.out)
+
+    @classmethod
+    def tearDownClass(cls) -> None:
+        cls._tmp.cleanup()
+
+    def test_all_taxonomy_operations_and_k_values_are_present(self):
+        self.assertEqual(
+            [base["base_id"] for base in self.manifest["bases"]],
+            list(DEFAULT_BASES),
+        )
+        observed: set[str] = set()
+        pairs = 0
+        for base in self.manifest["bases"]:
+            self.assertEqual(
+                {variant["k"] for variant in base["variants"]}, {1, 2, 4}
+            )
+            self.assertEqual(
+                {variant["id_policy"] for variant in base["variants"]},
+                {"keep", "newids"},
+            )
+            for variant in base["variants"]:
+                pairs += 1
+                payload = json.loads(
+                    (self.out / variant["ground_truth"]).read_text(encoding="utf-8")
+                )
+                for record in payload["operations"]:
+                    validate_change_record(record)
+                    observed.add(record["change"]["type"])
+        self.assertEqual(pairs, 30)
+        self.assertEqual(observed, set(CHANGE_TYPES))
+
+    def test_mutation_node_labels_are_descriptive(self):
+        for path in self.out.rglob("*.bpmn"):
+            root = ET.parse(path).getroot()
+            for element in root.iter():
+                if not element.get("id", "").startswith("Mut_"):
+                    continue
+                label = element.get("name", "").strip()
+                if not label:
+                    continue
+                self.assertNotIn("taxonomy", label.lower(), str(path))
+                self.assertFalse(label.startswith("Mut_"), str(path))
+                self.assertFalse(
+                    label.split()[-1].isdigit(),
+                    f"{path}: artificial numeric suffix in {label!r}",
+                )
+
+    def test_hybrid_recovers_ground_truth_for_each_pair(self):
+        for base in self.manifest["bases"]:
+            for variant in base["variants"]:
+                reference_path = self.out / variant.get("reference", base["reference"])
+                truth = json.loads(
+                    (self.out / variant["ground_truth"]).read_text(encoding="utf-8")
+                )["operations"]
+                truth_keys = Counter(
+                    operation_key(record, variant["node_map"]) for record in truth
+                )
+                predicted = _diff_keys(
+                    reference_path,
+                    self.out / variant["path"],
+                    variant["node_map"],
+                )
+                self.assertEqual(
+                    predicted,
+                    truth_keys,
+                    f"{base['base_id']}/{variant['variant']} differs from ground truth",
+                )
+
+    def test_all_bpmn_references_resolve_after_mutation(self):
+        for base in self.manifest["bases"]:
+            for variant in base["variants"]:
+                for relative in (
+                    variant.get("reference", base["reference"]),
+                    variant["path"],
+                ):
+                    tree = ET.parse(self.out / relative)
+                    ids = {
+                        element.get("id")
+                        for element in tree.getroot().iter()
+                        if element.get("id")
+                    }
+                    for element in tree.getroot().iter():
+                        tag = element.tag.rsplit("}", 1)[-1]
+                        for attribute, value in element.attrib.items():
+                            if (
+                                attribute.endswith("Ref")
+                                or attribute == "bpmnElement"
+                            ) and value:
+                                self.assertIn(value, ids, f"{relative}: {tag}.{attribute}")
+                        text = (element.text or "").strip()
+                        if text and (
+                            tag in {"incoming", "outgoing", "flowNodeRef"}
+                            or tag.endswith("Ref")
+                            or tag.endswith("Refs")
+                        ):
+                            self.assertIn(text, ids, f"{relative}: {tag} text")
+
+    def test_taxonomy_fixtures_have_visible_di_shapes(self):
+        fixture_elements = {
+            "boundary_event_scaffold": "boundaryEvent",
+            "empty_lane_scaffold": "lane",
+            "parallel_scaffold": "parallelGateway",
+            "subprocess_scaffold": "subProcess",
+        }
+        checked_references: set[str] = set()
+        for base in self.manifest["bases"]:
+            for variant in base["variants"]:
+                reference = variant.get("reference", base["reference"])
+                if reference in checked_references:
+                    continue
+                checked_references.add(reference)
+                root = ET.parse(self.out / reference).getroot()
+                shapes = {
+                    element.get("bpmnElement"): element
+                    for element in root.iter()
+                    if element.tag.rsplit("}", 1)[-1] == "BPMNShape"
+                }
+
+                def bounds_for(shape):
+                    return next(
+                        child
+                        for child in list(shape)
+                        if child.tag.rsplit("}", 1)[-1] == "Bounds"
+                    )
+
+                for fixture in variant["fixtures"]:
+                    tag_name = fixture_elements[fixture]
+                    fixture_nodes = [
+                        element
+                        for element in root.iter()
+                        if element.tag.rsplit("}", 1)[-1] == tag_name
+                        and element.get("id", "").startswith("Mut_")
+                    ]
+                    self.assertTrue(fixture_nodes, f"{reference}: missing {fixture}")
+                    for node in fixture_nodes:
+                        label = node.get("name", "").strip()
+                        self.assertTrue(label, f"{reference}: fixture has no human label")
+                        self.assertNotIn("taxonomy", label.lower())
+                        self.assertFalse(label.startswith("Mut_"))
+                        self.assertFalse(
+                            label.split()[-1].isdigit(),
+                            f"{reference}: fixture label has a numeric suffix: {label}",
+                        )
+                    if fixture == "parallel_scaffold":
+                        self.assertEqual(len(fixture_nodes), 2)
+
+                    for node in fixture_nodes:
+                        shape = shapes.get(node.get("id"))
+                        self.assertIsNotNone(shape, f"{reference}: {node.get('id')} has no DI")
+                        bounds = bounds_for(shape)
+                        if fixture == "empty_lane_scaffold":
+                            self.assertEqual(shape.get("isHorizontal"), "true")
+                            process = next(
+                                element
+                                for element in root.iter()
+                                if element.tag.rsplit("}", 1)[-1] == "process"
+                                and node in element.iter()
+                            )
+                            participant = next(
+                                element
+                                for element in root.iter()
+                                if element.tag.rsplit("}", 1)[-1] == "participant"
+                                and element.get("processRef") == process.get("id")
+                            )
+                            pool_bounds = bounds_for(shapes[participant.get("id")])
+                            self.assertLessEqual(
+                                float(pool_bounds.get("x")),
+                                float(bounds.get("x")),
+                            )
+                            self.assertGreaterEqual(
+                                float(pool_bounds.get("x"))
+                                + float(pool_bounds.get("width")),
+                                float(bounds.get("x"))
+                                + float(bounds.get("width")),
+                            )
+                            self.assertLessEqual(
+                                float(pool_bounds.get("y")),
+                                float(bounds.get("y")),
+                            )
+                            self.assertGreaterEqual(
+                                float(pool_bounds.get("y"))
+                                + float(pool_bounds.get("height")),
+                                float(bounds.get("y"))
+                                + float(bounds.get("height")),
+                            )
+                        if fixture == "subprocess_scaffold":
+                            self.assertEqual(shape.get("isExpanded"), "true")
+                            for child in list(node):
+                                child_shape = shapes.get(child.get("id"))
+                                if child_shape is None:
+                                    continue
+                                child_bounds = bounds_for(child_shape)
+                                self.assertLessEqual(
+                                    float(bounds.get("x")),
+                                    float(child_bounds.get("x")),
+                                )
+                                self.assertLessEqual(
+                                    float(bounds.get("y")),
+                                    float(child_bounds.get("y")),
+                                )
+                                self.assertGreaterEqual(
+                                    float(bounds.get("x"))
+                                    + float(bounds.get("width")),
+                                    float(child_bounds.get("x"))
+                                    + float(child_bounds.get("width")),
+                                )
+                                self.assertGreaterEqual(
+                                    float(bounds.get("y"))
+                                    + float(bounds.get("height")),
+                                    float(child_bounds.get("y"))
+                                    + float(child_bounds.get("height")),
+                                )
+                        if fixture == "boundary_event_scaffold":
+                            attached_shape = shapes.get(node.get("attachedToRef"))
+                            self.assertIsNotNone(attached_shape)
+                            attached_bounds = bounds_for(attached_shape)
+                            self.assertLess(
+                                float(bounds.get("x")),
+                                float(attached_bounds.get("x"))
+                                + float(attached_bounds.get("width")),
+                            )
+                            self.assertGreater(
+                                float(bounds.get("x")) + float(bounds.get("width")),
+                                float(attached_bounds.get("x")),
+                            )
+                            self.assertLess(
+                                float(bounds.get("y")),
+                                float(attached_bounds.get("y"))
+                                + float(attached_bounds.get("height")),
+                            )
+                            self.assertGreater(
+                                float(bounds.get("y")) + float(bounds.get("height")),
+                                float(attached_bounds.get("y")),
+                            )
 
 
 if __name__ == "__main__":

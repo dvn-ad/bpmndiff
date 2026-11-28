@@ -12,8 +12,18 @@ from . import __version__
 from .alignment import ALIGNMENT_STRATEGIES, AlignmentConfig
 from .diff import DiffOptions, diff_models
 from .evaluation import evaluate_dataset, write_pair_reports, write_reports
-from .generator import DEFAULT_BASES, generate_dataset
-from .llm import get_adjudicator
+from .generator import (
+    DEFAULT_BASES,
+    GeneratorError,
+    generate_dataset,
+    generate_taxonomy_dataset,
+)
+from .label_preprocessing import (
+    LabelPreprocessingError,
+    preprocess_models,
+    write_preprocessed_copy,
+)
+from .llm import LLMAdjudicator, LLMRequestError, get_adjudicator
 from .parsers import ParseError, load_model
 from .report import render_json, render_markdown, render_text
 
@@ -23,6 +33,11 @@ def _add_common_options(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("--max-states", type=int, default=20000, help="LTS state exploration cap (default: 20000)")
     parser.add_argument("--no-bisimulation", action="store_true", help="skip the partition-refinement check")
     parser.add_argument("--llm", action="store_true", help="enable optional LLM adjudication for ambiguous pairs")
+    parser.add_argument(
+        "--preprocess-labels",
+        action="store_true",
+        help="normalize paired element labels with an LLM before comparison",
+    )
     parser.add_argument(
         "--threshold",
         type=float,
@@ -73,10 +88,26 @@ def _run(args: argparse.Namespace) -> tuple[dict, bool]:
         raise SystemExit("pairwise comparison requires exactly two files")
 
     models = [load_model(path, args.process) for path in args.files]
+    preprocessing_decisions = []
+    preprocessing_model = None
+    if args.preprocess_labels:
+        preprocessor = LLMAdjudicator()
+        preprocessing_decisions = preprocess_models(models, preprocessor)
+        preprocessing_model = preprocessor.model
     options = _options(args)
     comparison = diff_models(models[0], models[1], options)
     result = comparison.to_dict()
     result["mode"] = "A"
+    if args.preprocess_labels:
+        result["label_preprocessing"] = {
+            "model": preprocessing_model,
+            "changed_labels": sum(
+                decision.changed for decision in preprocessing_decisions
+            ),
+            "decisions": [
+                decision.to_dict() for decision in preprocessing_decisions
+            ],
+        }
     behavior_changed = comparison.behavior.get("equivalent") is False
     return result, behavior_changed
 
@@ -289,6 +320,68 @@ def _build_demo_parser() -> argparse.ArgumentParser:
     return parser
 
 
+def _build_preprocess_labels_parser() -> argparse.ArgumentParser:
+    parser = argparse.ArgumentParser(
+        prog="bpmndiff preprocess-labels",
+        description="Normalize labels in a pair of process models using an LLM.",
+    )
+    parser.add_argument("files", nargs=2, help="two .bpmn/.xpdl/.xml files")
+    parser.add_argument(
+        "--process",
+        metavar="ID|NAME",
+        help="select a specific process inside each file",
+    )
+    parser.add_argument(
+        "--out-dir",
+        required=True,
+        help="directory for normalized copies and the JSON audit report",
+    )
+    return parser
+
+
+def run_preprocess_labels(args: argparse.Namespace) -> int:
+    try:
+        models = [load_model(path, args.process) for path in args.files]
+        preprocessor = LLMAdjudicator()
+        decisions = preprocess_models(models, preprocessor)
+        output_dir = Path(args.out_dir)
+        outputs: list[Path] = []
+        for side, source, model in zip(("A", "B"), args.files, models):
+            source_path = Path(source)
+            output_path = output_dir / (
+                f"{side}_{source_path.stem}.preprocessed{source_path.suffix}"
+            )
+            write_preprocessed_copy(
+                source_path, output_path, model, side, decisions
+            )
+            normalized = load_model(str(output_path), args.process)
+            if set(normalized.nodes) != set(model.nodes) or any(
+                normalized.nodes[node_id].name != model.nodes[node_id].name
+                for node_id in model.nodes
+            ):
+                raise LabelPreprocessingError(
+                    f"preprocessed output failed round-trip validation: {output_path}"
+                )
+            outputs.append(output_path)
+
+        report = {
+            "model": preprocessor.model,
+            "inputs": list(args.files),
+            "outputs": [str(path) for path in outputs],
+            "changed_labels": sum(decision.changed for decision in decisions),
+            "decisions": [decision.to_dict() for decision in decisions],
+        }
+        report_path = output_dir / "label_preprocessing.json"
+        _write(str(report_path), json.dumps(report, indent=2, ensure_ascii=False))
+    except (LabelPreprocessingError, LLMRequestError, ParseError, OSError) as exc:
+        print(f"error: {exc}", file=sys.stderr)
+        return 2
+    for path in outputs:
+        print(f"preprocessed model written to {path}")
+    print(f"label audit written to {report_path}")
+    return 0
+
+
 # ---------------------------------------------------------------------------
 # Synthetic dataset generation and evaluation
 # ---------------------------------------------------------------------------
@@ -341,6 +434,60 @@ def run_generate(args: argparse.Namespace) -> int:
     print(
         f"generated {pairs} pairs from {len(manifest['bases'])} bases "
         f"in {args.out}"
+    )
+    print(f"manifest: {Path(args.out) / 'manifest.json'}")
+    return 0
+
+
+def _build_generate_taxonomy_parser() -> argparse.ArgumentParser:
+    parser = argparse.ArgumentParser(
+        prog="bpmndiff generate-taxonomy",
+        description="Generate k=1/2/4 mutations covering the full change taxonomy.",
+    )
+    parser.add_argument(
+        "--dataset",
+        default=str(_default_converted_dataset()),
+        help="folder with the base .bpmn diagrams (default: Converted XPDL)",
+    )
+    parser.add_argument(
+        "--out",
+        default=str(_repo_root() / "dataset" / "synthetic_taxonomy"),
+        help="output folder (default: dataset/synthetic_taxonomy)",
+    )
+    parser.add_argument(
+        "--bases",
+        default=",".join(DEFAULT_BASES),
+        help="comma-separated base diagram IDs (default: 56,57,58,63,65)",
+    )
+    parser.add_argument("--seed", default="bpmndiff-taxonomy", help="deterministic ID-rewrite salt")
+    return parser
+
+
+def run_generate_taxonomy(args: argparse.Namespace) -> int:
+    bases = [base.strip() for base in args.bases.split(",") if base.strip()]
+    try:
+        manifest = generate_taxonomy_dataset(
+            Path(args.dataset),
+            Path(args.out),
+            bases=bases,
+            seed=args.seed,
+        )
+    except (GeneratorError, ValueError) as exc:
+        print(f"error: {exc}", file=sys.stderr)
+        return 2
+    pairs = sum(len(base["variants"]) for base in manifest["bases"])
+    coverage: set[str] = set()
+    for base in manifest["bases"]:
+        for variant in base["variants"]:
+            payload = json.loads(
+                (Path(args.out) / variant["ground_truth"]).read_text(encoding="utf-8")
+            )
+            coverage.update(
+                operation["change"]["type"] for operation in payload["operations"]
+            )
+    print(
+        f"generated {pairs} pairs from {len(manifest['bases'])} bases "
+        f"in {args.out}; taxonomy coverage {len(coverage)}/21"
     )
     print(f"manifest: {Path(args.out) / 'manifest.json'}")
     return 0
@@ -476,12 +623,18 @@ def run_visualize(args: argparse.Namespace) -> int:
 
 def main(argv: list[str] | None = None) -> int:
     argv = list(sys.argv[1:] if argv is None else argv)
+    if argv and argv[0] == "preprocess-labels":
+        args = _build_preprocess_labels_parser().parse_args(argv[1:])
+        return run_preprocess_labels(args)
     if argv and argv[0] == "demo":
         args = _build_demo_parser().parse_args(argv[1:])
         return run_demo(Path(args.dataset) if args.dataset else None, Path(args.out))
     if argv and argv[0] == "generate":
         args = _build_generate_parser().parse_args(argv[1:])
         return run_generate(args)
+    if argv and argv[0] == "generate-taxonomy":
+        args = _build_generate_taxonomy_parser().parse_args(argv[1:])
+        return run_generate_taxonomy(args)
     if argv and argv[0] == "evaluate":
         args = _build_evaluate_parser().parse_args(argv[1:])
         return run_evaluate(args)
@@ -493,7 +646,7 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
     try:
         result, behavior_changed = _run(args)
-    except ParseError as exc:
+    except (ParseError, LabelPreprocessingError, LLMRequestError) as exc:
         print(f"error: {exc}", file=sys.stderr)
         return 2
     _emit(result, args)

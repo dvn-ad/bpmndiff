@@ -55,9 +55,6 @@ _NODE_BEFORE_TYPES = {
     "BOUNDARY_CHANGE",
     "MOVE_LANE",
     "GATEWAY_TYPE_CHANGE",
-    "REORDER",
-    "PARALLELIZE",
-    "SEQUENTIALIZE",
 }
 _FLOW_TYPES = {"INSERT_FLOW", "DELETE_FLOW", "FLOW_CONDITION_CHANGE"}
 _LANE_TYPES = {"RENAME_LANE", "INSERT_LANE", "DELETE_LANE"}
@@ -193,6 +190,21 @@ def operation_key(
             source = payload.get("source", "")
             target = payload.get("target", "")
         return (change_type, source, target)
+    if change_type == "REORDER":
+        payload = before or after or {}
+        first = payload.get("first_id")
+        second = payload.get("second_id")
+        if first is not None:
+            first = variant_to_reference.get(first, first)
+        if second is not None:
+            second = variant_to_reference.get(second, second)
+        return (change_type, first, second)
+    if change_type in {"PARALLELIZE", "SEQUENTIALIZE"}:
+        payload = before or after or {}
+        node_ids = tuple(
+            sorted(variant_to_reference.get(node_id, node_id) for node_id in payload.get("node_ids", []))
+        )
+        return (change_type, *node_ids)
     if change_type == "MESSAGE_FLOW_CHANGE":
         payload = after or before or {}
         source = variant_to_reference.get(payload.get("source", ""), payload.get("source", ""))
@@ -270,10 +282,14 @@ def evaluate_dataset(
     result = EvaluationResult(manifest=manifest, root=root)
 
     for base in manifest["bases"]:
-        reference_path = root / base["reference"]
-        reference = load_model(str(reference_path))
+        references: dict[str, Any] = {}
 
         for variant_entry in base["variants"]:
+            reference_relative = variant_entry.get("reference", base["reference"])
+            reference_path = root / reference_relative
+            if reference_relative not in references:
+                references[reference_relative] = load_model(str(reference_path))
+            reference = references[reference_relative]
             variant_path = root / variant_entry["path"]
             variant = load_model(str(variant_path))
             truth = json.loads(
@@ -348,7 +364,7 @@ def evaluate_dataset(
                             id_policy=variant_entry["id_policy"],
                             scenario=scenario,
                             mode=mode,
-                            reference_path=base["reference"],
+                            reference_path=reference_relative,
                             variant_path=variant_entry["path"],
                             ground_truth_path=variant_entry["ground_truth"],
                             counts=pair_type_counts,
@@ -530,6 +546,37 @@ def _pair_identity_label(key: tuple) -> str:
     return identity or "?"
 
 
+def _record_identity_label(record: dict[str, Any]) -> str:
+    change_type, before, after = _record_layers(record)
+    payload = after or before or {}
+
+    if change_type in _FLOW_TYPES:
+        source = payload.get("source", "?")
+        target = payload.get("target", "?")
+        return f"{source} → {target}"
+    if change_type == "REORDER":
+        payload = before or after or {}
+        return f"{payload.get('first', '?')} → {payload.get('second', '?')}"
+    if change_type in {"PARALLELIZE", "SEQUENTIALIZE"}:
+        payload = before or after or {}
+        nodes = payload.get("nodes", [])
+        return " ↔ ".join(nodes) if nodes else "Unnamed gateway pair"
+    if change_type in {"EXTRACT_SUBPROCESS", "INLINE_SUBPROCESS"}:
+        name = payload.get("subprocess")
+        if name:
+            return name
+        tasks = payload.get("tasks", [])
+        if tasks:
+            return " / ".join(tasks)
+    if change_type == "MESSAGE_FLOW_CHANGE":
+        return payload.get("name") or "Message flow"
+
+    name = payload.get("name") or payload.get("display_name")
+    if name:
+        return str(name)
+    return "Unnamed element"
+
+
 def _pair_counter_payload(counter: Counter) -> list[dict[str, Any]]:
     return [
         {
@@ -706,11 +753,11 @@ def render_pair_markdown(pair: PairEvaluation) -> str:
     if pair.ground_truth:
         lines.append(
             _pair_table(
-                ["Change type", "Identity"],
+                ["Change type", "Label / endpoints"],
                 [
                     [
                         _record_layers(record)[0],
-                        _pair_identity_label(operation_key(record, {})),
+                        _record_identity_label(record),
                     ]
                     for record in pair.ground_truth
                 ],

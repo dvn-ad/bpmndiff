@@ -1,0 +1,88 @@
+{
+  "schema_version": "change-v1",
+  "dataset": "bpmndiff-taxonomy-synthetic-v1",
+  "base_id": "58",
+  "variant": "k1_keep",
+  "k": 1,
+  "id_policy": "keep",
+  "fixtures": [],
+  "mutations": [
+    {
+      "kind": "rename_node",
+      "node_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+      "before": "Enter the medical record ID",
+      "after": "Enter the clinical record ID"
+    }
+  ],
+  "operations": [
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "RENAME_NODE",
+        "legacy_type": "RENAME",
+        "category": 1,
+        "category_name": "Steps (tasks and events)",
+        "element": "node",
+        "before": {
+          "id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+          "name": "Enter the medical record ID",
+          "kind": "task",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "lane": "Cashier",
+          "pool": "General patient cashier"
+        },
+        "after": {
+          "id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+          "name": "Enter the clinical record ID",
+          "kind": "task",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "lane": "Cashier",
+          "pool": "General patient cashier"
+        },
+        "detail": "\"Enter the medical record ID\" -> \"Enter the clinical record ID\" (synonym)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "synonym",
+        "subtype": "synonym",
+        "is_synonym": true,
+        "score": 0.88
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "\"Enter the medical record ID\" -> \"Enter the clinical record ID\" (synonym)",
+            "value": {
+              "before": {
+                "id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+                "name": "Enter the medical record ID",
+                "kind": "task",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "none",
+                "lane": "Cashier",
+                "pool": "General patient cashier"
+              },
+              "after": {
+                "id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+                "name": "Enter the clinical record ID",
+                "kind": "task",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "none",
+                "lane": "Cashier",
+                "pool": "General patient cashier"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
