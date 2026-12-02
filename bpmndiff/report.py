@@ -70,6 +70,20 @@ def _format_operation(operation: dict) -> str:
 
 
 def _render_a_text(result: dict) -> str:
+    mode = result.get("mode", "A")
+    
+    if mode == "A":
+        return _render_mode_a(result)
+    elif mode == "B":
+        return _render_mode_b(result)
+    elif mode == "C":
+        return _render_mode_c(result)
+    else:
+        return f"Unknown mode: {mode}"
+
+
+def _render_mode_a(result: dict) -> str:
+    """Render Mode A (pairwise) report."""
     ref = result["reference"]
     var = result["variant"]
     alignment = result["alignment"]
@@ -85,6 +99,18 @@ def _render_a_text(result: dict) -> str:
     lines.append(f"             {ref['stats']['nodes']} nodes, {ref['stats']['edges']} flows")
     lines.append(f" Variant   : {var['name']}  ({var['format']}, {_short(var['source'])})")
     lines.append(f"             {var['stats']['nodes']} nodes, {var['stats']['edges']} flows")
+    preprocessing = result.get("label_preprocessing")
+    if preprocessing:
+        low_confidence = sum(
+            decision.get("confidence") == "low"
+            for decision in preprocessing.get("decisions", [])
+        )
+        lines.append("")
+        lines.append(
+            f" Label preprocessing: {preprocessing.get('changed_labels', 0)} "
+            f"changed; {low_confidence} low-confidence suggestion(s) left unchanged "
+            f"({preprocessing.get('model', 'LLM')})"
+        )
     lines.append("")
     lines.append(
         " Alignment : "
@@ -168,120 +194,78 @@ def _render_a_text(result: dict) -> str:
     return "\n".join(lines)
 
 
-def _render_b_text(result: dict) -> str:
+def _render_mode_b(result: dict) -> str:
+    """Render Mode B (reference vs many variants) report."""
+    ref = result["reference"]
+    ref_stats = ref.get("stats", {})
+    variants_summary = result["variants"]
+    aggregate = result["aggregate_matrix"]
+    
     lines: list[str] = []
     line = "=" * 78
     lines.append(line)
-    lines.append(" bpmndiff | Mode B | reference vs. many variants")
+    lines.append(" bpmndiff | Mode B | reference vs many variants")
     lines.append(line)
-    lines.append(f" Reference : {result['reference']['name']}  ({result['reference']['format']})")
-    for variant in result["variants"]:
-        lines.append(f" Variant   : {variant['name']}  ({variant['format']})")
+    lines.append(f" Reference : {ref['name']}  ({ref['format']}, {_short(ref['source'])})")
+    lines.append(f"             {ref_stats.get('nodes', 0)} nodes, {ref_stats.get('edges', 0)} flows")
     lines.append("")
-    lines.append(" Per-variant summary")
-    lines.append("-" * 78)
-    for item in result["per_variant"]:
-        behavior = _behavior_word(item["behavior"]["equivalent"]).lower()
-        lines.append(f"  {item['variant']}")
-        lines.append(f"    verdict={item['summary']}, trace={behavior}")
-        lines.append(f"    operations={item['operation_counts']}")
-        if item["behavior"].get("counterexample"):
-            ce = item["behavior"]["counterexample"]
-            lines.append(f"    counterexample [{ce['direction']}]: {_trace(ce['trace'])}")
+    lines.append(" Variants compared:")
+    for vs in variants_summary:
+        lines.append(f"  - {vs['name']}: {vs['verdict']} (equivalent: {'yes' if vs['equivalent'] else 'no'}, {vs['operations_count']} ops)")
     lines.append("")
-    lines.append(f" Core elements (present in all {len(result['variants'])} variants): {len(result['core_elements'])}")
-    lines.append("-" * 78)
-    for row in result["core_elements"][:12]:
-        lines.append(f"  [core] {row['element']}")
-    if len(result["core_elements"]) > 12:
-        lines.append(f"  ... {len(result['core_elements']) - 12} more")
+    lines.append(" Aggregate matrix:")
+    vb = aggregate.get("variant_specific_elements_summary", [])
+    lines.append(f"  Variant-specific elements ({len(vb)}): {str(vb)[:100]}...")
+    po = aggregate.get("per_variant_operations", {})
+    lines.append(f"  Operations per variant: {po}")
     lines.append("")
-    lines.append(f" Variant-specific reference elements: {len(result['variant_specific'])}")
-    lines.append("-" * 78)
-    for row in result["variant_specific"][:12]:
-        present = [name for name, status in row["variants"].items() if status["status"] == "present"]
-        lines.append(f"  [partial] {row['element']}  (present in: {', '.join(present)})")
-    if len(result["variant_specific"]) > 12:
-        lines.append(f"  ... {len(result['variant_specific']) - 12} more")
+    lines.append(" Fusion verdicts per variant:")
+    for vs in variants_summary:
+        lines.append(f"  - {vs['name']}: {vs['verdict']}")
     lines.append("")
-    lines.append(" Elements inserted in individual variants")
-    lines.append("-" * 78)
-    any_inserted = False
-    for item in result["inserted"]:
-        for element in item["inserted_elements"][:8]:
-            any_inserted = True
-            lines.append(f"  [{item['variant']}] + {element['element']}")
-        if len(item["inserted_elements"]) > 8:
-            lines.append(f"  ... {len(item['inserted_elements']) - 8} more in {item['variant']}")
-    if not any_inserted:
-        lines.append("  (none)")
+    lines.append(" Change summary:")
+    lines.append(f"  Total variants: {aggregate.get('total_variants', 0)}")
+    lines.append(f"  Total variant-specific elements tracked: {len(vb)}")
     return "\n".join(lines)
 
 
-def _render_c_text(result: dict) -> str:
+def _render_mode_c(result: dict) -> str:
+    """Render Mode C (version chain) report."""
+    pair_results = result.get("pair_results", [])
+    merged = result.get("merged_change_history", {})
+    oracle = result.get("oracle_consistency", {})
+    
     lines: list[str] = []
     line = "=" * 78
     lines.append(line)
     lines.append(" bpmndiff | Mode C | version chain")
     lines.append(line)
-    lines.append(" Chain: " + "  ->  ".join(model["name"] for model in result["chain"]))
+    lines.append(f" Versions: {len(result.get('versions', []))}")
     lines.append("")
-    lines.append(" Consecutive steps")
-    lines.append("-" * 78)
-    for step in result["steps"]:
-        behavior = _behavior_word(step["behavior_equivalent"]).lower()
-        lines.append(
-            f"  {step['index']}. {step['from']} -> {step['to']}: "
-            f"{step['summary']} ({behavior})"
-        )
-        lines.append(f"     operations={step['operation_counts']}")
-        if step.get("counterexample"):
-            ce = step["counterexample"]
-            lines.append(f"     counterexample [{ce['direction']}]: {_trace(ce['trace'])}")
+    lines.append(" Pairwise comparisons in chain:")
+    for i, pr in enumerate(pair_results):
+        from_v = pr.get('from_version', '?')
+        to_v = pr.get('to_version', '?')
+        lines.append(f"  Pair {i+1}: {from_v} -> {to_v}")
+        lines.append(f"    Verdict: {pr.get('fusion', {}).get('overall', '?')}")
+        eq = pr.get('behavior', {}).get('equivalent', None)
+        lines.append(f"    Equivalent: {'yes' if eq else 'no'}")
+        lines.append(f"    Operations: {len(pr.get('operations', []))}")
     lines.append("")
-    lines.append(f" Element lineage: {len(result['lineage'])} tracked element(s)")
-    lines.append("-" * 78)
-    changed = [
-        entry
-        for entry in result["lineage"]
-        if len({h["label"] for h in entry["history"] if h["present"]}) > 1
-    ]
-    for entry in changed[:12]:
-        labels = [h["label"] for h in entry["history"] if h["present"]]
-        lines.append(f"  {entry['origin_name']}: " + " -> ".join(labels))
-    if not changed:
-        lines.append("  (no label changes)")
-    if len(changed) > 12:
-        lines.append(f"  ... {len(changed) - 12} more")
+    lines.append(" Merged change history:")
+    lines.append(f"  Total pairs: {merged.get('total_pairs', 0)}")
+    lines.append(f"  Total elements changed: {merged.get('total_elements_changed', 0)}")
+    lines.append(f"  Reverts detected: {merged.get('reverts_detected', 0)}")
     lines.append("")
-    lines.append(f" Reverts detected: {len(result['reverts'])}")
-    lines.append("-" * 78)
-    if result["reverts"]:
-        for revert in result["reverts"][:12]:
-            lines.append(f"  {revert['type']}: {revert['element']} @ {revert.get('step', '?')}")
-    else:
-        lines.append("  (none)")
-    lines.append("")
-    lines.append(" Transitivity oracle")
-    lines.append("-" * 78)
-    oracle = result["oracle"]
-    lines.append(f"  Consistent: {oracle['consistent']}")
-    lines.append(f"  Rule      : {oracle['rule']}")
-    if oracle["discrepancies"]:
-        for item in oracle["discrepancies"][:10]:
-            lines.append(
-                f"  ! {item['element']}: direct={item.get('direct_target') or item.get('direct_source')}, "
-                f"chained={item.get('chained_target') or item.get('chained_source')}"
-            )
+    lines.append(" Oracle consistency:")
+    lines.append(f"  Consistent: {oracle.get('consistent', False)}")
+    lines.append(f"  Contradictions: {oracle.get('contradictions', 0)}")
+    lines.append(f"  Tracked elements: {oracle.get('total_elements_tracked', 0)}")
+    lines.append(f"  Reason: {oracle.get('reason', 'n/a')}")
     return "\n".join(lines)
 
 
 def render_text(result: dict) -> str:
-    mode = result.get("mode", "A")
-    if mode == "B":
-        return _render_b_text(result)
-    if mode == "C":
-        return _render_c_text(result)
     return _render_a_text(result)
 
 
@@ -386,86 +370,43 @@ def _render_a_markdown(result: dict) -> str:
         f"- Operations: `{fusion['operation_counts']}`",
         f"- Needs review: {fusion['needs_review']}",
     ]
-    return "\n".join(lines)
-
-
-def _render_b_markdown(result: dict) -> str:
-    lines = [
-        "# Reference vs. many variants",
-        "",
-        f"Reference: **{result['reference']['name']}**",
-        "",
-        _md_table(
-            ["Variant", "Verdict", "Trace equivalence", "Operations"],
-            [
+    preprocessing = result.get("label_preprocessing")
+    if preprocessing:
+        lines += [
+            "",
+            "## Label preprocessing",
+            "",
+            f"- Model: `{preprocessing.get('model', 'n/a')}`",
+            f"- Changed labels: {preprocessing.get('changed_labels', 0)}",
+        ]
+        changes = [
+            decision
+            for decision in preprocessing.get("decisions", [])
+            if decision.get("changed")
+        ]
+        if changes:
+            rows = [
                 [
-                    item["variant"],
-                    item["summary"],
-                    _yes_no(item["behavior"]["equivalent"]),
-                    str(item["operation_counts"]),
+                    decision.get("side", ""),
+                    decision.get("element_kind", ""),
+                    decision.get("original_label", "").replace("|", "\\|"),
+                    decision.get("final_label", "").replace("|", "\\|"),
+                    decision.get("confidence", ""),
+                    " ".join(decision.get("reason", "").split()).replace("|", "\\|"),
                 ]
-                for item in result["per_variant"]
-            ],
-        ),
-        "",
-        f"## Core elements ({len(result['core_elements'])})",
-        "",
-    ]
-    for row in result["core_elements"]:
-        lines.append(f"- {row['element']}")
-    lines += ["", f"## Variant-specific elements ({len(result['variant_specific'])})", ""]
-    for row in result["variant_specific"]:
-        present = [name for name, status in row["variants"].items() if status["status"] == "present"]
-        lines.append(f"- {row['element']} — present in {', '.join(present)}")
-    return "\n".join(lines)
-
-
-def _render_c_markdown(result: dict) -> str:
-    lines = [
-        "# Version chain",
-        "",
-        " → ".join(model["name"] for model in result["chain"]),
-        "",
-        "## Consecutive steps",
-        "",
-        _md_table(
-            ["Step", "Transition", "Verdict", "Trace equiv.", "Operations"],
-            [
-                [
-                    step["index"],
-                    f"{step['from']} → {step['to']}",
-                    step["summary"],
-                    _yes_no(step["behavior_equivalent"]),
-                    str(step["operation_counts"]),
-                ]
-                for step in result["steps"]
-            ],
-        ),
-        "",
-        f"## Reverts ({len(result['reverts'])})",
-        "",
-    ]
-    for revert in result["reverts"]:
-        lines.append(f"- `{revert['type']}` — {revert['element']} at {revert.get('step', '?')}")
-    if not result["reverts"]:
-        lines.append("_None detected._")
-    oracle = result["oracle"]
-    lines += [
-        "",
-        "## Transitivity oracle",
-        "",
-        f"- Consistent: **{oracle['consistent']}**",
-        f"- Discrepancies: {len(oracle['discrepancies'])}",
-    ]
-    for item in oracle["discrepancies"]:
-        lines.append(f"  - {item['element']}: {item}")
+                for decision in changes
+            ]
+            lines += [
+                "",
+                _md_table(
+                    ["Model", "Kind", "Original label", "Normalized label", "Confidence", "Reason"],
+                    rows,
+                ),
+            ]
+        else:
+            lines += ["", "_No labels were changed._"]
     return "\n".join(lines)
 
 
 def render_markdown(result: dict) -> str:
-    mode = result.get("mode", "A")
-    if mode == "B":
-        return _render_b_markdown(result)
-    if mode == "C":
-        return _render_c_markdown(result)
     return _render_a_markdown(result)

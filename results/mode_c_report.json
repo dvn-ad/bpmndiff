@@ -1,0 +1,2094 @@
+{
+  "mode": "C",
+  "versions": [
+    {
+      "index": 0,
+      "name": "Patient Registration (v1)"
+    },
+    {
+      "index": 1,
+      "name": "Patient Registration (v2)"
+    },
+    {
+      "index": 2,
+      "name": "Patient Registration (v2)"
+    }
+  ],
+  "pair_results": [
+    {
+      "mode": "C",
+      "alignment_strategy": "hybrid",
+      "reference": {
+        "id": "proc_steps",
+        "name": "Patient Registration (v1)",
+        "source": "dataset/1/scenario1_steps_v1.bpmn",
+        "format": "bpmn",
+        "pool": "",
+        "stats": {
+          "nodes": 8,
+          "edges": 6,
+          "tasks": 5,
+          "gateways": 0,
+          "events": 3,
+          "lanes": 0,
+          "message_flows": 0,
+          "data_elements": 0
+        }
+      },
+      "variant": {
+        "id": "proc_steps",
+        "name": "Patient Registration (v2)",
+        "source": "dataset/1/scenario1_steps_v2.bpmn",
+        "format": "bpmn",
+        "pool": "",
+        "stats": {
+          "nodes": 8,
+          "edges": 6,
+          "tasks": 5,
+          "gateways": 0,
+          "events": 3,
+          "lanes": 0,
+          "message_flows": 0,
+          "data_elements": 0
+        }
+      },
+      "alignment": {
+        "counts": {
+          "identical": 5,
+          "synonym": 1,
+          "meaning_changed": 1,
+          "unmatched": 2,
+          "matched": 7,
+          "needs_review": 0
+        },
+        "pairs": [
+          {
+            "a": "Timeout limit",
+            "b": "Timeout limit",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "same element ID; exact normalised label",
+            "confidence": "high",
+            "needs_review": false,
+            "llm_reason": "",
+            "a_id": "b_timer",
+            "b_id": "b_timer"
+          },
+          {
+            "a": "Completed",
+            "b": "Completed",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "same element ID; exact normalised label",
+            "confidence": "high",
+            "needs_review": false,
+            "llm_reason": "",
+            "a_id": "end",
+            "b_id": "end"
+          },
+          {
+            "a": "Patient arrives",
+            "b": "Patient arrives",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "same element ID; exact normalised label",
+            "confidence": "high",
+            "needs_review": false,
+            "llm_reason": "",
+            "a_id": "start",
+            "b_id": "start"
+          },
+          {
+            "a": "Check ID",
+            "b": "Check ID",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "same element ID; exact normalised label",
+            "confidence": "high",
+            "needs_review": false,
+            "llm_reason": "",
+            "a_id": "t_check",
+            "b_id": "t_check"
+          },
+          {
+            "a": "Notify doctors",
+            "b": "Notify doctors",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "same element ID; exact normalised label",
+            "confidence": "high",
+            "needs_review": false,
+            "llm_reason": "",
+            "a_id": "t_notify",
+            "b_id": "t_notify"
+          },
+          {
+            "a": "Save patient data",
+            "b": "Store patient data",
+            "label": "synonym",
+            "score": 1.0,
+            "reason": "same element ID; semantic synonym (canonical tokens)",
+            "confidence": "high",
+            "needs_review": false,
+            "llm_reason": "",
+            "a_id": "t_save",
+            "b_id": "t_save"
+          },
+          {
+            "a": "General patient intake",
+            "b": "Corporate patient intake",
+            "label": "meaning_changed",
+            "score": 1.0,
+            "reason": "same element ID; token overlap 0.67, string 0.78, sequence 0.74, domain contrast ['general'] vs ['corporate']",
+            "confidence": "high",
+            "needs_review": false,
+            "llm_reason": "",
+            "a_id": "t_type",
+            "b_id": "t_type"
+          },
+          {
+            "a": "Take paper form",
+            "b": null,
+            "label": "unmatched",
+            "score": 0.0,
+            "reason": "",
+            "confidence": "high",
+            "needs_review": false,
+            "llm_reason": "",
+            "a_id": "t_old"
+          },
+          {
+            "a": null,
+            "b": "Verify insurance eligibility",
+            "label": "unmatched",
+            "score": 0.0,
+            "reason": "",
+            "confidence": "high",
+            "needs_review": false,
+            "llm_reason": "",
+            "b_id": "t_new"
+          }
+        ]
+      },
+      "change_schema_version": "change-v1",
+      "operations": [
+        {
+          "op": "BOUNDARY_CHANGE",
+          "legacy_op": "BOUNDARY_CHANGE",
+          "category": 1,
+          "category_name": "Steps (tasks and events)",
+          "element": "boundary_event",
+          "before": {
+            "id": "b_timer",
+            "name": "Timeout limit",
+            "kind": "boundary_event",
+            "kind_label": "boundary event",
+            "task_type": "abstract",
+            "event_definition": "timer",
+            "marker": "none",
+            "attached_to": "t_check",
+            "cancel_activity": true,
+            "lane": "",
+            "pool": ""
+          },
+          "after": {
+            "id": "b_timer",
+            "name": "Timeout limit",
+            "kind": "boundary_event",
+            "kind_label": "boundary event",
+            "task_type": "abstract",
+            "event_definition": "timer",
+            "marker": "none",
+            "attached_to": "t_check",
+            "cancel_activity": false,
+            "lane": "",
+            "pool": ""
+          },
+          "detail": "attached: \"t_check\" -> \"t_check\", interrupting: True -> False",
+          "label": "identical",
+          "confidence": "high",
+          "needs_review": false,
+          "schema_version": "change-v1",
+          "change": {
+            "type": "BOUNDARY_CHANGE",
+            "legacy_type": "BOUNDARY_CHANGE",
+            "category": 1,
+            "category_name": "Steps (tasks and events)",
+            "element": "boundary_event",
+            "before": {
+              "id": "b_timer",
+              "name": "Timeout limit",
+              "kind": "boundary_event",
+              "kind_label": "boundary event",
+              "task_type": "abstract",
+              "event_definition": "timer",
+              "marker": "none",
+              "attached_to": "t_check",
+              "cancel_activity": true,
+              "lane": "",
+              "pool": ""
+            },
+            "after": {
+              "id": "b_timer",
+              "name": "Timeout limit",
+              "kind": "boundary_event",
+              "kind_label": "boundary event",
+              "task_type": "abstract",
+              "event_definition": "timer",
+              "marker": "none",
+              "attached_to": "t_check",
+              "cancel_activity": false,
+              "lane": "",
+              "pool": ""
+            },
+            "detail": "attached: \"t_check\" -> \"t_check\", interrupting: True -> False",
+            "label": "identical",
+            "confidence": "high",
+            "needs_review": false
+          },
+          "evidence": {
+            "alignment": [
+              {
+                "reference_node_id": "b_timer",
+                "variant_node_id": "b_timer",
+                "label": "identical",
+                "score": 1.0,
+                "reason": "same element ID; exact normalised label",
+                "confidence": "high",
+                "needs_review": false
+              }
+            ],
+            "structural_context": [
+              {
+                "reference": {
+                  "node_id": "b_timer",
+                  "predecessor_ids": [],
+                  "successor_ids": [],
+                  "in_degree": 0,
+                  "out_degree": 0
+                },
+                "variant": {
+                  "node_id": "b_timer",
+                  "predecessor_ids": [],
+                  "successor_ids": [],
+                  "in_degree": 0,
+                  "out_degree": 0
+                },
+                "matched_neighbors": []
+              }
+            ],
+            "observations": [
+              {
+                "source": "alignment",
+                "description": "same element ID; exact normalised label"
+              },
+              {
+                "source": "graph",
+                "description": "Direct predecessor and successor context for aligned nodes."
+              },
+              {
+                "source": "attribute",
+                "description": "attached: \"t_check\" -> \"t_check\", interrupting: True -> False",
+                "value": {
+                  "before": {
+                    "id": "b_timer",
+                    "name": "Timeout limit",
+                    "kind": "boundary_event",
+                    "kind_label": "boundary event",
+                    "task_type": "abstract",
+                    "event_definition": "timer",
+                    "marker": "none",
+                    "attached_to": "t_check",
+                    "cancel_activity": true,
+                    "lane": "",
+                    "pool": ""
+                  },
+                  "after": {
+                    "id": "b_timer",
+                    "name": "Timeout limit",
+                    "kind": "boundary_event",
+                    "kind_label": "boundary event",
+                    "task_type": "abstract",
+                    "event_definition": "timer",
+                    "marker": "none",
+                    "attached_to": "t_check",
+                    "cancel_activity": false,
+                    "lane": "",
+                    "pool": ""
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "op": "DELETE_NODE",
+          "legacy_op": "DELETE",
+          "category": 1,
+          "category_name": "Steps (tasks and events)",
+          "element": "node",
+          "before": {
+            "id": "t_old",
+            "name": "Take paper form",
+            "kind": "task",
+            "kind_label": "task",
+            "task_type": "abstract",
+            "event_definition": "none",
+            "marker": "none",
+            "attached_to": null,
+            "cancel_activity": true,
+            "lane": "",
+            "pool": ""
+          },
+          "after": null,
+          "detail": "removed task",
+          "label": "unmatched",
+          "confidence": "high",
+          "needs_review": false,
+          "schema_version": "change-v1",
+          "change": {
+            "type": "DELETE_NODE",
+            "legacy_type": "DELETE",
+            "category": 1,
+            "category_name": "Steps (tasks and events)",
+            "element": "node",
+            "before": {
+              "id": "t_old",
+              "name": "Take paper form",
+              "kind": "task",
+              "kind_label": "task",
+              "task_type": "abstract",
+              "event_definition": "none",
+              "marker": "none",
+              "attached_to": null,
+              "cancel_activity": true,
+              "lane": "",
+              "pool": ""
+            },
+            "after": null,
+            "detail": "removed task",
+            "label": "unmatched",
+            "confidence": "high",
+            "needs_review": false
+          },
+          "evidence": {
+            "alignment": [
+              {
+                "reference_node_id": "t_old",
+                "variant_node_id": null,
+                "label": "unmatched",
+                "score": 0.0,
+                "reason": "",
+                "confidence": "high",
+                "needs_review": false
+              }
+            ],
+            "structural_context": [
+              {
+                "reference": {
+                  "node_id": "t_old",
+                  "predecessor_ids": [
+                    "start"
+                  ],
+                  "successor_ids": [
+                    "t_check"
+                  ],
+                  "in_degree": 1,
+                  "out_degree": 1
+                },
+                "variant": null,
+                "matched_neighbors": []
+              }
+            ],
+            "observations": [
+              {
+                "source": "alignment",
+                "description": "Alignment label: unmatched."
+              },
+              {
+                "source": "graph",
+                "description": "Direct predecessor and successor context for aligned nodes."
+              },
+              {
+                "source": "operation",
+                "description": "removed task",
+                "value": {
+                  "before": {
+                    "id": "t_old",
+                    "name": "Take paper form",
+                    "kind": "task",
+                    "kind_label": "task",
+                    "task_type": "abstract",
+                    "event_definition": "none",
+                    "marker": "none",
+                    "attached_to": null,
+                    "cancel_activity": true,
+                    "lane": "",
+                    "pool": ""
+                  },
+                  "after": null
+                }
+              }
+            ]
+          }
+        },
+        {
+          "op": "INSERT_NODE",
+          "legacy_op": "INSERT",
+          "category": 1,
+          "category_name": "Steps (tasks and events)",
+          "element": "node",
+          "before": null,
+          "after": {
+            "id": "t_new",
+            "name": "Verify insurance eligibility",
+            "kind": "task",
+            "kind_label": "task",
+            "task_type": "abstract",
+            "event_definition": "none",
+            "marker": "none",
+            "attached_to": null,
+            "cancel_activity": true,
+            "lane": "",
+            "pool": ""
+          },
+          "detail": "added task",
+          "label": "unmatched",
+          "confidence": "high",
+          "needs_review": false,
+          "schema_version": "change-v1",
+          "change": {
+            "type": "INSERT_NODE",
+            "legacy_type": "INSERT",
+            "category": 1,
+            "category_name": "Steps (tasks and events)",
+            "element": "node",
+            "before": null,
+            "after": {
+              "id": "t_new",
+              "name": "Verify insurance eligibility",
+              "kind": "task",
+              "kind_label": "task",
+              "task_type": "abstract",
+              "event_definition": "none",
+              "marker": "none",
+              "attached_to": null,
+              "cancel_activity": true,
+              "lane": "",
+              "pool": ""
+            },
+            "detail": "added task",
+            "label": "unmatched",
+            "confidence": "high",
+            "needs_review": false
+          },
+          "evidence": {
+            "alignment": [
+              {
+                "reference_node_id": null,
+                "variant_node_id": "t_new",
+                "label": "unmatched",
+                "score": 0.0,
+                "reason": "",
+                "confidence": "high",
+                "needs_review": false
+              }
+            ],
+            "structural_context": [
+              {
+                "reference": null,
+                "variant": {
+                  "node_id": "t_new",
+                  "predecessor_ids": [
+                    "start"
+                  ],
+                  "successor_ids": [
+                    "t_check"
+                  ],
+                  "in_degree": 1,
+                  "out_degree": 1
+                },
+                "matched_neighbors": []
+              }
+            ],
+            "observations": [
+              {
+                "source": "alignment",
+                "description": "Alignment label: unmatched."
+              },
+              {
+                "source": "graph",
+                "description": "Direct predecessor and successor context for aligned nodes."
+              },
+              {
+                "source": "operation",
+                "description": "added task",
+                "value": {
+                  "before": null,
+                  "after": {
+                    "id": "t_new",
+                    "name": "Verify insurance eligibility",
+                    "kind": "task",
+                    "kind_label": "task",
+                    "task_type": "abstract",
+                    "event_definition": "none",
+                    "marker": "none",
+                    "attached_to": null,
+                    "cancel_activity": true,
+                    "lane": "",
+                    "pool": ""
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "op": "MARKER_CHANGE",
+          "legacy_op": "MARKER_CHANGE",
+          "category": 1,
+          "category_name": "Steps (tasks and events)",
+          "element": "node",
+          "before": {
+            "id": "t_notify",
+            "name": "Notify doctors",
+            "kind": "task",
+            "kind_label": "task",
+            "task_type": "abstract",
+            "event_definition": "none",
+            "marker": "none",
+            "attached_to": null,
+            "cancel_activity": true,
+            "lane": "",
+            "pool": ""
+          },
+          "after": {
+            "id": "t_notify",
+            "name": "Notify doctors",
+            "kind": "task",
+            "kind_label": "task",
+            "task_type": "abstract",
+            "event_definition": "none",
+            "marker": "multi_instance_parallel",
+            "attached_to": null,
+            "cancel_activity": true,
+            "lane": "",
+            "pool": ""
+          },
+          "detail": "marker: \"none\" -> \"multi_instance_parallel\"",
+          "label": "identical",
+          "confidence": "high",
+          "needs_review": false,
+          "schema_version": "change-v1",
+          "change": {
+            "type": "MARKER_CHANGE",
+            "legacy_type": "MARKER_CHANGE",
+            "category": 1,
+            "category_name": "Steps (tasks and events)",
+            "element": "node",
+            "before": {
+              "id": "t_notify",
+              "name": "Notify doctors",
+              "kind": "task",
+              "kind_label": "task",
+              "task_type": "abstract",
+              "event_definition": "none",
+              "marker": "none",
+              "attached_to": null,
+              "cancel_activity": true,
+              "lane": "",
+              "pool": ""
+            },
+            "after": {
+              "id": "t_notify",
+              "name": "Notify doctors",
+              "kind": "task",
+              "kind_label": "task",
+              "task_type": "abstract",
+              "event_definition": "none",
+              "marker": "multi_instance_parallel",
+              "attached_to": null,
+              "cancel_activity": true,
+              "lane": "",
+              "pool": ""
+            },
+            "detail": "marker: \"none\" -> \"multi_instance_parallel\"",
+            "label": "identical",
+            "confidence": "high",
+            "needs_review": false
+          },
+          "evidence": {
+            "alignment": [
+              {
+                "reference_node_id": "t_notify",
+                "variant_node_id": "t_notify",
+                "label": "identical",
+                "score": 1.0,
+                "reason": "same element ID; exact normalised label",
+                "confidence": "high",
+                "needs_review": false
+              }
+            ],
+            "structural_context": [
+              {
+                "reference": {
+                  "node_id": "t_notify",
+                  "predecessor_ids": [
+                    "t_type"
+                  ],
+                  "successor_ids": [
+                    "end"
+                  ],
+                  "in_degree": 1,
+                  "out_degree": 1
+                },
+                "variant": {
+                  "node_id": "t_notify",
+                  "predecessor_ids": [
+                    "t_type"
+                  ],
+                  "successor_ids": [
+                    "end"
+                  ],
+                  "in_degree": 1,
+                  "out_degree": 1
+                },
+                "matched_neighbors": [
+                  {
+                    "direction": "predecessor",
+                    "reference_node_id": "t_type",
+                    "variant_node_id": "t_type"
+                  },
+                  {
+                    "direction": "successor",
+                    "reference_node_id": "end",
+                    "variant_node_id": "end"
+                  }
+                ]
+              }
+            ],
+            "observations": [
+              {
+                "source": "alignment",
+                "description": "same element ID; exact normalised label"
+              },
+              {
+                "source": "graph",
+                "description": "Direct predecessor and successor context for aligned nodes."
+              },
+              {
+                "source": "attribute",
+                "description": "marker: \"none\" -> \"multi_instance_parallel\"",
+                "value": {
+                  "before": {
+                    "id": "t_notify",
+                    "name": "Notify doctors",
+                    "kind": "task",
+                    "kind_label": "task",
+                    "task_type": "abstract",
+                    "event_definition": "none",
+                    "marker": "none",
+                    "attached_to": null,
+                    "cancel_activity": true,
+                    "lane": "",
+                    "pool": ""
+                  },
+                  "after": {
+                    "id": "t_notify",
+                    "name": "Notify doctors",
+                    "kind": "task",
+                    "kind_label": "task",
+                    "task_type": "abstract",
+                    "event_definition": "none",
+                    "marker": "multi_instance_parallel",
+                    "attached_to": null,
+                    "cancel_activity": true,
+                    "lane": "",
+                    "pool": ""
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "op": "NODE_TYPE_CHANGE",
+          "legacy_op": "CHANGE_TYPE",
+          "category": 1,
+          "category_name": "Steps (tasks and events)",
+          "element": "node",
+          "before": {
+            "id": "t_check",
+            "name": "Check ID",
+            "kind": "task",
+            "kind_label": "task",
+            "task_type": "user",
+            "event_definition": "none",
+            "marker": "none",
+            "attached_to": null,
+            "cancel_activity": true,
+            "lane": "",
+            "pool": ""
+          },
+          "after": {
+            "id": "t_check",
+            "name": "Check ID",
+            "kind": "task",
+            "kind_label": "task",
+            "task_type": "service",
+            "event_definition": "none",
+            "marker": "none",
+            "attached_to": null,
+            "cancel_activity": true,
+            "lane": "",
+            "pool": ""
+          },
+          "detail": "user task -> service task",
+          "label": "identical",
+          "confidence": "high",
+          "needs_review": false,
+          "schema_version": "change-v1",
+          "change": {
+            "type": "NODE_TYPE_CHANGE",
+            "legacy_type": "CHANGE_TYPE",
+            "category": 1,
+            "category_name": "Steps (tasks and events)",
+            "element": "node",
+            "before": {
+              "id": "t_check",
+              "name": "Check ID",
+              "kind": "task",
+              "kind_label": "task",
+              "task_type": "user",
+              "event_definition": "none",
+              "marker": "none",
+              "attached_to": null,
+              "cancel_activity": true,
+              "lane": "",
+              "pool": ""
+            },
+            "after": {
+              "id": "t_check",
+              "name": "Check ID",
+              "kind": "task",
+              "kind_label": "task",
+              "task_type": "service",
+              "event_definition": "none",
+              "marker": "none",
+              "attached_to": null,
+              "cancel_activity": true,
+              "lane": "",
+              "pool": ""
+            },
+            "detail": "user task -> service task",
+            "label": "identical",
+            "confidence": "high",
+            "needs_review": false
+          },
+          "evidence": {
+            "alignment": [
+              {
+                "reference_node_id": "t_check",
+                "variant_node_id": "t_check",
+                "label": "identical",
+                "score": 1.0,
+                "reason": "same element ID; exact normalised label",
+                "confidence": "high",
+                "needs_review": false
+              }
+            ],
+            "structural_context": [
+              {
+                "reference": {
+                  "node_id": "t_check",
+                  "predecessor_ids": [
+                    "t_old"
+                  ],
+                  "successor_ids": [
+                    "t_save"
+                  ],
+                  "in_degree": 1,
+                  "out_degree": 1
+                },
+                "variant": {
+                  "node_id": "t_check",
+                  "predecessor_ids": [
+                    "t_new"
+                  ],
+                  "successor_ids": [
+                    "t_save"
+                  ],
+                  "in_degree": 1,
+                  "out_degree": 1
+                },
+                "matched_neighbors": [
+                  {
+                    "direction": "successor",
+                    "reference_node_id": "t_save",
+                    "variant_node_id": "t_save"
+                  }
+                ]
+              }
+            ],
+            "observations": [
+              {
+                "source": "alignment",
+                "description": "same element ID; exact normalised label"
+              },
+              {
+                "source": "graph",
+                "description": "Direct predecessor and successor context for aligned nodes."
+              },
+              {
+                "source": "attribute",
+                "description": "user task -> service task",
+                "value": {
+                  "before": {
+                    "id": "t_check",
+                    "name": "Check ID",
+                    "kind": "task",
+                    "kind_label": "task",
+                    "task_type": "user",
+                    "event_definition": "none",
+                    "marker": "none",
+                    "attached_to": null,
+                    "cancel_activity": true,
+                    "lane": "",
+                    "pool": ""
+                  },
+                  "after": {
+                    "id": "t_check",
+                    "name": "Check ID",
+                    "kind": "task",
+                    "kind_label": "task",
+                    "task_type": "service",
+                    "event_definition": "none",
+                    "marker": "none",
+                    "attached_to": null,
+                    "cancel_activity": true,
+                    "lane": "",
+                    "pool": ""
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "op": "RENAME_NODE",
+          "legacy_op": "RENAME",
+          "category": 1,
+          "category_name": "Steps (tasks and events)",
+          "element": "node",
+          "before": {
+            "id": "t_save",
+            "name": "Save patient data",
+            "kind": "task",
+            "kind_label": "task",
+            "task_type": "abstract",
+            "event_definition": "none",
+            "marker": "none",
+            "attached_to": null,
+            "cancel_activity": true,
+            "lane": "",
+            "pool": ""
+          },
+          "after": {
+            "id": "t_save",
+            "name": "Store patient data",
+            "kind": "task",
+            "kind_label": "task",
+            "task_type": "abstract",
+            "event_definition": "none",
+            "marker": "none",
+            "attached_to": null,
+            "cancel_activity": true,
+            "lane": "",
+            "pool": ""
+          },
+          "detail": "\"Save patient data\" -> \"Store patient data\" (synonym)",
+          "label": "synonym",
+          "is_synonym": true,
+          "subtype": "synonym",
+          "score": 1.0,
+          "confidence": "high",
+          "needs_review": false,
+          "schema_version": "change-v1",
+          "change": {
+            "type": "RENAME_NODE",
+            "legacy_type": "RENAME",
+            "category": 1,
+            "category_name": "Steps (tasks and events)",
+            "element": "node",
+            "before": {
+              "id": "t_save",
+              "name": "Save patient data",
+              "kind": "task",
+              "kind_label": "task",
+              "task_type": "abstract",
+              "event_definition": "none",
+              "marker": "none",
+              "attached_to": null,
+              "cancel_activity": true,
+              "lane": "",
+              "pool": ""
+            },
+            "after": {
+              "id": "t_save",
+              "name": "Store patient data",
+              "kind": "task",
+              "kind_label": "task",
+              "task_type": "abstract",
+              "event_definition": "none",
+              "marker": "none",
+              "attached_to": null,
+              "cancel_activity": true,
+              "lane": "",
+              "pool": ""
+            },
+            "detail": "\"Save patient data\" -> \"Store patient data\" (synonym)",
+            "label": "synonym",
+            "subtype": "synonym",
+            "is_synonym": true,
+            "score": 1.0,
+            "confidence": "high",
+            "needs_review": false
+          },
+          "evidence": {
+            "alignment": [
+              {
+                "reference_node_id": "t_save",
+                "variant_node_id": "t_save",
+                "label": "synonym",
+                "score": 1.0,
+                "reason": "same element ID; semantic synonym (canonical tokens)",
+                "confidence": "high",
+                "needs_review": false
+              }
+            ],
+            "structural_context": [
+              {
+                "reference": {
+                  "node_id": "t_save",
+                  "predecessor_ids": [
+                    "t_check"
+                  ],
+                  "successor_ids": [
+                    "t_type"
+                  ],
+                  "in_degree": 1,
+                  "out_degree": 1
+                },
+                "variant": {
+                  "node_id": "t_save",
+                  "predecessor_ids": [
+                    "t_check"
+                  ],
+                  "successor_ids": [
+                    "t_type"
+                  ],
+                  "in_degree": 1,
+                  "out_degree": 1
+                },
+                "matched_neighbors": [
+                  {
+                    "direction": "predecessor",
+                    "reference_node_id": "t_check",
+                    "variant_node_id": "t_check"
+                  },
+                  {
+                    "direction": "successor",
+                    "reference_node_id": "t_type",
+                    "variant_node_id": "t_type"
+                  }
+                ]
+              }
+            ],
+            "observations": [
+              {
+                "source": "alignment",
+                "description": "same element ID; semantic synonym (canonical tokens)"
+              },
+              {
+                "source": "graph",
+                "description": "Direct predecessor and successor context for aligned nodes."
+              },
+              {
+                "source": "attribute",
+                "description": "\"Save patient data\" -> \"Store patient data\" (synonym)",
+                "value": {
+                  "before": {
+                    "id": "t_save",
+                    "name": "Save patient data",
+                    "kind": "task",
+                    "kind_label": "task",
+                    "task_type": "abstract",
+                    "event_definition": "none",
+                    "marker": "none",
+                    "attached_to": null,
+                    "cancel_activity": true,
+                    "lane": "",
+                    "pool": ""
+                  },
+                  "after": {
+                    "id": "t_save",
+                    "name": "Store patient data",
+                    "kind": "task",
+                    "kind_label": "task",
+                    "task_type": "abstract",
+                    "event_definition": "none",
+                    "marker": "none",
+                    "attached_to": null,
+                    "cancel_activity": true,
+                    "lane": "",
+                    "pool": ""
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "op": "RENAME_NODE",
+          "legacy_op": "RENAME",
+          "category": 1,
+          "category_name": "Steps (tasks and events)",
+          "element": "node",
+          "before": {
+            "id": "t_type",
+            "name": "General patient intake",
+            "kind": "task",
+            "kind_label": "task",
+            "task_type": "abstract",
+            "event_definition": "none",
+            "marker": "none",
+            "attached_to": null,
+            "cancel_activity": true,
+            "lane": "",
+            "pool": ""
+          },
+          "after": {
+            "id": "t_type",
+            "name": "Corporate patient intake",
+            "kind": "task",
+            "kind_label": "task",
+            "task_type": "abstract",
+            "event_definition": "none",
+            "marker": "none",
+            "attached_to": null,
+            "cancel_activity": true,
+            "lane": "",
+            "pool": ""
+          },
+          "detail": "\"General patient intake\" -> \"Corporate patient intake\" (meaning_changed)",
+          "label": "meaning_changed",
+          "is_synonym": false,
+          "subtype": "meaning_changed",
+          "score": 1.0,
+          "confidence": "high",
+          "needs_review": false,
+          "schema_version": "change-v1",
+          "change": {
+            "type": "RENAME_NODE",
+            "legacy_type": "RENAME",
+            "category": 1,
+            "category_name": "Steps (tasks and events)",
+            "element": "node",
+            "before": {
+              "id": "t_type",
+              "name": "General patient intake",
+              "kind": "task",
+              "kind_label": "task",
+              "task_type": "abstract",
+              "event_definition": "none",
+              "marker": "none",
+              "attached_to": null,
+              "cancel_activity": true,
+              "lane": "",
+              "pool": ""
+            },
+            "after": {
+              "id": "t_type",
+              "name": "Corporate patient intake",
+              "kind": "task",
+              "kind_label": "task",
+              "task_type": "abstract",
+              "event_definition": "none",
+              "marker": "none",
+              "attached_to": null,
+              "cancel_activity": true,
+              "lane": "",
+              "pool": ""
+            },
+            "detail": "\"General patient intake\" -> \"Corporate patient intake\" (meaning_changed)",
+            "label": "meaning_changed",
+            "subtype": "meaning_changed",
+            "is_synonym": false,
+            "score": 1.0,
+            "confidence": "high",
+            "needs_review": false
+          },
+          "evidence": {
+            "alignment": [
+              {
+                "reference_node_id": "t_type",
+                "variant_node_id": "t_type",
+                "label": "meaning_changed",
+                "score": 1.0,
+                "reason": "same element ID; token overlap 0.67, string 0.78, sequence 0.74, domain contrast ['general'] vs ['corporate']",
+                "confidence": "high",
+                "needs_review": false
+              }
+            ],
+            "structural_context": [
+              {
+                "reference": {
+                  "node_id": "t_type",
+                  "predecessor_ids": [
+                    "t_save"
+                  ],
+                  "successor_ids": [
+                    "t_notify"
+                  ],
+                  "in_degree": 1,
+                  "out_degree": 1
+                },
+                "variant": {
+                  "node_id": "t_type",
+                  "predecessor_ids": [
+                    "t_save"
+                  ],
+                  "successor_ids": [
+                    "t_notify"
+                  ],
+                  "in_degree": 1,
+                  "out_degree": 1
+                },
+                "matched_neighbors": [
+                  {
+                    "direction": "predecessor",
+                    "reference_node_id": "t_save",
+                    "variant_node_id": "t_save"
+                  },
+                  {
+                    "direction": "successor",
+                    "reference_node_id": "t_notify",
+                    "variant_node_id": "t_notify"
+                  }
+                ]
+              }
+            ],
+            "observations": [
+              {
+                "source": "alignment",
+                "description": "same element ID; token overlap 0.67, string 0.78, sequence 0.74, domain contrast ['general'] vs ['corporate']"
+              },
+              {
+                "source": "graph",
+                "description": "Direct predecessor and successor context for aligned nodes."
+              },
+              {
+                "source": "attribute",
+                "description": "\"General patient intake\" -> \"Corporate patient intake\" (meaning_changed)",
+                "value": {
+                  "before": {
+                    "id": "t_type",
+                    "name": "General patient intake",
+                    "kind": "task",
+                    "kind_label": "task",
+                    "task_type": "abstract",
+                    "event_definition": "none",
+                    "marker": "none",
+                    "attached_to": null,
+                    "cancel_activity": true,
+                    "lane": "",
+                    "pool": ""
+                  },
+                  "after": {
+                    "id": "t_type",
+                    "name": "Corporate patient intake",
+                    "kind": "task",
+                    "kind_label": "task",
+                    "task_type": "abstract",
+                    "event_definition": "none",
+                    "marker": "none",
+                    "attached_to": null,
+                    "cancel_activity": true,
+                    "lane": "",
+                    "pool": ""
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "op": "INSERT_FLOW",
+          "legacy_op": "INSERT_FLOW",
+          "category": 3,
+          "category_name": "Sequence, flow, and branching",
+          "element": "flow",
+          "before": null,
+          "after": {
+            "source": "Patient arrives",
+            "target": "Verify insurance eligibility",
+            "source_id": "start",
+            "target_id": "t_new"
+          },
+          "detail": "flow added (1x)",
+          "label": "unmatched",
+          "confidence": "high",
+          "needs_review": false,
+          "schema_version": "change-v1",
+          "change": {
+            "type": "INSERT_FLOW",
+            "legacy_type": "INSERT_FLOW",
+            "category": 3,
+            "category_name": "Sequence, flow, and branching",
+            "element": "flow",
+            "before": null,
+            "after": {
+              "source": "Patient arrives",
+              "target": "Verify insurance eligibility",
+              "source_id": "start",
+              "target_id": "t_new"
+            },
+            "detail": "flow added (1x)",
+            "label": "unmatched",
+            "confidence": "high",
+            "needs_review": false
+          },
+          "evidence": {
+            "alignment": [
+              {
+                "reference_node_id": "start",
+                "variant_node_id": "start",
+                "label": "identical",
+                "score": 1.0,
+                "reason": "same element ID; exact normalised label",
+                "confidence": "high",
+                "needs_review": false
+              },
+              {
+                "reference_node_id": null,
+                "variant_node_id": "t_new",
+                "label": "unmatched",
+                "score": 0.0,
+                "reason": "",
+                "confidence": "high",
+                "needs_review": false
+              }
+            ],
+            "structural_context": [
+              {
+                "reference": {
+                  "node_id": "start",
+                  "predecessor_ids": [],
+                  "successor_ids": [
+                    "t_old"
+                  ],
+                  "in_degree": 0,
+                  "out_degree": 1
+                },
+                "variant": {
+                  "node_id": "start",
+                  "predecessor_ids": [],
+                  "successor_ids": [
+                    "t_new"
+                  ],
+                  "in_degree": 0,
+                  "out_degree": 1
+                },
+                "matched_neighbors": []
+              },
+              {
+                "reference": null,
+                "variant": {
+                  "node_id": "t_new",
+                  "predecessor_ids": [
+                    "start"
+                  ],
+                  "successor_ids": [
+                    "t_check"
+                  ],
+                  "in_degree": 1,
+                  "out_degree": 1
+                },
+                "matched_neighbors": []
+              }
+            ],
+            "observations": [
+              {
+                "source": "alignment",
+                "description": "same element ID; exact normalised label"
+              },
+              {
+                "source": "alignment",
+                "description": "Alignment label: unmatched."
+              },
+              {
+                "source": "graph",
+                "description": "Direct predecessor and successor context for aligned nodes."
+              },
+              {
+                "source": "graph",
+                "description": "flow added (1x)",
+                "value": {
+                  "before": null,
+                  "after": {
+                    "source": "Patient arrives",
+                    "target": "Verify insurance eligibility",
+                    "source_id": "start",
+                    "target_id": "t_new"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "op": "INSERT_FLOW",
+          "legacy_op": "INSERT_FLOW",
+          "category": 3,
+          "category_name": "Sequence, flow, and branching",
+          "element": "flow",
+          "before": null,
+          "after": {
+            "source": "Verify insurance eligibility",
+            "target": "Check ID",
+            "source_id": "t_new",
+            "target_id": "t_check"
+          },
+          "detail": "flow added (1x)",
+          "label": "unmatched",
+          "confidence": "high",
+          "needs_review": false,
+          "schema_version": "change-v1",
+          "change": {
+            "type": "INSERT_FLOW",
+            "legacy_type": "INSERT_FLOW",
+            "category": 3,
+            "category_name": "Sequence, flow, and branching",
+            "element": "flow",
+            "before": null,
+            "after": {
+              "source": "Verify insurance eligibility",
+              "target": "Check ID",
+              "source_id": "t_new",
+              "target_id": "t_check"
+            },
+            "detail": "flow added (1x)",
+            "label": "unmatched",
+            "confidence": "high",
+            "needs_review": false
+          },
+          "evidence": {
+            "alignment": [
+              {
+                "reference_node_id": null,
+                "variant_node_id": "t_new",
+                "label": "unmatched",
+                "score": 0.0,
+                "reason": "",
+                "confidence": "high",
+                "needs_review": false
+              },
+              {
+                "reference_node_id": "t_check",
+                "variant_node_id": "t_check",
+                "label": "identical",
+                "score": 1.0,
+                "reason": "same element ID; exact normalised label",
+                "confidence": "high",
+                "needs_review": false
+              }
+            ],
+            "structural_context": [
+              {
+                "reference": null,
+                "variant": {
+                  "node_id": "t_new",
+                  "predecessor_ids": [
+                    "start"
+                  ],
+                  "successor_ids": [
+                    "t_check"
+                  ],
+                  "in_degree": 1,
+                  "out_degree": 1
+                },
+                "matched_neighbors": []
+              },
+              {
+                "reference": {
+                  "node_id": "t_check",
+                  "predecessor_ids": [
+                    "t_old"
+                  ],
+                  "successor_ids": [
+                    "t_save"
+                  ],
+                  "in_degree": 1,
+                  "out_degree": 1
+                },
+                "variant": {
+                  "node_id": "t_check",
+                  "predecessor_ids": [
+                    "t_new"
+                  ],
+                  "successor_ids": [
+                    "t_save"
+                  ],
+                  "in_degree": 1,
+                  "out_degree": 1
+                },
+                "matched_neighbors": [
+                  {
+                    "direction": "successor",
+                    "reference_node_id": "t_save",
+                    "variant_node_id": "t_save"
+                  }
+                ]
+              }
+            ],
+            "observations": [
+              {
+                "source": "alignment",
+                "description": "Alignment label: unmatched."
+              },
+              {
+                "source": "alignment",
+                "description": "same element ID; exact normalised label"
+              },
+              {
+                "source": "graph",
+                "description": "Direct predecessor and successor context for aligned nodes."
+              },
+              {
+                "source": "graph",
+                "description": "flow added (1x)",
+                "value": {
+                  "before": null,
+                  "after": {
+                    "source": "Verify insurance eligibility",
+                    "target": "Check ID",
+                    "source_id": "t_new",
+                    "target_id": "t_check"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "behavior": {
+        "equivalent": false,
+        "inconclusive": false,
+        "method": "trace_equivalence (tau-closure + subset construction)",
+        "counterexample": {
+          "direction": "reference_only",
+          "trace": [
+            "Take paper form",
+            "Check ID",
+            "Save patient data",
+            "General patient intake",
+            "Notify doctors"
+          ],
+          "detail": "only this model can execute the differing task and still complete"
+        },
+        "dfa_states": {
+          "reference": 6,
+          "variant": 6
+        },
+        "truncated": false,
+        "reference_lts": {
+          "states": 8,
+          "transitions": 7,
+          "final_states": 1,
+          "deadlock_states": 0,
+          "truncated": false
+        },
+        "variant_lts": {
+          "states": 8,
+          "transitions": 7,
+          "final_states": 1,
+          "deadlock_states": 0,
+          "truncated": false
+        },
+        "branching_bisimulation": {
+          "equivalent": false,
+          "reason": "initial states are separated by partition refinement",
+          "checked": true,
+          "blocks": 8,
+          "iterations": 2
+        },
+        "trace_samples": {
+          "reference": {
+            "count": 1,
+            "traces": [
+              [
+                "Take paper form",
+                "Check ID",
+                "Save patient data",
+                "General patient intake",
+                "Notify doctors"
+              ]
+            ],
+            "truncated": false
+          },
+          "variant": {
+            "count": 1,
+            "traces": [
+              [
+                "Verify insurance eligibility",
+                "Check ID",
+                "Save patient data",
+                "General patient intake",
+                "Notify doctors"
+              ]
+            ],
+            "truncated": false
+          }
+        }
+      },
+      "fragments": {
+        "count": 16,
+        "affected": [
+          {
+            "id": "R-root",
+            "entry": "(start)",
+            "exit": "(end)",
+            "size": 8,
+            "nodes": [
+              "Timeout limit",
+              "Completed",
+              "Patient arrives",
+              "Check ID",
+              "Notify doctors",
+              "Take paper form",
+              "Save patient data",
+              "General patient intake"
+            ],
+            "node_ids": [
+              "b_timer",
+              "end",
+              "start",
+              "t_check",
+              "t_notify",
+              "t_old",
+              "t_save",
+              "t_type"
+            ],
+            "status": "checked",
+            "equivalent": false,
+            "method": "trace_equivalence (tau-closure + subset construction)",
+            "counterexample": {
+              "direction": "reference_only",
+              "trace": [
+                "Take paper form",
+                "Check ID",
+                "Save patient data",
+                "General patient intake",
+                "Notify doctors"
+              ],
+              "detail": "only this model can execute the differing task and still complete"
+            },
+            "states": {
+              "reference": 8,
+              "variant": 8
+            }
+          }
+        ]
+      },
+      "fusion": {
+        "overall": "semantic_and_behavioral_change",
+        "needs_review": false,
+        "element_verdicts": [
+          {
+            "a": "Timeout limit",
+            "b": "Timeout limit",
+            "label": "identical",
+            "verdict": "behavioral_change",
+            "behaviour_scope": "R-root",
+            "equivalent": false,
+            "needs_review": false
+          },
+          {
+            "a": "Completed",
+            "b": "Completed",
+            "label": "identical",
+            "verdict": "unchanged",
+            "behaviour_scope": "unchanged",
+            "equivalent": true,
+            "needs_review": false
+          },
+          {
+            "a": "Patient arrives",
+            "b": "Patient arrives",
+            "label": "identical",
+            "verdict": "unchanged",
+            "behaviour_scope": "unchanged",
+            "equivalent": true,
+            "needs_review": false
+          },
+          {
+            "a": "Check ID",
+            "b": "Check ID",
+            "label": "identical",
+            "verdict": "unchanged",
+            "behaviour_scope": "R02",
+            "equivalent": true,
+            "needs_review": false
+          },
+          {
+            "a": "Notify doctors",
+            "b": "Notify doctors",
+            "label": "identical",
+            "verdict": "behavioral_change",
+            "behaviour_scope": "R-root",
+            "equivalent": false,
+            "needs_review": false
+          },
+          {
+            "a": "Save patient data",
+            "b": "Store patient data",
+            "label": "synonym",
+            "verdict": "non_behavioral_rename",
+            "behaviour_scope": "R07",
+            "equivalent": true,
+            "needs_review": false
+          },
+          {
+            "a": "General patient intake",
+            "b": "Corporate patient intake",
+            "label": "meaning_changed",
+            "verdict": "semantic_change",
+            "behaviour_scope": "R08",
+            "equivalent": true,
+            "needs_review": false
+          },
+          {
+            "a": "Take paper form",
+            "b": null,
+            "label": "unmatched",
+            "verdict": "structural_change",
+            "behaviour_scope": "element",
+            "equivalent": false,
+            "needs_review": false
+          },
+          {
+            "a": null,
+            "b": "Verify insurance eligibility",
+            "label": "unmatched",
+            "verdict": "structural_change",
+            "behaviour_scope": "element",
+            "equivalent": false,
+            "needs_review": false
+          }
+        ],
+        "verdict_counts": {
+          "behavioral_change": 2,
+          "unchanged": 3,
+          "non_behavioral_rename": 1,
+          "semantic_change": 1,
+          "structural_change": 2
+        },
+        "operation_counts": {
+          "BOUNDARY_CHANGE": 1,
+          "DELETE_NODE": 1,
+          "INSERT_NODE": 1,
+          "MARKER_CHANGE": 1,
+          "NODE_TYPE_CHANGE": 1,
+          "RENAME_NODE": 2,
+          "INSERT_FLOW": 2
+        },
+        "legacy_operation_counts": {
+          "BOUNDARY_CHANGE": 1,
+          "DELETE": 1,
+          "INSERT": 1,
+          "MARKER_CHANGE": 1,
+          "CHANGE_TYPE": 1,
+          "RENAME": 2,
+          "INSERT_FLOW": 2
+        }
+      },
+      "pair_index": 0,
+      "from_version": "Patient Registration (v1)",
+      "to_version": "Patient Registration (v2)",
+      "_pair_idx": 0
+    },
+    {
+      "mode": "C",
+      "alignment_strategy": "hybrid",
+      "reference": {
+        "id": "proc_steps",
+        "name": "Patient Registration (v2)",
+        "source": "dataset/1/scenario1_steps_v2.bpmn",
+        "format": "bpmn",
+        "pool": "",
+        "stats": {
+          "nodes": 8,
+          "edges": 6,
+          "tasks": 5,
+          "gateways": 0,
+          "events": 3,
+          "lanes": 0,
+          "message_flows": 0,
+          "data_elements": 0
+        }
+      },
+      "variant": {
+        "id": "proc_steps",
+        "name": "Patient Registration (v2)",
+        "source": "dataset/1/scenario1_steps_v2.bpmn",
+        "format": "bpmn",
+        "pool": "",
+        "stats": {
+          "nodes": 8,
+          "edges": 6,
+          "tasks": 5,
+          "gateways": 0,
+          "events": 3,
+          "lanes": 0,
+          "message_flows": 0,
+          "data_elements": 0
+        }
+      },
+      "alignment": {
+        "counts": {
+          "identical": 8,
+          "synonym": 0,
+          "meaning_changed": 0,
+          "unmatched": 0,
+          "matched": 8,
+          "needs_review": 0
+        },
+        "pairs": [
+          {
+            "a": "Timeout limit",
+            "b": "Timeout limit",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "same element ID; exact normalised label",
+            "confidence": "high",
+            "needs_review": false,
+            "llm_reason": "",
+            "a_id": "b_timer",
+            "b_id": "b_timer"
+          },
+          {
+            "a": "Completed",
+            "b": "Completed",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "same element ID; exact normalised label",
+            "confidence": "high",
+            "needs_review": false,
+            "llm_reason": "",
+            "a_id": "end",
+            "b_id": "end"
+          },
+          {
+            "a": "Patient arrives",
+            "b": "Patient arrives",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "same element ID; exact normalised label",
+            "confidence": "high",
+            "needs_review": false,
+            "llm_reason": "",
+            "a_id": "start",
+            "b_id": "start"
+          },
+          {
+            "a": "Check ID",
+            "b": "Check ID",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "same element ID; exact normalised label",
+            "confidence": "high",
+            "needs_review": false,
+            "llm_reason": "",
+            "a_id": "t_check",
+            "b_id": "t_check"
+          },
+          {
+            "a": "Verify insurance eligibility",
+            "b": "Verify insurance eligibility",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "same element ID; exact normalised label",
+            "confidence": "high",
+            "needs_review": false,
+            "llm_reason": "",
+            "a_id": "t_new",
+            "b_id": "t_new"
+          },
+          {
+            "a": "Notify doctors",
+            "b": "Notify doctors",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "same element ID; exact normalised label",
+            "confidence": "high",
+            "needs_review": false,
+            "llm_reason": "",
+            "a_id": "t_notify",
+            "b_id": "t_notify"
+          },
+          {
+            "a": "Store patient data",
+            "b": "Store patient data",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "same element ID; exact normalised label",
+            "confidence": "high",
+            "needs_review": false,
+            "llm_reason": "",
+            "a_id": "t_save",
+            "b_id": "t_save"
+          },
+          {
+            "a": "Corporate patient intake",
+            "b": "Corporate patient intake",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "same element ID; exact normalised label",
+            "confidence": "high",
+            "needs_review": false,
+            "llm_reason": "",
+            "a_id": "t_type",
+            "b_id": "t_type"
+          }
+        ]
+      },
+      "change_schema_version": "change-v1",
+      "operations": [],
+      "behavior": {
+        "equivalent": true,
+        "inconclusive": false,
+        "method": "no edit operations; behaviour is identical by construction",
+        "counterexample": null,
+        "truncated": false,
+        "reference_lts": {},
+        "variant_lts": {},
+        "trace_samples": {
+          "reference": {
+            "traces": []
+          },
+          "variant": {
+            "traces": []
+          }
+        }
+      },
+      "fragments": {
+        "count": 16,
+        "affected": []
+      },
+      "fusion": {
+        "overall": "identical",
+        "needs_review": false,
+        "element_verdicts": [
+          {
+            "a": "Timeout limit",
+            "b": "Timeout limit",
+            "label": "identical",
+            "verdict": "unchanged",
+            "behaviour_scope": "unchanged",
+            "equivalent": true,
+            "needs_review": false
+          },
+          {
+            "a": "Completed",
+            "b": "Completed",
+            "label": "identical",
+            "verdict": "unchanged",
+            "behaviour_scope": "unchanged",
+            "equivalent": true,
+            "needs_review": false
+          },
+          {
+            "a": "Patient arrives",
+            "b": "Patient arrives",
+            "label": "identical",
+            "verdict": "unchanged",
+            "behaviour_scope": "unchanged",
+            "equivalent": true,
+            "needs_review": false
+          },
+          {
+            "a": "Check ID",
+            "b": "Check ID",
+            "label": "identical",
+            "verdict": "unchanged",
+            "behaviour_scope": "unchanged",
+            "equivalent": true,
+            "needs_review": false
+          },
+          {
+            "a": "Verify insurance eligibility",
+            "b": "Verify insurance eligibility",
+            "label": "identical",
+            "verdict": "unchanged",
+            "behaviour_scope": "unchanged",
+            "equivalent": true,
+            "needs_review": false
+          },
+          {
+            "a": "Notify doctors",
+            "b": "Notify doctors",
+            "label": "identical",
+            "verdict": "unchanged",
+            "behaviour_scope": "unchanged",
+            "equivalent": true,
+            "needs_review": false
+          },
+          {
+            "a": "Store patient data",
+            "b": "Store patient data",
+            "label": "identical",
+            "verdict": "unchanged",
+            "behaviour_scope": "unchanged",
+            "equivalent": true,
+            "needs_review": false
+          },
+          {
+            "a": "Corporate patient intake",
+            "b": "Corporate patient intake",
+            "label": "identical",
+            "verdict": "unchanged",
+            "behaviour_scope": "unchanged",
+            "equivalent": true,
+            "needs_review": false
+          }
+        ],
+        "verdict_counts": {
+          "unchanged": 8
+        },
+        "operation_counts": {},
+        "legacy_operation_counts": {}
+      },
+      "pair_index": 1,
+      "from_version": "Patient Registration (v2)",
+      "to_version": "Patient Registration (v2)",
+      "_pair_idx": 1
+    }
+  ],
+  "merged_change_history": {
+    "total_pairs": 2,
+    "total_elements_changed": 7,
+    "reverts_detected": 0,
+    "lineage": {
+      "b_timer": {
+        "versions": [
+          0
+        ],
+        "changes": [
+          {
+            "pair": 0,
+            "operation": "BOUNDARY_CHANGE",
+            "from": "Timeout limit",
+            "to": "Timeout limit"
+          }
+        ]
+      },
+      "t_old": {
+        "versions": [
+          0
+        ],
+        "changes": [
+          {
+            "pair": 0,
+            "operation": "DELETE_NODE",
+            "from": "Take paper form",
+            "to": "deleted"
+          }
+        ]
+      },
+      "t_new": {
+        "versions": [
+          0
+        ],
+        "changes": [
+          {
+            "pair": 0,
+            "operation": "INSERT_NODE",
+            "from": "new_element",
+            "to": "Verify insurance eligibility"
+          }
+        ]
+      },
+      "t_notify": {
+        "versions": [
+          0
+        ],
+        "changes": [
+          {
+            "pair": 0,
+            "operation": "MARKER_CHANGE",
+            "from": "Notify doctors",
+            "to": "Notify doctors"
+          }
+        ]
+      },
+      "t_check": {
+        "versions": [
+          0
+        ],
+        "changes": [
+          {
+            "pair": 0,
+            "operation": "NODE_TYPE_CHANGE",
+            "from": "Check ID",
+            "to": "Check ID"
+          }
+        ]
+      },
+      "t_save": {
+        "versions": [
+          0
+        ],
+        "changes": [
+          {
+            "pair": 0,
+            "operation": "RENAME_NODE",
+            "from": "Save patient data",
+            "to": "Store patient data"
+          }
+        ]
+      },
+      "t_type": {
+        "versions": [
+          0
+        ],
+        "changes": [
+          {
+            "pair": 0,
+            "operation": "RENAME_NODE",
+            "from": "General patient intake",
+            "to": "Corporate patient intake"
+          }
+        ]
+      }
+    },
+    "revert_details": [],
+    "change_summary": {
+      "operation_types": {
+        "BOUNDARY_CHANGE": 1,
+        "DELETE_NODE": 1,
+        "INSERT_NODE": 1,
+        "MARKER_CHANGE": 1,
+        "NODE_TYPE_CHANGE": 1,
+        "RENAME_NODE": 2,
+        "INSERT_FLOW": 2
+      },
+      "total_operations": 9
+    }
+  },
+  "oracle_consistency": {
+    "consistent": true,
+    "contradictions": 0,
+    "total_elements_tracked": 7,
+    "reason": "Oracle check passed: no insert-delete contradictions found"
+  }
+}

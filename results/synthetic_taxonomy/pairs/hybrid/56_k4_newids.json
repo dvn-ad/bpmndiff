@@ -1,0 +1,5687 @@
+{
+  "schema": "bpmndiff-pair-evaluation-v1",
+  "pair": {
+    "base_id": "56",
+    "variant": "k4_newids",
+    "k": 4,
+    "id_policy": "newids",
+    "scenario": "new_ids",
+    "mode": "hybrid",
+    "reference": "56/reference_k4.bpmn",
+    "variant_path": "56/k4_newids.bpmn",
+    "ground_truth": "56/k4_newids.groundtruth.json"
+  },
+  "metrics": {
+    "overall": {
+      "tp": 16,
+      "fp": 0,
+      "fn": 0,
+      "support": 16,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "by_change_type": {
+      "INSERT_NODE": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "support": 3,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "DELETE_LANE": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "INSERT_FLOW": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "support": 6,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "DELETE_FLOW": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "support": 3,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "PARALLELIZE": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "EXTRACT_SUBPROCESS": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "MESSAGE_FLOW_CHANGE": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    }
+  },
+  "false_positives": [],
+  "false_negatives": [],
+  "normalized_keys": {
+    "predicted": [
+      {
+        "change_type": "DELETE_FLOW",
+        "identity": [
+          "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+          "Id_b95890b5-92e4-432a-b709-a96b40733427"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "DELETE_FLOW",
+        "identity": [
+          "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+          "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "DELETE_FLOW",
+        "identity": [
+          "Id_b95890b5-92e4-432a-b709-a96b40733427",
+          "Id_1164e919-3f27-4d09-9a69-2a33a2e98847"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "DELETE_LANE",
+        "identity": [
+          "Patient Records"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "EXTRACT_SUBPROCESS",
+        "identity": [
+          ""
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "INSERT_FLOW",
+        "identity": [
+          "Id_0eb8841e8f18d4a0",
+          "Id_1164e919-3f27-4d09-9a69-2a33a2e98847"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "INSERT_FLOW",
+        "identity": [
+          "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+          "Id_0eb8841e8f18d4a0"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "INSERT_FLOW",
+        "identity": [
+          "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+          "Id_b9abcbb0ab3baec0"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "INSERT_FLOW",
+        "identity": [
+          "Id_b95890b5-92e4-432a-b709-a96b40733427",
+          "Id_0eb8841e8f18d4a0"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "INSERT_FLOW",
+        "identity": [
+          "Id_b9abcbb0ab3baec0",
+          "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "INSERT_FLOW",
+        "identity": [
+          "Id_b9abcbb0ab3baec0",
+          "Id_b95890b5-92e4-432a-b709-a96b40733427"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "INSERT_NODE",
+        "identity": [
+          "Id_0eb8841e8f18d4a0"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "INSERT_NODE",
+        "identity": [
+          "Id_b9abcbb0ab3baec0"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "INSERT_NODE",
+        "identity": [
+          "Id_ca37911823d08ff1"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "MESSAGE_FLOW_CHANGE",
+        "identity": [
+          "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+          "Id_9c7a2716e90104cc"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "PARALLELIZE",
+        "identity": [
+          "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+          "Id_b95890b5-92e4-432a-b709-a96b40733427"
+        ],
+        "count": 1
+      }
+    ],
+    "ground_truth": [
+      {
+        "change_type": "DELETE_FLOW",
+        "identity": [
+          "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+          "Id_b95890b5-92e4-432a-b709-a96b40733427"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "DELETE_FLOW",
+        "identity": [
+          "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+          "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "DELETE_FLOW",
+        "identity": [
+          "Id_b95890b5-92e4-432a-b709-a96b40733427",
+          "Id_1164e919-3f27-4d09-9a69-2a33a2e98847"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "DELETE_LANE",
+        "identity": [
+          "Patient Records"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "EXTRACT_SUBPROCESS",
+        "identity": [
+          ""
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "INSERT_FLOW",
+        "identity": [
+          "Id_0eb8841e8f18d4a0",
+          "Id_1164e919-3f27-4d09-9a69-2a33a2e98847"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "INSERT_FLOW",
+        "identity": [
+          "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+          "Id_0eb8841e8f18d4a0"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "INSERT_FLOW",
+        "identity": [
+          "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+          "Id_b9abcbb0ab3baec0"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "INSERT_FLOW",
+        "identity": [
+          "Id_b95890b5-92e4-432a-b709-a96b40733427",
+          "Id_0eb8841e8f18d4a0"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "INSERT_FLOW",
+        "identity": [
+          "Id_b9abcbb0ab3baec0",
+          "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "INSERT_FLOW",
+        "identity": [
+          "Id_b9abcbb0ab3baec0",
+          "Id_b95890b5-92e4-432a-b709-a96b40733427"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "INSERT_NODE",
+        "identity": [
+          "Id_0eb8841e8f18d4a0"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "INSERT_NODE",
+        "identity": [
+          "Id_b9abcbb0ab3baec0"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "INSERT_NODE",
+        "identity": [
+          "Id_ca37911823d08ff1"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "MESSAGE_FLOW_CHANGE",
+        "identity": [
+          "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+          "Id_9c7a2716e90104cc"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "PARALLELIZE",
+        "identity": [
+          "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+          "Id_b95890b5-92e4-432a-b709-a96b40733427"
+        ],
+        "count": 1
+      }
+    ]
+  },
+  "predicted_operations": [
+    {
+      "op": "INSERT_NODE",
+      "legacy_op": "INSERT",
+      "category": 1,
+      "category_name": "Steps (tasks and events)",
+      "element": "node",
+      "before": null,
+      "after": {
+        "id": "Id_0eb8841e8f18d4a0",
+        "name": "Patient search complete",
+        "kind": "and",
+        "kind_label": "parallel gateway (AND)",
+        "task_type": "abstract",
+        "event_definition": "none",
+        "marker": "none",
+        "attached_to": null,
+        "cancel_activity": true,
+        "lane": "System",
+        "pool": "Search for patient data information"
+      },
+      "detail": "added parallel gateway (AND)",
+      "label": "unmatched",
+      "confidence": "high",
+      "needs_review": false,
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_NODE",
+        "legacy_type": "INSERT",
+        "category": 1,
+        "category_name": "Steps (tasks and events)",
+        "element": "node",
+        "before": null,
+        "after": {
+          "id": "Id_0eb8841e8f18d4a0",
+          "name": "Patient search complete",
+          "kind": "and",
+          "kind_label": "parallel gateway (AND)",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "attached_to": null,
+          "cancel_activity": true,
+          "lane": "System",
+          "pool": "Search for patient data information"
+        },
+        "detail": "added parallel gateway (AND)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [
+          {
+            "reference_node_id": null,
+            "variant_node_id": "Id_0eb8841e8f18d4a0",
+            "label": "unmatched",
+            "score": 0.0,
+            "reason": "",
+            "confidence": "high",
+            "needs_review": false
+          }
+        ],
+        "structural_context": [
+          {
+            "reference": null,
+            "variant": {
+              "node_id": "Id_0eb8841e8f18d4a0",
+              "predecessor_ids": [
+                "Id_0e7aa526b09517fe",
+                "Id_ecb021fe3a31398d"
+              ],
+              "successor_ids": [
+                "Id_d4a3179ca2c9d0f3"
+              ],
+              "in_degree": 2,
+              "out_degree": 1
+            },
+            "matched_neighbors": []
+          }
+        ],
+        "observations": [
+          {
+            "source": "alignment",
+            "description": "Alignment label: unmatched."
+          },
+          {
+            "source": "graph",
+            "description": "Direct predecessor and successor context for aligned nodes."
+          },
+          {
+            "source": "operation",
+            "description": "added parallel gateway (AND)",
+            "value": {
+              "before": null,
+              "after": {
+                "id": "Id_0eb8841e8f18d4a0",
+                "name": "Patient search complete",
+                "kind": "and",
+                "kind_label": "parallel gateway (AND)",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "none",
+                "attached_to": null,
+                "cancel_activity": true,
+                "lane": "System",
+                "pool": "Search for patient data information"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "op": "INSERT_NODE",
+      "legacy_op": "INSERT",
+      "category": 1,
+      "category_name": "Steps (tasks and events)",
+      "element": "node",
+      "before": null,
+      "after": {
+        "id": "Id_b9abcbb0ab3baec0",
+        "name": "Start patient search",
+        "kind": "and",
+        "kind_label": "parallel gateway (AND)",
+        "task_type": "abstract",
+        "event_definition": "none",
+        "marker": "none",
+        "attached_to": null,
+        "cancel_activity": true,
+        "lane": "System",
+        "pool": "Search for patient data information"
+      },
+      "detail": "added parallel gateway (AND)",
+      "label": "unmatched",
+      "confidence": "high",
+      "needs_review": false,
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_NODE",
+        "legacy_type": "INSERT",
+        "category": 1,
+        "category_name": "Steps (tasks and events)",
+        "element": "node",
+        "before": null,
+        "after": {
+          "id": "Id_b9abcbb0ab3baec0",
+          "name": "Start patient search",
+          "kind": "and",
+          "kind_label": "parallel gateway (AND)",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "attached_to": null,
+          "cancel_activity": true,
+          "lane": "System",
+          "pool": "Search for patient data information"
+        },
+        "detail": "added parallel gateway (AND)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [
+          {
+            "reference_node_id": null,
+            "variant_node_id": "Id_b9abcbb0ab3baec0",
+            "label": "unmatched",
+            "score": 0.0,
+            "reason": "",
+            "confidence": "high",
+            "needs_review": false
+          }
+        ],
+        "structural_context": [
+          {
+            "reference": null,
+            "variant": {
+              "node_id": "Id_b9abcbb0ab3baec0",
+              "predecessor_ids": [
+                "Id_64688f1be61a3652"
+              ],
+              "successor_ids": [
+                "Id_0e7aa526b09517fe",
+                "Id_ecb021fe3a31398d"
+              ],
+              "in_degree": 1,
+              "out_degree": 2
+            },
+            "matched_neighbors": []
+          }
+        ],
+        "observations": [
+          {
+            "source": "alignment",
+            "description": "Alignment label: unmatched."
+          },
+          {
+            "source": "graph",
+            "description": "Direct predecessor and successor context for aligned nodes."
+          },
+          {
+            "source": "operation",
+            "description": "added parallel gateway (AND)",
+            "value": {
+              "before": null,
+              "after": {
+                "id": "Id_b9abcbb0ab3baec0",
+                "name": "Start patient search",
+                "kind": "and",
+                "kind_label": "parallel gateway (AND)",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "none",
+                "attached_to": null,
+                "cancel_activity": true,
+                "lane": "System",
+                "pool": "Search for patient data information"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "op": "INSERT_NODE",
+      "legacy_op": "INSERT",
+      "category": 1,
+      "category_name": "Steps (tasks and events)",
+      "element": "node",
+      "before": null,
+      "after": {
+        "id": "Id_ca37911823d08ff1",
+        "name": "Retrieve patient search results",
+        "kind": "subprocess",
+        "kind_label": "subprocess",
+        "task_type": "abstract",
+        "event_definition": "none",
+        "marker": "none",
+        "attached_to": null,
+        "cancel_activity": true,
+        "lane": "System",
+        "pool": "Search for patient data information"
+      },
+      "detail": "added subprocess",
+      "label": "unmatched",
+      "confidence": "high",
+      "needs_review": false,
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_NODE",
+        "legacy_type": "INSERT",
+        "category": 1,
+        "category_name": "Steps (tasks and events)",
+        "element": "node",
+        "before": null,
+        "after": {
+          "id": "Id_ca37911823d08ff1",
+          "name": "Retrieve patient search results",
+          "kind": "subprocess",
+          "kind_label": "subprocess",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "attached_to": null,
+          "cancel_activity": true,
+          "lane": "System",
+          "pool": "Search for patient data information"
+        },
+        "detail": "added subprocess",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [
+          {
+            "reference_node_id": null,
+            "variant_node_id": "Id_ca37911823d08ff1",
+            "label": "unmatched",
+            "score": 0.0,
+            "reason": "",
+            "confidence": "high",
+            "needs_review": false
+          }
+        ],
+        "structural_context": [
+          {
+            "reference": null,
+            "variant": {
+              "node_id": "Id_ca37911823d08ff1",
+              "predecessor_ids": [],
+              "successor_ids": [],
+              "in_degree": 0,
+              "out_degree": 0
+            },
+            "matched_neighbors": []
+          }
+        ],
+        "observations": [
+          {
+            "source": "alignment",
+            "description": "Alignment label: unmatched."
+          },
+          {
+            "source": "graph",
+            "description": "Direct predecessor and successor context for aligned nodes."
+          },
+          {
+            "source": "operation",
+            "description": "added subprocess",
+            "value": {
+              "before": null,
+              "after": {
+                "id": "Id_ca37911823d08ff1",
+                "name": "Retrieve patient search results",
+                "kind": "subprocess",
+                "kind_label": "subprocess",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "none",
+                "attached_to": null,
+                "cancel_activity": true,
+                "lane": "System",
+                "pool": "Search for patient data information"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "op": "DELETE_LANE",
+      "legacy_op": "DELETE_LANE",
+      "category": 2,
+      "category_name": "Actors (lanes and pools)",
+      "element": "swimlane",
+      "before": {
+        "name": "Patient Records"
+      },
+      "after": null,
+      "detail": "lane removed: \"Patient Records\"",
+      "confidence": "high",
+      "needs_review": false,
+      "schema_version": "change-v1",
+      "change": {
+        "type": "DELETE_LANE",
+        "legacy_type": "DELETE_LANE",
+        "category": 2,
+        "category_name": "Actors (lanes and pools)",
+        "element": "swimlane",
+        "before": {
+          "name": "Patient Records"
+        },
+        "after": null,
+        "detail": "lane removed: \"Patient Records\"",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "lane",
+            "description": "lane removed: \"Patient Records\"",
+            "value": {
+              "before": {
+                "name": "Patient Records"
+              },
+              "after": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "op": "DELETE_FLOW",
+      "legacy_op": "DELETE_FLOW",
+      "category": 3,
+      "category_name": "Sequence, flow, and branching",
+      "element": "flow",
+      "before": {
+        "source": "<start event>",
+        "target": "Wants Search for patient data information",
+        "source_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+        "target_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+      },
+      "after": null,
+      "detail": "flow removed (1x)",
+      "label": "unmatched",
+      "confidence": "high",
+      "needs_review": false,
+      "schema_version": "change-v1",
+      "change": {
+        "type": "DELETE_FLOW",
+        "legacy_type": "DELETE_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": {
+          "source": "<start event>",
+          "target": "Wants Search for patient data information",
+          "source_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+          "target_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+        },
+        "after": null,
+        "detail": "flow removed (1x)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [
+          {
+            "reference_node_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+            "variant_node_id": "Id_64688f1be61a3652",
+            "label": "identical",
+            "score": 0.38,
+            "reason": "structural context 0.00, degree 1.00",
+            "confidence": "medium",
+            "needs_review": false
+          },
+          {
+            "reference_node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "variant_node_id": "Id_0e7aa526b09517fe",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "exact normalised label",
+            "confidence": "high",
+            "needs_review": false
+          }
+        ],
+        "structural_context": [
+          {
+            "reference": {
+              "node_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+              "predecessor_ids": [],
+              "successor_ids": [
+                "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+              ],
+              "in_degree": 0,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_64688f1be61a3652",
+              "predecessor_ids": [],
+              "successor_ids": [
+                "Id_b9abcbb0ab3baec0"
+              ],
+              "in_degree": 0,
+              "out_degree": 1
+            },
+            "matched_neighbors": []
+          },
+          {
+            "reference": {
+              "node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+              "predecessor_ids": [
+                "Id_92cb515c-ae81-4364-a587-772f1bcc50f5"
+              ],
+              "successor_ids": [
+                "Id_b95890b5-92e4-432a-b709-a96b40733427"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_0e7aa526b09517fe",
+              "predecessor_ids": [
+                "Id_b9abcbb0ab3baec0"
+              ],
+              "successor_ids": [
+                "Id_0eb8841e8f18d4a0"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "matched_neighbors": []
+          }
+        ],
+        "observations": [
+          {
+            "source": "alignment",
+            "description": "structural context 0.00, degree 1.00"
+          },
+          {
+            "source": "alignment",
+            "description": "exact normalised label"
+          },
+          {
+            "source": "graph",
+            "description": "Direct predecessor and successor context for aligned nodes."
+          },
+          {
+            "source": "graph",
+            "description": "flow removed (1x)",
+            "value": {
+              "before": {
+                "source": "<start event>",
+                "target": "Wants Search for patient data information",
+                "source_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+                "target_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+              },
+              "after": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "op": "DELETE_FLOW",
+      "legacy_op": "DELETE_FLOW",
+      "category": 3,
+      "category_name": "Sequence, flow, and branching",
+      "element": "flow",
+      "before": {
+        "source": "Displays the Search for patient data information form",
+        "target": "Enters the patient's name",
+        "source_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+        "target_id": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847"
+      },
+      "after": null,
+      "detail": "flow removed (1x)",
+      "label": "unmatched",
+      "confidence": "high",
+      "needs_review": false,
+      "schema_version": "change-v1",
+      "change": {
+        "type": "DELETE_FLOW",
+        "legacy_type": "DELETE_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": {
+          "source": "Displays the Search for patient data information form",
+          "target": "Enters the patient's name",
+          "source_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+          "target_id": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847"
+        },
+        "after": null,
+        "detail": "flow removed (1x)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [
+          {
+            "reference_node_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+            "variant_node_id": "Id_ecb021fe3a31398d",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "exact normalised label",
+            "confidence": "high",
+            "needs_review": false
+          },
+          {
+            "reference_node_id": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+            "variant_node_id": "Id_d4a3179ca2c9d0f3",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "exact normalised label",
+            "confidence": "high",
+            "needs_review": false
+          }
+        ],
+        "structural_context": [
+          {
+            "reference": {
+              "node_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+              "predecessor_ids": [
+                "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+              ],
+              "successor_ids": [
+                "Id_1164e919-3f27-4d09-9a69-2a33a2e98847"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_ecb021fe3a31398d",
+              "predecessor_ids": [
+                "Id_b9abcbb0ab3baec0"
+              ],
+              "successor_ids": [
+                "Id_0eb8841e8f18d4a0"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "matched_neighbors": []
+          },
+          {
+            "reference": {
+              "node_id": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+              "predecessor_ids": [
+                "Id_b95890b5-92e4-432a-b709-a96b40733427"
+              ],
+              "successor_ids": [
+                "Id_ac3f7a9c-28e9-4a90-8928-edfd64206da8"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_d4a3179ca2c9d0f3",
+              "predecessor_ids": [
+                "Id_0eb8841e8f18d4a0"
+              ],
+              "successor_ids": [
+                "Id_46a3b064c1d15ff1"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "matched_neighbors": [
+              {
+                "direction": "successor",
+                "reference_node_id": "Id_ac3f7a9c-28e9-4a90-8928-edfd64206da8",
+                "variant_node_id": "Id_46a3b064c1d15ff1"
+              }
+            ]
+          }
+        ],
+        "observations": [
+          {
+            "source": "alignment",
+            "description": "exact normalised label"
+          },
+          {
+            "source": "alignment",
+            "description": "exact normalised label"
+          },
+          {
+            "source": "graph",
+            "description": "Direct predecessor and successor context for aligned nodes."
+          },
+          {
+            "source": "graph",
+            "description": "flow removed (1x)",
+            "value": {
+              "before": {
+                "source": "Displays the Search for patient data information form",
+                "target": "Enters the patient's name",
+                "source_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+                "target_id": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847"
+              },
+              "after": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "op": "DELETE_FLOW",
+      "legacy_op": "DELETE_FLOW",
+      "category": 3,
+      "category_name": "Sequence, flow, and branching",
+      "element": "flow",
+      "before": {
+        "source": "Wants Search for patient data information",
+        "target": "Displays the Search for patient data information form",
+        "source_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+        "target_id": "Id_b95890b5-92e4-432a-b709-a96b40733427"
+      },
+      "after": null,
+      "detail": "flow removed (1x)",
+      "label": "unmatched",
+      "confidence": "high",
+      "needs_review": false,
+      "schema_version": "change-v1",
+      "change": {
+        "type": "DELETE_FLOW",
+        "legacy_type": "DELETE_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": {
+          "source": "Wants Search for patient data information",
+          "target": "Displays the Search for patient data information form",
+          "source_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+          "target_id": "Id_b95890b5-92e4-432a-b709-a96b40733427"
+        },
+        "after": null,
+        "detail": "flow removed (1x)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [
+          {
+            "reference_node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "variant_node_id": "Id_0e7aa526b09517fe",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "exact normalised label",
+            "confidence": "high",
+            "needs_review": false
+          },
+          {
+            "reference_node_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+            "variant_node_id": "Id_ecb021fe3a31398d",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "exact normalised label",
+            "confidence": "high",
+            "needs_review": false
+          }
+        ],
+        "structural_context": [
+          {
+            "reference": {
+              "node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+              "predecessor_ids": [
+                "Id_92cb515c-ae81-4364-a587-772f1bcc50f5"
+              ],
+              "successor_ids": [
+                "Id_b95890b5-92e4-432a-b709-a96b40733427"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_0e7aa526b09517fe",
+              "predecessor_ids": [
+                "Id_b9abcbb0ab3baec0"
+              ],
+              "successor_ids": [
+                "Id_0eb8841e8f18d4a0"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "matched_neighbors": []
+          },
+          {
+            "reference": {
+              "node_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+              "predecessor_ids": [
+                "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+              ],
+              "successor_ids": [
+                "Id_1164e919-3f27-4d09-9a69-2a33a2e98847"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_ecb021fe3a31398d",
+              "predecessor_ids": [
+                "Id_b9abcbb0ab3baec0"
+              ],
+              "successor_ids": [
+                "Id_0eb8841e8f18d4a0"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "matched_neighbors": []
+          }
+        ],
+        "observations": [
+          {
+            "source": "alignment",
+            "description": "exact normalised label"
+          },
+          {
+            "source": "alignment",
+            "description": "exact normalised label"
+          },
+          {
+            "source": "graph",
+            "description": "Direct predecessor and successor context for aligned nodes."
+          },
+          {
+            "source": "graph",
+            "description": "flow removed (1x)",
+            "value": {
+              "before": {
+                "source": "Wants Search for patient data information",
+                "target": "Displays the Search for patient data information form",
+                "source_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+                "target_id": "Id_b95890b5-92e4-432a-b709-a96b40733427"
+              },
+              "after": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "op": "INSERT_FLOW",
+      "legacy_op": "INSERT_FLOW",
+      "category": 3,
+      "category_name": "Sequence, flow, and branching",
+      "element": "flow",
+      "before": null,
+      "after": {
+        "source": "<start event>",
+        "target": "Start patient search",
+        "source_id": "Id_64688f1be61a3652",
+        "target_id": "Id_b9abcbb0ab3baec0"
+      },
+      "detail": "flow added (1x)",
+      "label": "unmatched",
+      "confidence": "high",
+      "needs_review": false,
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_FLOW",
+        "legacy_type": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "<start event>",
+          "target": "Start patient search",
+          "source_id": "Id_64688f1be61a3652",
+          "target_id": "Id_b9abcbb0ab3baec0"
+        },
+        "detail": "flow added (1x)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [
+          {
+            "reference_node_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+            "variant_node_id": "Id_64688f1be61a3652",
+            "label": "identical",
+            "score": 0.38,
+            "reason": "structural context 0.00, degree 1.00",
+            "confidence": "medium",
+            "needs_review": false
+          },
+          {
+            "reference_node_id": null,
+            "variant_node_id": "Id_b9abcbb0ab3baec0",
+            "label": "unmatched",
+            "score": 0.0,
+            "reason": "",
+            "confidence": "high",
+            "needs_review": false
+          }
+        ],
+        "structural_context": [
+          {
+            "reference": {
+              "node_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+              "predecessor_ids": [],
+              "successor_ids": [
+                "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+              ],
+              "in_degree": 0,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_64688f1be61a3652",
+              "predecessor_ids": [],
+              "successor_ids": [
+                "Id_b9abcbb0ab3baec0"
+              ],
+              "in_degree": 0,
+              "out_degree": 1
+            },
+            "matched_neighbors": []
+          },
+          {
+            "reference": null,
+            "variant": {
+              "node_id": "Id_b9abcbb0ab3baec0",
+              "predecessor_ids": [
+                "Id_64688f1be61a3652"
+              ],
+              "successor_ids": [
+                "Id_0e7aa526b09517fe",
+                "Id_ecb021fe3a31398d"
+              ],
+              "in_degree": 1,
+              "out_degree": 2
+            },
+            "matched_neighbors": []
+          }
+        ],
+        "observations": [
+          {
+            "source": "alignment",
+            "description": "structural context 0.00, degree 1.00"
+          },
+          {
+            "source": "alignment",
+            "description": "Alignment label: unmatched."
+          },
+          {
+            "source": "graph",
+            "description": "Direct predecessor and successor context for aligned nodes."
+          },
+          {
+            "source": "graph",
+            "description": "flow added (1x)",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "<start event>",
+                "target": "Start patient search",
+                "source_id": "Id_64688f1be61a3652",
+                "target_id": "Id_b9abcbb0ab3baec0"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "op": "INSERT_FLOW",
+      "legacy_op": "INSERT_FLOW",
+      "category": 3,
+      "category_name": "Sequence, flow, and branching",
+      "element": "flow",
+      "before": null,
+      "after": {
+        "source": "Displays the Search for patient data information form",
+        "target": "Patient search complete",
+        "source_id": "Id_ecb021fe3a31398d",
+        "target_id": "Id_0eb8841e8f18d4a0"
+      },
+      "detail": "flow added (1x)",
+      "label": "unmatched",
+      "confidence": "high",
+      "needs_review": false,
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_FLOW",
+        "legacy_type": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Displays the Search for patient data information form",
+          "target": "Patient search complete",
+          "source_id": "Id_ecb021fe3a31398d",
+          "target_id": "Id_0eb8841e8f18d4a0"
+        },
+        "detail": "flow added (1x)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [
+          {
+            "reference_node_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+            "variant_node_id": "Id_ecb021fe3a31398d",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "exact normalised label",
+            "confidence": "high",
+            "needs_review": false
+          },
+          {
+            "reference_node_id": null,
+            "variant_node_id": "Id_0eb8841e8f18d4a0",
+            "label": "unmatched",
+            "score": 0.0,
+            "reason": "",
+            "confidence": "high",
+            "needs_review": false
+          }
+        ],
+        "structural_context": [
+          {
+            "reference": {
+              "node_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+              "predecessor_ids": [
+                "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+              ],
+              "successor_ids": [
+                "Id_1164e919-3f27-4d09-9a69-2a33a2e98847"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_ecb021fe3a31398d",
+              "predecessor_ids": [
+                "Id_b9abcbb0ab3baec0"
+              ],
+              "successor_ids": [
+                "Id_0eb8841e8f18d4a0"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "matched_neighbors": []
+          },
+          {
+            "reference": null,
+            "variant": {
+              "node_id": "Id_0eb8841e8f18d4a0",
+              "predecessor_ids": [
+                "Id_0e7aa526b09517fe",
+                "Id_ecb021fe3a31398d"
+              ],
+              "successor_ids": [
+                "Id_d4a3179ca2c9d0f3"
+              ],
+              "in_degree": 2,
+              "out_degree": 1
+            },
+            "matched_neighbors": []
+          }
+        ],
+        "observations": [
+          {
+            "source": "alignment",
+            "description": "exact normalised label"
+          },
+          {
+            "source": "alignment",
+            "description": "Alignment label: unmatched."
+          },
+          {
+            "source": "graph",
+            "description": "Direct predecessor and successor context for aligned nodes."
+          },
+          {
+            "source": "graph",
+            "description": "flow added (1x)",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "Displays the Search for patient data information form",
+                "target": "Patient search complete",
+                "source_id": "Id_ecb021fe3a31398d",
+                "target_id": "Id_0eb8841e8f18d4a0"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "op": "INSERT_FLOW",
+      "legacy_op": "INSERT_FLOW",
+      "category": 3,
+      "category_name": "Sequence, flow, and branching",
+      "element": "flow",
+      "before": null,
+      "after": {
+        "source": "Patient search complete",
+        "target": "Enters the patient's name",
+        "source_id": "Id_0eb8841e8f18d4a0",
+        "target_id": "Id_d4a3179ca2c9d0f3"
+      },
+      "detail": "flow added (1x)",
+      "label": "unmatched",
+      "confidence": "high",
+      "needs_review": false,
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_FLOW",
+        "legacy_type": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Patient search complete",
+          "target": "Enters the patient's name",
+          "source_id": "Id_0eb8841e8f18d4a0",
+          "target_id": "Id_d4a3179ca2c9d0f3"
+        },
+        "detail": "flow added (1x)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [
+          {
+            "reference_node_id": null,
+            "variant_node_id": "Id_0eb8841e8f18d4a0",
+            "label": "unmatched",
+            "score": 0.0,
+            "reason": "",
+            "confidence": "high",
+            "needs_review": false
+          },
+          {
+            "reference_node_id": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+            "variant_node_id": "Id_d4a3179ca2c9d0f3",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "exact normalised label",
+            "confidence": "high",
+            "needs_review": false
+          }
+        ],
+        "structural_context": [
+          {
+            "reference": null,
+            "variant": {
+              "node_id": "Id_0eb8841e8f18d4a0",
+              "predecessor_ids": [
+                "Id_0e7aa526b09517fe",
+                "Id_ecb021fe3a31398d"
+              ],
+              "successor_ids": [
+                "Id_d4a3179ca2c9d0f3"
+              ],
+              "in_degree": 2,
+              "out_degree": 1
+            },
+            "matched_neighbors": []
+          },
+          {
+            "reference": {
+              "node_id": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+              "predecessor_ids": [
+                "Id_b95890b5-92e4-432a-b709-a96b40733427"
+              ],
+              "successor_ids": [
+                "Id_ac3f7a9c-28e9-4a90-8928-edfd64206da8"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_d4a3179ca2c9d0f3",
+              "predecessor_ids": [
+                "Id_0eb8841e8f18d4a0"
+              ],
+              "successor_ids": [
+                "Id_46a3b064c1d15ff1"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "matched_neighbors": [
+              {
+                "direction": "successor",
+                "reference_node_id": "Id_ac3f7a9c-28e9-4a90-8928-edfd64206da8",
+                "variant_node_id": "Id_46a3b064c1d15ff1"
+              }
+            ]
+          }
+        ],
+        "observations": [
+          {
+            "source": "alignment",
+            "description": "Alignment label: unmatched."
+          },
+          {
+            "source": "alignment",
+            "description": "exact normalised label"
+          },
+          {
+            "source": "graph",
+            "description": "Direct predecessor and successor context for aligned nodes."
+          },
+          {
+            "source": "graph",
+            "description": "flow added (1x)",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "Patient search complete",
+                "target": "Enters the patient's name",
+                "source_id": "Id_0eb8841e8f18d4a0",
+                "target_id": "Id_d4a3179ca2c9d0f3"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "op": "INSERT_FLOW",
+      "legacy_op": "INSERT_FLOW",
+      "category": 3,
+      "category_name": "Sequence, flow, and branching",
+      "element": "flow",
+      "before": null,
+      "after": {
+        "source": "Start patient search",
+        "target": "Displays the Search for patient data information form",
+        "source_id": "Id_b9abcbb0ab3baec0",
+        "target_id": "Id_ecb021fe3a31398d"
+      },
+      "detail": "flow added (1x)",
+      "label": "unmatched",
+      "confidence": "high",
+      "needs_review": false,
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_FLOW",
+        "legacy_type": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Start patient search",
+          "target": "Displays the Search for patient data information form",
+          "source_id": "Id_b9abcbb0ab3baec0",
+          "target_id": "Id_ecb021fe3a31398d"
+        },
+        "detail": "flow added (1x)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [
+          {
+            "reference_node_id": null,
+            "variant_node_id": "Id_b9abcbb0ab3baec0",
+            "label": "unmatched",
+            "score": 0.0,
+            "reason": "",
+            "confidence": "high",
+            "needs_review": false
+          },
+          {
+            "reference_node_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+            "variant_node_id": "Id_ecb021fe3a31398d",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "exact normalised label",
+            "confidence": "high",
+            "needs_review": false
+          }
+        ],
+        "structural_context": [
+          {
+            "reference": null,
+            "variant": {
+              "node_id": "Id_b9abcbb0ab3baec0",
+              "predecessor_ids": [
+                "Id_64688f1be61a3652"
+              ],
+              "successor_ids": [
+                "Id_0e7aa526b09517fe",
+                "Id_ecb021fe3a31398d"
+              ],
+              "in_degree": 1,
+              "out_degree": 2
+            },
+            "matched_neighbors": []
+          },
+          {
+            "reference": {
+              "node_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+              "predecessor_ids": [
+                "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+              ],
+              "successor_ids": [
+                "Id_1164e919-3f27-4d09-9a69-2a33a2e98847"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_ecb021fe3a31398d",
+              "predecessor_ids": [
+                "Id_b9abcbb0ab3baec0"
+              ],
+              "successor_ids": [
+                "Id_0eb8841e8f18d4a0"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "matched_neighbors": []
+          }
+        ],
+        "observations": [
+          {
+            "source": "alignment",
+            "description": "Alignment label: unmatched."
+          },
+          {
+            "source": "alignment",
+            "description": "exact normalised label"
+          },
+          {
+            "source": "graph",
+            "description": "Direct predecessor and successor context for aligned nodes."
+          },
+          {
+            "source": "graph",
+            "description": "flow added (1x)",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "Start patient search",
+                "target": "Displays the Search for patient data information form",
+                "source_id": "Id_b9abcbb0ab3baec0",
+                "target_id": "Id_ecb021fe3a31398d"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "op": "INSERT_FLOW",
+      "legacy_op": "INSERT_FLOW",
+      "category": 3,
+      "category_name": "Sequence, flow, and branching",
+      "element": "flow",
+      "before": null,
+      "after": {
+        "source": "Start patient search",
+        "target": "Wants Search for patient data information",
+        "source_id": "Id_b9abcbb0ab3baec0",
+        "target_id": "Id_0e7aa526b09517fe"
+      },
+      "detail": "flow added (1x)",
+      "label": "unmatched",
+      "confidence": "high",
+      "needs_review": false,
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_FLOW",
+        "legacy_type": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Start patient search",
+          "target": "Wants Search for patient data information",
+          "source_id": "Id_b9abcbb0ab3baec0",
+          "target_id": "Id_0e7aa526b09517fe"
+        },
+        "detail": "flow added (1x)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [
+          {
+            "reference_node_id": null,
+            "variant_node_id": "Id_b9abcbb0ab3baec0",
+            "label": "unmatched",
+            "score": 0.0,
+            "reason": "",
+            "confidence": "high",
+            "needs_review": false
+          },
+          {
+            "reference_node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "variant_node_id": "Id_0e7aa526b09517fe",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "exact normalised label",
+            "confidence": "high",
+            "needs_review": false
+          }
+        ],
+        "structural_context": [
+          {
+            "reference": null,
+            "variant": {
+              "node_id": "Id_b9abcbb0ab3baec0",
+              "predecessor_ids": [
+                "Id_64688f1be61a3652"
+              ],
+              "successor_ids": [
+                "Id_0e7aa526b09517fe",
+                "Id_ecb021fe3a31398d"
+              ],
+              "in_degree": 1,
+              "out_degree": 2
+            },
+            "matched_neighbors": []
+          },
+          {
+            "reference": {
+              "node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+              "predecessor_ids": [
+                "Id_92cb515c-ae81-4364-a587-772f1bcc50f5"
+              ],
+              "successor_ids": [
+                "Id_b95890b5-92e4-432a-b709-a96b40733427"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_0e7aa526b09517fe",
+              "predecessor_ids": [
+                "Id_b9abcbb0ab3baec0"
+              ],
+              "successor_ids": [
+                "Id_0eb8841e8f18d4a0"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "matched_neighbors": []
+          }
+        ],
+        "observations": [
+          {
+            "source": "alignment",
+            "description": "Alignment label: unmatched."
+          },
+          {
+            "source": "alignment",
+            "description": "exact normalised label"
+          },
+          {
+            "source": "graph",
+            "description": "Direct predecessor and successor context for aligned nodes."
+          },
+          {
+            "source": "graph",
+            "description": "flow added (1x)",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "Start patient search",
+                "target": "Wants Search for patient data information",
+                "source_id": "Id_b9abcbb0ab3baec0",
+                "target_id": "Id_0e7aa526b09517fe"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "op": "INSERT_FLOW",
+      "legacy_op": "INSERT_FLOW",
+      "category": 3,
+      "category_name": "Sequence, flow, and branching",
+      "element": "flow",
+      "before": null,
+      "after": {
+        "source": "Wants Search for patient data information",
+        "target": "Patient search complete",
+        "source_id": "Id_0e7aa526b09517fe",
+        "target_id": "Id_0eb8841e8f18d4a0"
+      },
+      "detail": "flow added (1x)",
+      "label": "unmatched",
+      "confidence": "high",
+      "needs_review": false,
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_FLOW",
+        "legacy_type": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Wants Search for patient data information",
+          "target": "Patient search complete",
+          "source_id": "Id_0e7aa526b09517fe",
+          "target_id": "Id_0eb8841e8f18d4a0"
+        },
+        "detail": "flow added (1x)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [
+          {
+            "reference_node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "variant_node_id": "Id_0e7aa526b09517fe",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "exact normalised label",
+            "confidence": "high",
+            "needs_review": false
+          },
+          {
+            "reference_node_id": null,
+            "variant_node_id": "Id_0eb8841e8f18d4a0",
+            "label": "unmatched",
+            "score": 0.0,
+            "reason": "",
+            "confidence": "high",
+            "needs_review": false
+          }
+        ],
+        "structural_context": [
+          {
+            "reference": {
+              "node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+              "predecessor_ids": [
+                "Id_92cb515c-ae81-4364-a587-772f1bcc50f5"
+              ],
+              "successor_ids": [
+                "Id_b95890b5-92e4-432a-b709-a96b40733427"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_0e7aa526b09517fe",
+              "predecessor_ids": [
+                "Id_b9abcbb0ab3baec0"
+              ],
+              "successor_ids": [
+                "Id_0eb8841e8f18d4a0"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "matched_neighbors": []
+          },
+          {
+            "reference": null,
+            "variant": {
+              "node_id": "Id_0eb8841e8f18d4a0",
+              "predecessor_ids": [
+                "Id_0e7aa526b09517fe",
+                "Id_ecb021fe3a31398d"
+              ],
+              "successor_ids": [
+                "Id_d4a3179ca2c9d0f3"
+              ],
+              "in_degree": 2,
+              "out_degree": 1
+            },
+            "matched_neighbors": []
+          }
+        ],
+        "observations": [
+          {
+            "source": "alignment",
+            "description": "exact normalised label"
+          },
+          {
+            "source": "alignment",
+            "description": "Alignment label: unmatched."
+          },
+          {
+            "source": "graph",
+            "description": "Direct predecessor and successor context for aligned nodes."
+          },
+          {
+            "source": "graph",
+            "description": "flow added (1x)",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "Wants Search for patient data information",
+                "target": "Patient search complete",
+                "source_id": "Id_0e7aa526b09517fe",
+                "target_id": "Id_0eb8841e8f18d4a0"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "op": "PARALLELIZE",
+      "legacy_op": "PARALLELIZE",
+      "category": 3,
+      "category_name": "Sequence, flow, and branching",
+      "element": "node",
+      "before": {
+        "nodes": [
+          "Wants Search for patient data information",
+          "Displays the Search for patient data information form"
+        ],
+        "node_ids": [
+          "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+          "Id_b95890b5-92e4-432a-b709-a96b40733427"
+        ]
+      },
+      "after": {
+        "nodes": [
+          "Wants Search for patient data information",
+          "Displays the Search for patient data information form"
+        ],
+        "node_ids": [
+          "Id_0e7aa526b09517fe",
+          "Id_ecb021fe3a31398d"
+        ]
+      },
+      "detail": "\"Wants Search for patient data information\" and \"Displays the Search for patient data information form\" made parallel via AND gateway",
+      "confidence": "high",
+      "needs_review": false,
+      "schema_version": "change-v1",
+      "change": {
+        "type": "PARALLELIZE",
+        "legacy_type": "PARALLELIZE",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "node",
+        "before": {
+          "nodes": [
+            "Wants Search for patient data information",
+            "Displays the Search for patient data information form"
+          ],
+          "node_ids": [
+            "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "Id_b95890b5-92e4-432a-b709-a96b40733427"
+          ]
+        },
+        "after": {
+          "nodes": [
+            "Wants Search for patient data information",
+            "Displays the Search for patient data information form"
+          ],
+          "node_ids": [
+            "Id_0e7aa526b09517fe",
+            "Id_ecb021fe3a31398d"
+          ]
+        },
+        "detail": "\"Wants Search for patient data information\" and \"Displays the Search for patient data information form\" made parallel via AND gateway",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [
+          {
+            "reference_node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "variant_node_id": "Id_0e7aa526b09517fe",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "exact normalised label",
+            "confidence": "high",
+            "needs_review": false
+          },
+          {
+            "reference_node_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+            "variant_node_id": "Id_ecb021fe3a31398d",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "exact normalised label",
+            "confidence": "high",
+            "needs_review": false
+          }
+        ],
+        "structural_context": [
+          {
+            "reference": {
+              "node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+              "predecessor_ids": [
+                "Id_92cb515c-ae81-4364-a587-772f1bcc50f5"
+              ],
+              "successor_ids": [
+                "Id_b95890b5-92e4-432a-b709-a96b40733427"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_0e7aa526b09517fe",
+              "predecessor_ids": [
+                "Id_b9abcbb0ab3baec0"
+              ],
+              "successor_ids": [
+                "Id_0eb8841e8f18d4a0"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "matched_neighbors": []
+          },
+          {
+            "reference": {
+              "node_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+              "predecessor_ids": [
+                "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+              ],
+              "successor_ids": [
+                "Id_1164e919-3f27-4d09-9a69-2a33a2e98847"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_ecb021fe3a31398d",
+              "predecessor_ids": [
+                "Id_b9abcbb0ab3baec0"
+              ],
+              "successor_ids": [
+                "Id_0eb8841e8f18d4a0"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "matched_neighbors": []
+          }
+        ],
+        "observations": [
+          {
+            "source": "alignment",
+            "description": "exact normalised label"
+          },
+          {
+            "source": "alignment",
+            "description": "exact normalised label"
+          },
+          {
+            "source": "graph",
+            "description": "Direct predecessor and successor context for aligned nodes."
+          },
+          {
+            "source": "graph",
+            "description": "\"Wants Search for patient data information\" and \"Displays the Search for patient data information form\" made parallel via AND gateway",
+            "value": {
+              "before": {
+                "nodes": [
+                  "Wants Search for patient data information",
+                  "Displays the Search for patient data information form"
+                ],
+                "node_ids": [
+                  "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+                  "Id_b95890b5-92e4-432a-b709-a96b40733427"
+                ]
+              },
+              "after": {
+                "nodes": [
+                  "Wants Search for patient data information",
+                  "Displays the Search for patient data information form"
+                ],
+                "node_ids": [
+                  "Id_0e7aa526b09517fe",
+                  "Id_ecb021fe3a31398d"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "op": "EXTRACT_SUBPROCESS",
+      "legacy_op": "EXTRACT_SUBPROCESS",
+      "category": 4,
+      "category_name": "Sub-process structure",
+      "element": "subprocess",
+      "before": {
+        "tasks": [
+          "Displays the query results to a table",
+          "Queries the Patient database,"
+        ],
+        "task_ids": [
+          "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598",
+          "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49"
+        ]
+      },
+      "after": {
+        "subprocess": "Retrieve patient search results",
+        "subprocess_id": "Id_ca37911823d08ff1"
+      },
+      "detail": "elements ['Displays the query results to a table', 'Queries the Patient database,'] extracted into sub-process \"Retrieve patient search results\"",
+      "confidence": "high",
+      "needs_review": false,
+      "schema_version": "change-v1",
+      "change": {
+        "type": "EXTRACT_SUBPROCESS",
+        "legacy_type": "EXTRACT_SUBPROCESS",
+        "category": 4,
+        "category_name": "Sub-process structure",
+        "element": "subprocess",
+        "before": {
+          "tasks": [
+            "Displays the query results to a table",
+            "Queries the Patient database,"
+          ],
+          "task_ids": [
+            "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598",
+            "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49"
+          ]
+        },
+        "after": {
+          "subprocess": "Retrieve patient search results",
+          "subprocess_id": "Id_ca37911823d08ff1"
+        },
+        "detail": "elements ['Displays the query results to a table', 'Queries the Patient database,'] extracted into sub-process \"Retrieve patient search results\"",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [
+          {
+            "reference_node_id": "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598",
+            "variant_node_id": "Id_de28b8971315af16",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "exact normalised label",
+            "confidence": "high",
+            "needs_review": false
+          },
+          {
+            "reference_node_id": "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+            "variant_node_id": "Id_eb31ed39376e289e",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "exact normalised label",
+            "confidence": "high",
+            "needs_review": false
+          },
+          {
+            "reference_node_id": null,
+            "variant_node_id": "Id_ca37911823d08ff1",
+            "label": "unmatched",
+            "score": 0.0,
+            "reason": "",
+            "confidence": "high",
+            "needs_review": false
+          }
+        ],
+        "structural_context": [
+          {
+            "reference": {
+              "node_id": "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598",
+              "predecessor_ids": [
+                "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49"
+              ],
+              "successor_ids": [
+                "Id_ffd9beac-13dd-4c0f-9c58-f3f304cf90f3"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_de28b8971315af16",
+              "predecessor_ids": [
+                "Id_eb31ed39376e289e"
+              ],
+              "successor_ids": [
+                "Id_31bb1b225375c9db"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "matched_neighbors": [
+              {
+                "direction": "predecessor",
+                "reference_node_id": "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+                "variant_node_id": "Id_eb31ed39376e289e"
+              },
+              {
+                "direction": "successor",
+                "reference_node_id": "Id_ffd9beac-13dd-4c0f-9c58-f3f304cf90f3",
+                "variant_node_id": "Id_31bb1b225375c9db"
+              }
+            ]
+          },
+          {
+            "reference": {
+              "node_id": "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+              "predecessor_ids": [
+                "Id_a7308178-06d5-4269-8dc8-3ff4655e05ad"
+              ],
+              "successor_ids": [
+                "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_eb31ed39376e289e",
+              "predecessor_ids": [
+                "Id_01a699ced486f83f"
+              ],
+              "successor_ids": [
+                "Id_de28b8971315af16"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "matched_neighbors": [
+              {
+                "direction": "predecessor",
+                "reference_node_id": "Id_a7308178-06d5-4269-8dc8-3ff4655e05ad",
+                "variant_node_id": "Id_01a699ced486f83f"
+              },
+              {
+                "direction": "successor",
+                "reference_node_id": "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598",
+                "variant_node_id": "Id_de28b8971315af16"
+              }
+            ]
+          },
+          {
+            "reference": null,
+            "variant": {
+              "node_id": "Id_ca37911823d08ff1",
+              "predecessor_ids": [],
+              "successor_ids": [],
+              "in_degree": 0,
+              "out_degree": 0
+            },
+            "matched_neighbors": []
+          }
+        ],
+        "observations": [
+          {
+            "source": "alignment",
+            "description": "exact normalised label"
+          },
+          {
+            "source": "alignment",
+            "description": "exact normalised label"
+          },
+          {
+            "source": "alignment",
+            "description": "Alignment label: unmatched."
+          },
+          {
+            "source": "graph",
+            "description": "Direct predecessor and successor context for aligned nodes."
+          },
+          {
+            "source": "operation",
+            "description": "elements ['Displays the query results to a table', 'Queries the Patient database,'] extracted into sub-process \"Retrieve patient search results\"",
+            "value": {
+              "before": {
+                "tasks": [
+                  "Displays the query results to a table",
+                  "Queries the Patient database,"
+                ],
+                "task_ids": [
+                  "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598",
+                  "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49"
+                ]
+              },
+              "after": {
+                "subprocess": "Retrieve patient search results",
+                "subprocess_id": "Id_ca37911823d08ff1"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "op": "MESSAGE_FLOW_CHANGE",
+      "legacy_op": "MESSAGE_FLOW_CHANGE",
+      "category": 5,
+      "category_name": "Data and cross-pool communication",
+      "element": "message_flow",
+      "before": null,
+      "after": {
+        "source": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+        "target": "Id_9c7a2716e90104cc",
+        "name": "Patient search request"
+      },
+      "detail": "message flow added: \"Patient search request\"",
+      "confidence": "high",
+      "needs_review": false,
+      "schema_version": "change-v1",
+      "change": {
+        "type": "MESSAGE_FLOW_CHANGE",
+        "legacy_type": "MESSAGE_FLOW_CHANGE",
+        "category": 5,
+        "category_name": "Data and cross-pool communication",
+        "element": "message_flow",
+        "before": null,
+        "after": {
+          "source": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+          "target": "Id_9c7a2716e90104cc",
+          "name": "Patient search request"
+        },
+        "detail": "message flow added: \"Patient search request\"",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "message flow added: \"Patient search request\"",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+                "target": "Id_9c7a2716e90104cc",
+                "name": "Patient search request"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "ground_truth_operations": [
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_NODE",
+        "legacy_type": "INSERT",
+        "category": 1,
+        "category_name": "Steps (tasks and events)",
+        "element": "node",
+        "before": null,
+        "after": {
+          "id": "Id_0eb8841e8f18d4a0",
+          "name": "Patient search complete",
+          "kind": "and",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "lane": "System",
+          "pool": "Search for patient data information"
+        },
+        "detail": "added and: Patient search complete",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "added and: Patient search complete",
+            "value": {
+              "before": null,
+              "after": {
+                "id": "Id_0eb8841e8f18d4a0",
+                "name": "Patient search complete",
+                "kind": "and",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "none",
+                "lane": "System",
+                "pool": "Search for patient data information"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_NODE",
+        "legacy_type": "INSERT",
+        "category": 1,
+        "category_name": "Steps (tasks and events)",
+        "element": "node",
+        "before": null,
+        "after": {
+          "id": "Id_b9abcbb0ab3baec0",
+          "name": "Start patient search",
+          "kind": "and",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "lane": "System",
+          "pool": "Search for patient data information"
+        },
+        "detail": "added and: Start patient search",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "added and: Start patient search",
+            "value": {
+              "before": null,
+              "after": {
+                "id": "Id_b9abcbb0ab3baec0",
+                "name": "Start patient search",
+                "kind": "and",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "none",
+                "lane": "System",
+                "pool": "Search for patient data information"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_NODE",
+        "legacy_type": "INSERT",
+        "category": 1,
+        "category_name": "Steps (tasks and events)",
+        "element": "node",
+        "before": null,
+        "after": {
+          "id": "Id_ca37911823d08ff1",
+          "name": "Retrieve patient search results",
+          "kind": "subprocess",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "lane": "System",
+          "pool": "Search for patient data information"
+        },
+        "detail": "added subprocess: Retrieve patient search results",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "added subprocess: Retrieve patient search results",
+            "value": {
+              "before": null,
+              "after": {
+                "id": "Id_ca37911823d08ff1",
+                "name": "Retrieve patient search results",
+                "kind": "subprocess",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "none",
+                "lane": "System",
+                "pool": "Search for patient data information"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "DELETE_LANE",
+        "legacy_type": "DELETE_LANE",
+        "category": 2,
+        "category_name": "Actors (lanes and pools)",
+        "element": "swimlane",
+        "before": {
+          "name": "Patient Records"
+        },
+        "after": null,
+        "detail": "lane removed: \"Patient Records\"",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "lane removed: \"Patient Records\"",
+            "value": {
+              "before": {
+                "name": "Patient Records"
+              },
+              "after": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "DELETE_FLOW",
+        "legacy_type": "DELETE_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": {
+          "source": "<start event>",
+          "target": "Wants Search for patient data information",
+          "source_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+          "target_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+          "condition": "",
+          "is_default": false
+        },
+        "after": null,
+        "detail": "flow removed from \"<start event>\" to \"Wants Search for patient data information\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow removed from \"<start event>\" to \"Wants Search for patient data information\" (1x)",
+            "value": {
+              "before": {
+                "source": "<start event>",
+                "target": "Wants Search for patient data information",
+                "source_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+                "target_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+                "condition": "",
+                "is_default": false
+              },
+              "after": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "DELETE_FLOW",
+        "legacy_type": "DELETE_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": {
+          "source": "Displays the Search for patient data information form",
+          "target": "Enters the patient's name",
+          "source_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+          "target_id": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+          "condition": "",
+          "is_default": false
+        },
+        "after": null,
+        "detail": "flow removed from \"Displays the Search for patient data information form\" to \"Enters the patient's name\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow removed from \"Displays the Search for patient data information form\" to \"Enters the patient's name\" (1x)",
+            "value": {
+              "before": {
+                "source": "Displays the Search for patient data information form",
+                "target": "Enters the patient's name",
+                "source_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+                "target_id": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+                "condition": "",
+                "is_default": false
+              },
+              "after": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "DELETE_FLOW",
+        "legacy_type": "DELETE_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": {
+          "source": "Wants Search for patient data information",
+          "target": "Displays the Search for patient data information form",
+          "source_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+          "target_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+          "condition": "",
+          "is_default": false
+        },
+        "after": null,
+        "detail": "flow removed from \"Wants Search for patient data information\" to \"Displays the Search for patient data information form\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow removed from \"Wants Search for patient data information\" to \"Displays the Search for patient data information form\" (1x)",
+            "value": {
+              "before": {
+                "source": "Wants Search for patient data information",
+                "target": "Displays the Search for patient data information form",
+                "source_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+                "target_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+                "condition": "",
+                "is_default": false
+              },
+              "after": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_FLOW",
+        "legacy_type": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "<start event>",
+          "target": "Start patient search",
+          "source_id": "Id_64688f1be61a3652",
+          "target_id": "Id_b9abcbb0ab3baec0",
+          "condition": "",
+          "is_default": false
+        },
+        "detail": "flow added from \"<start event>\" to \"Start patient search\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow added from \"<start event>\" to \"Start patient search\" (1x)",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "<start event>",
+                "target": "Start patient search",
+                "source_id": "Id_64688f1be61a3652",
+                "target_id": "Id_b9abcbb0ab3baec0",
+                "condition": "",
+                "is_default": false
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_FLOW",
+        "legacy_type": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Displays the Search for patient data information form",
+          "target": "Patient search complete",
+          "source_id": "Id_ecb021fe3a31398d",
+          "target_id": "Id_0eb8841e8f18d4a0",
+          "condition": "",
+          "is_default": false
+        },
+        "detail": "flow added from \"Displays the Search for patient data information form\" to \"Patient search complete\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow added from \"Displays the Search for patient data information form\" to \"Patient search complete\" (1x)",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "Displays the Search for patient data information form",
+                "target": "Patient search complete",
+                "source_id": "Id_ecb021fe3a31398d",
+                "target_id": "Id_0eb8841e8f18d4a0",
+                "condition": "",
+                "is_default": false
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_FLOW",
+        "legacy_type": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Patient search complete",
+          "target": "Enters the patient's name",
+          "source_id": "Id_0eb8841e8f18d4a0",
+          "target_id": "Id_d4a3179ca2c9d0f3",
+          "condition": "",
+          "is_default": false
+        },
+        "detail": "flow added from \"Patient search complete\" to \"Enters the patient's name\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow added from \"Patient search complete\" to \"Enters the patient's name\" (1x)",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "Patient search complete",
+                "target": "Enters the patient's name",
+                "source_id": "Id_0eb8841e8f18d4a0",
+                "target_id": "Id_d4a3179ca2c9d0f3",
+                "condition": "",
+                "is_default": false
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_FLOW",
+        "legacy_type": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Start patient search",
+          "target": "Displays the Search for patient data information form",
+          "source_id": "Id_b9abcbb0ab3baec0",
+          "target_id": "Id_ecb021fe3a31398d",
+          "condition": "",
+          "is_default": false
+        },
+        "detail": "flow added from \"Start patient search\" to \"Displays the Search for patient data information form\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow added from \"Start patient search\" to \"Displays the Search for patient data information form\" (1x)",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "Start patient search",
+                "target": "Displays the Search for patient data information form",
+                "source_id": "Id_b9abcbb0ab3baec0",
+                "target_id": "Id_ecb021fe3a31398d",
+                "condition": "",
+                "is_default": false
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_FLOW",
+        "legacy_type": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Start patient search",
+          "target": "Wants Search for patient data information",
+          "source_id": "Id_b9abcbb0ab3baec0",
+          "target_id": "Id_0e7aa526b09517fe",
+          "condition": "",
+          "is_default": false
+        },
+        "detail": "flow added from \"Start patient search\" to \"Wants Search for patient data information\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow added from \"Start patient search\" to \"Wants Search for patient data information\" (1x)",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "Start patient search",
+                "target": "Wants Search for patient data information",
+                "source_id": "Id_b9abcbb0ab3baec0",
+                "target_id": "Id_0e7aa526b09517fe",
+                "condition": "",
+                "is_default": false
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_FLOW",
+        "legacy_type": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Wants Search for patient data information",
+          "target": "Patient search complete",
+          "source_id": "Id_0e7aa526b09517fe",
+          "target_id": "Id_0eb8841e8f18d4a0",
+          "condition": "",
+          "is_default": false
+        },
+        "detail": "flow added from \"Wants Search for patient data information\" to \"Patient search complete\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow added from \"Wants Search for patient data information\" to \"Patient search complete\" (1x)",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "Wants Search for patient data information",
+                "target": "Patient search complete",
+                "source_id": "Id_0e7aa526b09517fe",
+                "target_id": "Id_0eb8841e8f18d4a0",
+                "condition": "",
+                "is_default": false
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "PARALLELIZE",
+        "legacy_type": "PARALLELIZE",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "node",
+        "before": {
+          "nodes": [
+            "Wants Search for patient data information",
+            "Displays the Search for patient data information form"
+          ],
+          "node_ids": [
+            "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "Id_b95890b5-92e4-432a-b709-a96b40733427"
+          ]
+        },
+        "after": {
+          "nodes": [
+            "Wants Search for patient data information",
+            "Displays the Search for patient data information form"
+          ],
+          "node_ids": [
+            "Id_0e7aa526b09517fe",
+            "Id_ecb021fe3a31398d"
+          ]
+        },
+        "detail": "\"Wants Search for patient data information\" and \"Displays the Search for patient data information form\" parallelized",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "\"Wants Search for patient data information\" and \"Displays the Search for patient data information form\" parallelized",
+            "value": {
+              "before": {
+                "nodes": [
+                  "Wants Search for patient data information",
+                  "Displays the Search for patient data information form"
+                ],
+                "node_ids": [
+                  "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+                  "Id_b95890b5-92e4-432a-b709-a96b40733427"
+                ]
+              },
+              "after": {
+                "nodes": [
+                  "Wants Search for patient data information",
+                  "Displays the Search for patient data information form"
+                ],
+                "node_ids": [
+                  "Id_0e7aa526b09517fe",
+                  "Id_ecb021fe3a31398d"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "EXTRACT_SUBPROCESS",
+        "legacy_type": "EXTRACT_SUBPROCESS",
+        "category": 4,
+        "category_name": "Sub-process structure",
+        "element": "subprocess",
+        "before": {
+          "tasks": [
+            "Queries the Patient database,",
+            "Displays the query results to a table"
+          ],
+          "task_ids": [
+            "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+            "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598"
+          ]
+        },
+        "after": {
+          "subprocess": "Retrieve patient search results",
+          "subprocess_id": "Id_ca37911823d08ff1"
+        },
+        "detail": "elements ['Queries the Patient database,', 'Displays the query results to a table'] extracted into sub-process \"Retrieve patient search results\"",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "elements ['Queries the Patient database,', 'Displays the query results to a table'] extracted into sub-process \"Retrieve patient search results\"",
+            "value": {
+              "before": {
+                "tasks": [
+                  "Queries the Patient database,",
+                  "Displays the query results to a table"
+                ],
+                "task_ids": [
+                  "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+                  "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598"
+                ]
+              },
+              "after": {
+                "subprocess": "Retrieve patient search results",
+                "subprocess_id": "Id_ca37911823d08ff1"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "MESSAGE_FLOW_CHANGE",
+        "legacy_type": "MESSAGE_FLOW_CHANGE",
+        "category": 5,
+        "category_name": "Data and cross-pool communication",
+        "element": "message_flow",
+        "before": null,
+        "after": {
+          "source": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+          "target": "Id_9c7a2716e90104cc",
+          "name": "Patient search request"
+        },
+        "detail": "message flow added: \"Patient search request\"",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "message flow added: \"Patient search request\"",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+                "target": "Id_9c7a2716e90104cc",
+                "name": "Patient search request"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "comparison": {
+    "mode": "A",
+    "alignment_strategy": "hybrid",
+    "reference": {
+      "id": "Id_81a1a7a6-dc7b-461c-80b9-73dee21ec226",
+      "name": "reference_k4.bpmn",
+      "source": "C:\\Users\\User\\Documents\\Kuliah\\Semester 5\\Sistem Enterprise\\bpmndiff\\dataset\\synthetic_taxonomy\\56\\reference_k4.bpmn",
+      "format": "bpmn",
+      "pool": "Search for patient data information",
+      "stats": {
+        "nodes": 11,
+        "edges": 11,
+        "tasks": 7,
+        "gateways": 2,
+        "events": 2,
+        "lanes": 3,
+        "message_flows": 0,
+        "data_elements": 6
+      }
+    },
+    "variant": {
+      "id": "Id_2ca6a15d1682ae44",
+      "name": "k4_newids.bpmn",
+      "source": "C:\\Users\\User\\Documents\\Kuliah\\Semester 5\\Sistem Enterprise\\bpmndiff\\dataset\\synthetic_taxonomy\\56\\k4_newids.bpmn",
+      "format": "bpmn",
+      "pool": "Search for patient data information",
+      "stats": {
+        "nodes": 14,
+        "edges": 14,
+        "tasks": 8,
+        "gateways": 4,
+        "events": 2,
+        "lanes": 2,
+        "message_flows": 1,
+        "data_elements": 6
+      }
+    },
+    "alignment": {
+      "counts": {
+        "identical": 11,
+        "synonym": 0,
+        "meaning_changed": 0,
+        "unmatched": 3,
+        "matched": 11,
+        "needs_review": 0
+      },
+      "pairs": [
+        {
+          "a": "Displays the query results to a table",
+          "b": "Displays the query results to a table",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598",
+          "b_id": "Id_de28b8971315af16"
+        },
+        {
+          "a": "Displays the Search for patient data information form",
+          "b": "Displays the Search for patient data information form",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+          "b_id": "Id_ecb021fe3a31398d"
+        },
+        {
+          "a": "Enters the patient's name",
+          "b": "Enters the patient's name",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+          "b_id": "Id_d4a3179ca2c9d0f3"
+        },
+        {
+          "a": "Queries the Patient database,",
+          "b": "Queries the Patient database,",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+          "b_id": "Id_eb31ed39376e289e"
+        },
+        {
+          "a": "Selects a search button",
+          "b": "Selects a search button",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_ac3f7a9c-28e9-4a90-8928-edfd64206da8",
+          "b_id": "Id_46a3b064c1d15ff1"
+        },
+        {
+          "a": "Wants Search for patient data information",
+          "b": "Wants Search for patient data information",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+          "b_id": "Id_0e7aa526b09517fe"
+        },
+        {
+          "a": "<exclusive gateway (XOR)>",
+          "b": "<exclusive gateway (XOR)>",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "structural context 1.00, degree 1.00",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_a7308178-06d5-4269-8dc8-3ff4655e05ad",
+          "b_id": "Id_01a699ced486f83f"
+        },
+        {
+          "a": "<exclusive gateway (XOR)>",
+          "b": "<exclusive gateway (XOR)>",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "structural context 1.00, degree 1.00",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_ffd9beac-13dd-4c0f-9c58-f3f304cf90f3",
+          "b_id": "Id_31bb1b225375c9db"
+        },
+        {
+          "a": "<start event>",
+          "b": "<start event>",
+          "label": "identical",
+          "score": 0.38,
+          "reason": "structural context 0.00, degree 1.00",
+          "confidence": "medium",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+          "b_id": "Id_64688f1be61a3652"
+        },
+        {
+          "a": "<end event>",
+          "b": "<end event>",
+          "label": "identical",
+          "score": 0.38,
+          "reason": "structural context 0.00, degree 1.00",
+          "confidence": "medium",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_b210868a-cf5c-4157-b86e-b21d426d3851",
+          "b_id": "Id_4ca6bfa74ef11a2b"
+        },
+        {
+          "a": "Invisible Task",
+          "b": "Invisible Task",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "structural context 1.00, degree 1.00",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_99e847f2-ec4a-4d8d-b149-59c7295b1b81",
+          "b_id": "Id_f5f294bcbcc4949c"
+        },
+        {
+          "a": null,
+          "b": "Start patient search",
+          "label": "unmatched",
+          "score": 0.0,
+          "reason": "",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "b_id": "Id_b9abcbb0ab3baec0"
+        },
+        {
+          "a": null,
+          "b": "Patient search complete",
+          "label": "unmatched",
+          "score": 0.0,
+          "reason": "",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "b_id": "Id_0eb8841e8f18d4a0"
+        },
+        {
+          "a": null,
+          "b": "Retrieve patient search results",
+          "label": "unmatched",
+          "score": 0.0,
+          "reason": "",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "b_id": "Id_ca37911823d08ff1"
+        }
+      ]
+    },
+    "change_schema_version": "change-v1",
+    "operations": [
+      {
+        "op": "INSERT_NODE",
+        "legacy_op": "INSERT",
+        "category": 1,
+        "category_name": "Steps (tasks and events)",
+        "element": "node",
+        "before": null,
+        "after": {
+          "id": "Id_0eb8841e8f18d4a0",
+          "name": "Patient search complete",
+          "kind": "and",
+          "kind_label": "parallel gateway (AND)",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "attached_to": null,
+          "cancel_activity": true,
+          "lane": "System",
+          "pool": "Search for patient data information"
+        },
+        "detail": "added parallel gateway (AND)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false,
+        "schema_version": "change-v1",
+        "change": {
+          "type": "INSERT_NODE",
+          "legacy_type": "INSERT",
+          "category": 1,
+          "category_name": "Steps (tasks and events)",
+          "element": "node",
+          "before": null,
+          "after": {
+            "id": "Id_0eb8841e8f18d4a0",
+            "name": "Patient search complete",
+            "kind": "and",
+            "kind_label": "parallel gateway (AND)",
+            "task_type": "abstract",
+            "event_definition": "none",
+            "marker": "none",
+            "attached_to": null,
+            "cancel_activity": true,
+            "lane": "System",
+            "pool": "Search for patient data information"
+          },
+          "detail": "added parallel gateway (AND)",
+          "label": "unmatched",
+          "confidence": "high",
+          "needs_review": false
+        },
+        "evidence": {
+          "alignment": [
+            {
+              "reference_node_id": null,
+              "variant_node_id": "Id_0eb8841e8f18d4a0",
+              "label": "unmatched",
+              "score": 0.0,
+              "reason": "",
+              "confidence": "high",
+              "needs_review": false
+            }
+          ],
+          "structural_context": [
+            {
+              "reference": null,
+              "variant": {
+                "node_id": "Id_0eb8841e8f18d4a0",
+                "predecessor_ids": [
+                  "Id_0e7aa526b09517fe",
+                  "Id_ecb021fe3a31398d"
+                ],
+                "successor_ids": [
+                  "Id_d4a3179ca2c9d0f3"
+                ],
+                "in_degree": 2,
+                "out_degree": 1
+              },
+              "matched_neighbors": []
+            }
+          ],
+          "observations": [
+            {
+              "source": "alignment",
+              "description": "Alignment label: unmatched."
+            },
+            {
+              "source": "graph",
+              "description": "Direct predecessor and successor context for aligned nodes."
+            },
+            {
+              "source": "operation",
+              "description": "added parallel gateway (AND)",
+              "value": {
+                "before": null,
+                "after": {
+                  "id": "Id_0eb8841e8f18d4a0",
+                  "name": "Patient search complete",
+                  "kind": "and",
+                  "kind_label": "parallel gateway (AND)",
+                  "task_type": "abstract",
+                  "event_definition": "none",
+                  "marker": "none",
+                  "attached_to": null,
+                  "cancel_activity": true,
+                  "lane": "System",
+                  "pool": "Search for patient data information"
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "op": "INSERT_NODE",
+        "legacy_op": "INSERT",
+        "category": 1,
+        "category_name": "Steps (tasks and events)",
+        "element": "node",
+        "before": null,
+        "after": {
+          "id": "Id_b9abcbb0ab3baec0",
+          "name": "Start patient search",
+          "kind": "and",
+          "kind_label": "parallel gateway (AND)",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "attached_to": null,
+          "cancel_activity": true,
+          "lane": "System",
+          "pool": "Search for patient data information"
+        },
+        "detail": "added parallel gateway (AND)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false,
+        "schema_version": "change-v1",
+        "change": {
+          "type": "INSERT_NODE",
+          "legacy_type": "INSERT",
+          "category": 1,
+          "category_name": "Steps (tasks and events)",
+          "element": "node",
+          "before": null,
+          "after": {
+            "id": "Id_b9abcbb0ab3baec0",
+            "name": "Start patient search",
+            "kind": "and",
+            "kind_label": "parallel gateway (AND)",
+            "task_type": "abstract",
+            "event_definition": "none",
+            "marker": "none",
+            "attached_to": null,
+            "cancel_activity": true,
+            "lane": "System",
+            "pool": "Search for patient data information"
+          },
+          "detail": "added parallel gateway (AND)",
+          "label": "unmatched",
+          "confidence": "high",
+          "needs_review": false
+        },
+        "evidence": {
+          "alignment": [
+            {
+              "reference_node_id": null,
+              "variant_node_id": "Id_b9abcbb0ab3baec0",
+              "label": "unmatched",
+              "score": 0.0,
+              "reason": "",
+              "confidence": "high",
+              "needs_review": false
+            }
+          ],
+          "structural_context": [
+            {
+              "reference": null,
+              "variant": {
+                "node_id": "Id_b9abcbb0ab3baec0",
+                "predecessor_ids": [
+                  "Id_64688f1be61a3652"
+                ],
+                "successor_ids": [
+                  "Id_0e7aa526b09517fe",
+                  "Id_ecb021fe3a31398d"
+                ],
+                "in_degree": 1,
+                "out_degree": 2
+              },
+              "matched_neighbors": []
+            }
+          ],
+          "observations": [
+            {
+              "source": "alignment",
+              "description": "Alignment label: unmatched."
+            },
+            {
+              "source": "graph",
+              "description": "Direct predecessor and successor context for aligned nodes."
+            },
+            {
+              "source": "operation",
+              "description": "added parallel gateway (AND)",
+              "value": {
+                "before": null,
+                "after": {
+                  "id": "Id_b9abcbb0ab3baec0",
+                  "name": "Start patient search",
+                  "kind": "and",
+                  "kind_label": "parallel gateway (AND)",
+                  "task_type": "abstract",
+                  "event_definition": "none",
+                  "marker": "none",
+                  "attached_to": null,
+                  "cancel_activity": true,
+                  "lane": "System",
+                  "pool": "Search for patient data information"
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "op": "INSERT_NODE",
+        "legacy_op": "INSERT",
+        "category": 1,
+        "category_name": "Steps (tasks and events)",
+        "element": "node",
+        "before": null,
+        "after": {
+          "id": "Id_ca37911823d08ff1",
+          "name": "Retrieve patient search results",
+          "kind": "subprocess",
+          "kind_label": "subprocess",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "attached_to": null,
+          "cancel_activity": true,
+          "lane": "System",
+          "pool": "Search for patient data information"
+        },
+        "detail": "added subprocess",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false,
+        "schema_version": "change-v1",
+        "change": {
+          "type": "INSERT_NODE",
+          "legacy_type": "INSERT",
+          "category": 1,
+          "category_name": "Steps (tasks and events)",
+          "element": "node",
+          "before": null,
+          "after": {
+            "id": "Id_ca37911823d08ff1",
+            "name": "Retrieve patient search results",
+            "kind": "subprocess",
+            "kind_label": "subprocess",
+            "task_type": "abstract",
+            "event_definition": "none",
+            "marker": "none",
+            "attached_to": null,
+            "cancel_activity": true,
+            "lane": "System",
+            "pool": "Search for patient data information"
+          },
+          "detail": "added subprocess",
+          "label": "unmatched",
+          "confidence": "high",
+          "needs_review": false
+        },
+        "evidence": {
+          "alignment": [
+            {
+              "reference_node_id": null,
+              "variant_node_id": "Id_ca37911823d08ff1",
+              "label": "unmatched",
+              "score": 0.0,
+              "reason": "",
+              "confidence": "high",
+              "needs_review": false
+            }
+          ],
+          "structural_context": [
+            {
+              "reference": null,
+              "variant": {
+                "node_id": "Id_ca37911823d08ff1",
+                "predecessor_ids": [],
+                "successor_ids": [],
+                "in_degree": 0,
+                "out_degree": 0
+              },
+              "matched_neighbors": []
+            }
+          ],
+          "observations": [
+            {
+              "source": "alignment",
+              "description": "Alignment label: unmatched."
+            },
+            {
+              "source": "graph",
+              "description": "Direct predecessor and successor context for aligned nodes."
+            },
+            {
+              "source": "operation",
+              "description": "added subprocess",
+              "value": {
+                "before": null,
+                "after": {
+                  "id": "Id_ca37911823d08ff1",
+                  "name": "Retrieve patient search results",
+                  "kind": "subprocess",
+                  "kind_label": "subprocess",
+                  "task_type": "abstract",
+                  "event_definition": "none",
+                  "marker": "none",
+                  "attached_to": null,
+                  "cancel_activity": true,
+                  "lane": "System",
+                  "pool": "Search for patient data information"
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "op": "DELETE_LANE",
+        "legacy_op": "DELETE_LANE",
+        "category": 2,
+        "category_name": "Actors (lanes and pools)",
+        "element": "swimlane",
+        "before": {
+          "name": "Patient Records"
+        },
+        "after": null,
+        "detail": "lane removed: \"Patient Records\"",
+        "confidence": "high",
+        "needs_review": false,
+        "schema_version": "change-v1",
+        "change": {
+          "type": "DELETE_LANE",
+          "legacy_type": "DELETE_LANE",
+          "category": 2,
+          "category_name": "Actors (lanes and pools)",
+          "element": "swimlane",
+          "before": {
+            "name": "Patient Records"
+          },
+          "after": null,
+          "detail": "lane removed: \"Patient Records\"",
+          "confidence": "high",
+          "needs_review": false
+        },
+        "evidence": {
+          "alignment": [],
+          "structural_context": [],
+          "observations": [
+            {
+              "source": "lane",
+              "description": "lane removed: \"Patient Records\"",
+              "value": {
+                "before": {
+                  "name": "Patient Records"
+                },
+                "after": null
+              }
+            }
+          ]
+        }
+      },
+      {
+        "op": "DELETE_FLOW",
+        "legacy_op": "DELETE_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": {
+          "source": "<start event>",
+          "target": "Wants Search for patient data information",
+          "source_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+          "target_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+        },
+        "after": null,
+        "detail": "flow removed (1x)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false,
+        "schema_version": "change-v1",
+        "change": {
+          "type": "DELETE_FLOW",
+          "legacy_type": "DELETE_FLOW",
+          "category": 3,
+          "category_name": "Sequence, flow, and branching",
+          "element": "flow",
+          "before": {
+            "source": "<start event>",
+            "target": "Wants Search for patient data information",
+            "source_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+            "target_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+          },
+          "after": null,
+          "detail": "flow removed (1x)",
+          "label": "unmatched",
+          "confidence": "high",
+          "needs_review": false
+        },
+        "evidence": {
+          "alignment": [
+            {
+              "reference_node_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+              "variant_node_id": "Id_64688f1be61a3652",
+              "label": "identical",
+              "score": 0.38,
+              "reason": "structural context 0.00, degree 1.00",
+              "confidence": "medium",
+              "needs_review": false
+            },
+            {
+              "reference_node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+              "variant_node_id": "Id_0e7aa526b09517fe",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "exact normalised label",
+              "confidence": "high",
+              "needs_review": false
+            }
+          ],
+          "structural_context": [
+            {
+              "reference": {
+                "node_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+                "predecessor_ids": [],
+                "successor_ids": [
+                  "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+                ],
+                "in_degree": 0,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_64688f1be61a3652",
+                "predecessor_ids": [],
+                "successor_ids": [
+                  "Id_b9abcbb0ab3baec0"
+                ],
+                "in_degree": 0,
+                "out_degree": 1
+              },
+              "matched_neighbors": []
+            },
+            {
+              "reference": {
+                "node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+                "predecessor_ids": [
+                  "Id_92cb515c-ae81-4364-a587-772f1bcc50f5"
+                ],
+                "successor_ids": [
+                  "Id_b95890b5-92e4-432a-b709-a96b40733427"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_0e7aa526b09517fe",
+                "predecessor_ids": [
+                  "Id_b9abcbb0ab3baec0"
+                ],
+                "successor_ids": [
+                  "Id_0eb8841e8f18d4a0"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "matched_neighbors": []
+            }
+          ],
+          "observations": [
+            {
+              "source": "alignment",
+              "description": "structural context 0.00, degree 1.00"
+            },
+            {
+              "source": "alignment",
+              "description": "exact normalised label"
+            },
+            {
+              "source": "graph",
+              "description": "Direct predecessor and successor context for aligned nodes."
+            },
+            {
+              "source": "graph",
+              "description": "flow removed (1x)",
+              "value": {
+                "before": {
+                  "source": "<start event>",
+                  "target": "Wants Search for patient data information",
+                  "source_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+                  "target_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+                },
+                "after": null
+              }
+            }
+          ]
+        }
+      },
+      {
+        "op": "DELETE_FLOW",
+        "legacy_op": "DELETE_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": {
+          "source": "Displays the Search for patient data information form",
+          "target": "Enters the patient's name",
+          "source_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+          "target_id": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847"
+        },
+        "after": null,
+        "detail": "flow removed (1x)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false,
+        "schema_version": "change-v1",
+        "change": {
+          "type": "DELETE_FLOW",
+          "legacy_type": "DELETE_FLOW",
+          "category": 3,
+          "category_name": "Sequence, flow, and branching",
+          "element": "flow",
+          "before": {
+            "source": "Displays the Search for patient data information form",
+            "target": "Enters the patient's name",
+            "source_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+            "target_id": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847"
+          },
+          "after": null,
+          "detail": "flow removed (1x)",
+          "label": "unmatched",
+          "confidence": "high",
+          "needs_review": false
+        },
+        "evidence": {
+          "alignment": [
+            {
+              "reference_node_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+              "variant_node_id": "Id_ecb021fe3a31398d",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "exact normalised label",
+              "confidence": "high",
+              "needs_review": false
+            },
+            {
+              "reference_node_id": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+              "variant_node_id": "Id_d4a3179ca2c9d0f3",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "exact normalised label",
+              "confidence": "high",
+              "needs_review": false
+            }
+          ],
+          "structural_context": [
+            {
+              "reference": {
+                "node_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+                "predecessor_ids": [
+                  "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+                ],
+                "successor_ids": [
+                  "Id_1164e919-3f27-4d09-9a69-2a33a2e98847"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_ecb021fe3a31398d",
+                "predecessor_ids": [
+                  "Id_b9abcbb0ab3baec0"
+                ],
+                "successor_ids": [
+                  "Id_0eb8841e8f18d4a0"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "matched_neighbors": []
+            },
+            {
+              "reference": {
+                "node_id": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+                "predecessor_ids": [
+                  "Id_b95890b5-92e4-432a-b709-a96b40733427"
+                ],
+                "successor_ids": [
+                  "Id_ac3f7a9c-28e9-4a90-8928-edfd64206da8"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_d4a3179ca2c9d0f3",
+                "predecessor_ids": [
+                  "Id_0eb8841e8f18d4a0"
+                ],
+                "successor_ids": [
+                  "Id_46a3b064c1d15ff1"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "matched_neighbors": [
+                {
+                  "direction": "successor",
+                  "reference_node_id": "Id_ac3f7a9c-28e9-4a90-8928-edfd64206da8",
+                  "variant_node_id": "Id_46a3b064c1d15ff1"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            {
+              "source": "alignment",
+              "description": "exact normalised label"
+            },
+            {
+              "source": "alignment",
+              "description": "exact normalised label"
+            },
+            {
+              "source": "graph",
+              "description": "Direct predecessor and successor context for aligned nodes."
+            },
+            {
+              "source": "graph",
+              "description": "flow removed (1x)",
+              "value": {
+                "before": {
+                  "source": "Displays the Search for patient data information form",
+                  "target": "Enters the patient's name",
+                  "source_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+                  "target_id": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847"
+                },
+                "after": null
+              }
+            }
+          ]
+        }
+      },
+      {
+        "op": "DELETE_FLOW",
+        "legacy_op": "DELETE_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": {
+          "source": "Wants Search for patient data information",
+          "target": "Displays the Search for patient data information form",
+          "source_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+          "target_id": "Id_b95890b5-92e4-432a-b709-a96b40733427"
+        },
+        "after": null,
+        "detail": "flow removed (1x)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false,
+        "schema_version": "change-v1",
+        "change": {
+          "type": "DELETE_FLOW",
+          "legacy_type": "DELETE_FLOW",
+          "category": 3,
+          "category_name": "Sequence, flow, and branching",
+          "element": "flow",
+          "before": {
+            "source": "Wants Search for patient data information",
+            "target": "Displays the Search for patient data information form",
+            "source_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "target_id": "Id_b95890b5-92e4-432a-b709-a96b40733427"
+          },
+          "after": null,
+          "detail": "flow removed (1x)",
+          "label": "unmatched",
+          "confidence": "high",
+          "needs_review": false
+        },
+        "evidence": {
+          "alignment": [
+            {
+              "reference_node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+              "variant_node_id": "Id_0e7aa526b09517fe",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "exact normalised label",
+              "confidence": "high",
+              "needs_review": false
+            },
+            {
+              "reference_node_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+              "variant_node_id": "Id_ecb021fe3a31398d",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "exact normalised label",
+              "confidence": "high",
+              "needs_review": false
+            }
+          ],
+          "structural_context": [
+            {
+              "reference": {
+                "node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+                "predecessor_ids": [
+                  "Id_92cb515c-ae81-4364-a587-772f1bcc50f5"
+                ],
+                "successor_ids": [
+                  "Id_b95890b5-92e4-432a-b709-a96b40733427"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_0e7aa526b09517fe",
+                "predecessor_ids": [
+                  "Id_b9abcbb0ab3baec0"
+                ],
+                "successor_ids": [
+                  "Id_0eb8841e8f18d4a0"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "matched_neighbors": []
+            },
+            {
+              "reference": {
+                "node_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+                "predecessor_ids": [
+                  "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+                ],
+                "successor_ids": [
+                  "Id_1164e919-3f27-4d09-9a69-2a33a2e98847"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_ecb021fe3a31398d",
+                "predecessor_ids": [
+                  "Id_b9abcbb0ab3baec0"
+                ],
+                "successor_ids": [
+                  "Id_0eb8841e8f18d4a0"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "matched_neighbors": []
+            }
+          ],
+          "observations": [
+            {
+              "source": "alignment",
+              "description": "exact normalised label"
+            },
+            {
+              "source": "alignment",
+              "description": "exact normalised label"
+            },
+            {
+              "source": "graph",
+              "description": "Direct predecessor and successor context for aligned nodes."
+            },
+            {
+              "source": "graph",
+              "description": "flow removed (1x)",
+              "value": {
+                "before": {
+                  "source": "Wants Search for patient data information",
+                  "target": "Displays the Search for patient data information form",
+                  "source_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+                  "target_id": "Id_b95890b5-92e4-432a-b709-a96b40733427"
+                },
+                "after": null
+              }
+            }
+          ]
+        }
+      },
+      {
+        "op": "INSERT_FLOW",
+        "legacy_op": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "<start event>",
+          "target": "Start patient search",
+          "source_id": "Id_64688f1be61a3652",
+          "target_id": "Id_b9abcbb0ab3baec0"
+        },
+        "detail": "flow added (1x)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false,
+        "schema_version": "change-v1",
+        "change": {
+          "type": "INSERT_FLOW",
+          "legacy_type": "INSERT_FLOW",
+          "category": 3,
+          "category_name": "Sequence, flow, and branching",
+          "element": "flow",
+          "before": null,
+          "after": {
+            "source": "<start event>",
+            "target": "Start patient search",
+            "source_id": "Id_64688f1be61a3652",
+            "target_id": "Id_b9abcbb0ab3baec0"
+          },
+          "detail": "flow added (1x)",
+          "label": "unmatched",
+          "confidence": "high",
+          "needs_review": false
+        },
+        "evidence": {
+          "alignment": [
+            {
+              "reference_node_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+              "variant_node_id": "Id_64688f1be61a3652",
+              "label": "identical",
+              "score": 0.38,
+              "reason": "structural context 0.00, degree 1.00",
+              "confidence": "medium",
+              "needs_review": false
+            },
+            {
+              "reference_node_id": null,
+              "variant_node_id": "Id_b9abcbb0ab3baec0",
+              "label": "unmatched",
+              "score": 0.0,
+              "reason": "",
+              "confidence": "high",
+              "needs_review": false
+            }
+          ],
+          "structural_context": [
+            {
+              "reference": {
+                "node_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+                "predecessor_ids": [],
+                "successor_ids": [
+                  "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+                ],
+                "in_degree": 0,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_64688f1be61a3652",
+                "predecessor_ids": [],
+                "successor_ids": [
+                  "Id_b9abcbb0ab3baec0"
+                ],
+                "in_degree": 0,
+                "out_degree": 1
+              },
+              "matched_neighbors": []
+            },
+            {
+              "reference": null,
+              "variant": {
+                "node_id": "Id_b9abcbb0ab3baec0",
+                "predecessor_ids": [
+                  "Id_64688f1be61a3652"
+                ],
+                "successor_ids": [
+                  "Id_0e7aa526b09517fe",
+                  "Id_ecb021fe3a31398d"
+                ],
+                "in_degree": 1,
+                "out_degree": 2
+              },
+              "matched_neighbors": []
+            }
+          ],
+          "observations": [
+            {
+              "source": "alignment",
+              "description": "structural context 0.00, degree 1.00"
+            },
+            {
+              "source": "alignment",
+              "description": "Alignment label: unmatched."
+            },
+            {
+              "source": "graph",
+              "description": "Direct predecessor and successor context for aligned nodes."
+            },
+            {
+              "source": "graph",
+              "description": "flow added (1x)",
+              "value": {
+                "before": null,
+                "after": {
+                  "source": "<start event>",
+                  "target": "Start patient search",
+                  "source_id": "Id_64688f1be61a3652",
+                  "target_id": "Id_b9abcbb0ab3baec0"
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "op": "INSERT_FLOW",
+        "legacy_op": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Displays the Search for patient data information form",
+          "target": "Patient search complete",
+          "source_id": "Id_ecb021fe3a31398d",
+          "target_id": "Id_0eb8841e8f18d4a0"
+        },
+        "detail": "flow added (1x)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false,
+        "schema_version": "change-v1",
+        "change": {
+          "type": "INSERT_FLOW",
+          "legacy_type": "INSERT_FLOW",
+          "category": 3,
+          "category_name": "Sequence, flow, and branching",
+          "element": "flow",
+          "before": null,
+          "after": {
+            "source": "Displays the Search for patient data information form",
+            "target": "Patient search complete",
+            "source_id": "Id_ecb021fe3a31398d",
+            "target_id": "Id_0eb8841e8f18d4a0"
+          },
+          "detail": "flow added (1x)",
+          "label": "unmatched",
+          "confidence": "high",
+          "needs_review": false
+        },
+        "evidence": {
+          "alignment": [
+            {
+              "reference_node_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+              "variant_node_id": "Id_ecb021fe3a31398d",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "exact normalised label",
+              "confidence": "high",
+              "needs_review": false
+            },
+            {
+              "reference_node_id": null,
+              "variant_node_id": "Id_0eb8841e8f18d4a0",
+              "label": "unmatched",
+              "score": 0.0,
+              "reason": "",
+              "confidence": "high",
+              "needs_review": false
+            }
+          ],
+          "structural_context": [
+            {
+              "reference": {
+                "node_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+                "predecessor_ids": [
+                  "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+                ],
+                "successor_ids": [
+                  "Id_1164e919-3f27-4d09-9a69-2a33a2e98847"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_ecb021fe3a31398d",
+                "predecessor_ids": [
+                  "Id_b9abcbb0ab3baec0"
+                ],
+                "successor_ids": [
+                  "Id_0eb8841e8f18d4a0"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "matched_neighbors": []
+            },
+            {
+              "reference": null,
+              "variant": {
+                "node_id": "Id_0eb8841e8f18d4a0",
+                "predecessor_ids": [
+                  "Id_0e7aa526b09517fe",
+                  "Id_ecb021fe3a31398d"
+                ],
+                "successor_ids": [
+                  "Id_d4a3179ca2c9d0f3"
+                ],
+                "in_degree": 2,
+                "out_degree": 1
+              },
+              "matched_neighbors": []
+            }
+          ],
+          "observations": [
+            {
+              "source": "alignment",
+              "description": "exact normalised label"
+            },
+            {
+              "source": "alignment",
+              "description": "Alignment label: unmatched."
+            },
+            {
+              "source": "graph",
+              "description": "Direct predecessor and successor context for aligned nodes."
+            },
+            {
+              "source": "graph",
+              "description": "flow added (1x)",
+              "value": {
+                "before": null,
+                "after": {
+                  "source": "Displays the Search for patient data information form",
+                  "target": "Patient search complete",
+                  "source_id": "Id_ecb021fe3a31398d",
+                  "target_id": "Id_0eb8841e8f18d4a0"
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "op": "INSERT_FLOW",
+        "legacy_op": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Patient search complete",
+          "target": "Enters the patient's name",
+          "source_id": "Id_0eb8841e8f18d4a0",
+          "target_id": "Id_d4a3179ca2c9d0f3"
+        },
+        "detail": "flow added (1x)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false,
+        "schema_version": "change-v1",
+        "change": {
+          "type": "INSERT_FLOW",
+          "legacy_type": "INSERT_FLOW",
+          "category": 3,
+          "category_name": "Sequence, flow, and branching",
+          "element": "flow",
+          "before": null,
+          "after": {
+            "source": "Patient search complete",
+            "target": "Enters the patient's name",
+            "source_id": "Id_0eb8841e8f18d4a0",
+            "target_id": "Id_d4a3179ca2c9d0f3"
+          },
+          "detail": "flow added (1x)",
+          "label": "unmatched",
+          "confidence": "high",
+          "needs_review": false
+        },
+        "evidence": {
+          "alignment": [
+            {
+              "reference_node_id": null,
+              "variant_node_id": "Id_0eb8841e8f18d4a0",
+              "label": "unmatched",
+              "score": 0.0,
+              "reason": "",
+              "confidence": "high",
+              "needs_review": false
+            },
+            {
+              "reference_node_id": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+              "variant_node_id": "Id_d4a3179ca2c9d0f3",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "exact normalised label",
+              "confidence": "high",
+              "needs_review": false
+            }
+          ],
+          "structural_context": [
+            {
+              "reference": null,
+              "variant": {
+                "node_id": "Id_0eb8841e8f18d4a0",
+                "predecessor_ids": [
+                  "Id_0e7aa526b09517fe",
+                  "Id_ecb021fe3a31398d"
+                ],
+                "successor_ids": [
+                  "Id_d4a3179ca2c9d0f3"
+                ],
+                "in_degree": 2,
+                "out_degree": 1
+              },
+              "matched_neighbors": []
+            },
+            {
+              "reference": {
+                "node_id": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+                "predecessor_ids": [
+                  "Id_b95890b5-92e4-432a-b709-a96b40733427"
+                ],
+                "successor_ids": [
+                  "Id_ac3f7a9c-28e9-4a90-8928-edfd64206da8"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_d4a3179ca2c9d0f3",
+                "predecessor_ids": [
+                  "Id_0eb8841e8f18d4a0"
+                ],
+                "successor_ids": [
+                  "Id_46a3b064c1d15ff1"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "matched_neighbors": [
+                {
+                  "direction": "successor",
+                  "reference_node_id": "Id_ac3f7a9c-28e9-4a90-8928-edfd64206da8",
+                  "variant_node_id": "Id_46a3b064c1d15ff1"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            {
+              "source": "alignment",
+              "description": "Alignment label: unmatched."
+            },
+            {
+              "source": "alignment",
+              "description": "exact normalised label"
+            },
+            {
+              "source": "graph",
+              "description": "Direct predecessor and successor context for aligned nodes."
+            },
+            {
+              "source": "graph",
+              "description": "flow added (1x)",
+              "value": {
+                "before": null,
+                "after": {
+                  "source": "Patient search complete",
+                  "target": "Enters the patient's name",
+                  "source_id": "Id_0eb8841e8f18d4a0",
+                  "target_id": "Id_d4a3179ca2c9d0f3"
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "op": "INSERT_FLOW",
+        "legacy_op": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Start patient search",
+          "target": "Displays the Search for patient data information form",
+          "source_id": "Id_b9abcbb0ab3baec0",
+          "target_id": "Id_ecb021fe3a31398d"
+        },
+        "detail": "flow added (1x)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false,
+        "schema_version": "change-v1",
+        "change": {
+          "type": "INSERT_FLOW",
+          "legacy_type": "INSERT_FLOW",
+          "category": 3,
+          "category_name": "Sequence, flow, and branching",
+          "element": "flow",
+          "before": null,
+          "after": {
+            "source": "Start patient search",
+            "target": "Displays the Search for patient data information form",
+            "source_id": "Id_b9abcbb0ab3baec0",
+            "target_id": "Id_ecb021fe3a31398d"
+          },
+          "detail": "flow added (1x)",
+          "label": "unmatched",
+          "confidence": "high",
+          "needs_review": false
+        },
+        "evidence": {
+          "alignment": [
+            {
+              "reference_node_id": null,
+              "variant_node_id": "Id_b9abcbb0ab3baec0",
+              "label": "unmatched",
+              "score": 0.0,
+              "reason": "",
+              "confidence": "high",
+              "needs_review": false
+            },
+            {
+              "reference_node_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+              "variant_node_id": "Id_ecb021fe3a31398d",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "exact normalised label",
+              "confidence": "high",
+              "needs_review": false
+            }
+          ],
+          "structural_context": [
+            {
+              "reference": null,
+              "variant": {
+                "node_id": "Id_b9abcbb0ab3baec0",
+                "predecessor_ids": [
+                  "Id_64688f1be61a3652"
+                ],
+                "successor_ids": [
+                  "Id_0e7aa526b09517fe",
+                  "Id_ecb021fe3a31398d"
+                ],
+                "in_degree": 1,
+                "out_degree": 2
+              },
+              "matched_neighbors": []
+            },
+            {
+              "reference": {
+                "node_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+                "predecessor_ids": [
+                  "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+                ],
+                "successor_ids": [
+                  "Id_1164e919-3f27-4d09-9a69-2a33a2e98847"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_ecb021fe3a31398d",
+                "predecessor_ids": [
+                  "Id_b9abcbb0ab3baec0"
+                ],
+                "successor_ids": [
+                  "Id_0eb8841e8f18d4a0"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "matched_neighbors": []
+            }
+          ],
+          "observations": [
+            {
+              "source": "alignment",
+              "description": "Alignment label: unmatched."
+            },
+            {
+              "source": "alignment",
+              "description": "exact normalised label"
+            },
+            {
+              "source": "graph",
+              "description": "Direct predecessor and successor context for aligned nodes."
+            },
+            {
+              "source": "graph",
+              "description": "flow added (1x)",
+              "value": {
+                "before": null,
+                "after": {
+                  "source": "Start patient search",
+                  "target": "Displays the Search for patient data information form",
+                  "source_id": "Id_b9abcbb0ab3baec0",
+                  "target_id": "Id_ecb021fe3a31398d"
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "op": "INSERT_FLOW",
+        "legacy_op": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Start patient search",
+          "target": "Wants Search for patient data information",
+          "source_id": "Id_b9abcbb0ab3baec0",
+          "target_id": "Id_0e7aa526b09517fe"
+        },
+        "detail": "flow added (1x)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false,
+        "schema_version": "change-v1",
+        "change": {
+          "type": "INSERT_FLOW",
+          "legacy_type": "INSERT_FLOW",
+          "category": 3,
+          "category_name": "Sequence, flow, and branching",
+          "element": "flow",
+          "before": null,
+          "after": {
+            "source": "Start patient search",
+            "target": "Wants Search for patient data information",
+            "source_id": "Id_b9abcbb0ab3baec0",
+            "target_id": "Id_0e7aa526b09517fe"
+          },
+          "detail": "flow added (1x)",
+          "label": "unmatched",
+          "confidence": "high",
+          "needs_review": false
+        },
+        "evidence": {
+          "alignment": [
+            {
+              "reference_node_id": null,
+              "variant_node_id": "Id_b9abcbb0ab3baec0",
+              "label": "unmatched",
+              "score": 0.0,
+              "reason": "",
+              "confidence": "high",
+              "needs_review": false
+            },
+            {
+              "reference_node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+              "variant_node_id": "Id_0e7aa526b09517fe",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "exact normalised label",
+              "confidence": "high",
+              "needs_review": false
+            }
+          ],
+          "structural_context": [
+            {
+              "reference": null,
+              "variant": {
+                "node_id": "Id_b9abcbb0ab3baec0",
+                "predecessor_ids": [
+                  "Id_64688f1be61a3652"
+                ],
+                "successor_ids": [
+                  "Id_0e7aa526b09517fe",
+                  "Id_ecb021fe3a31398d"
+                ],
+                "in_degree": 1,
+                "out_degree": 2
+              },
+              "matched_neighbors": []
+            },
+            {
+              "reference": {
+                "node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+                "predecessor_ids": [
+                  "Id_92cb515c-ae81-4364-a587-772f1bcc50f5"
+                ],
+                "successor_ids": [
+                  "Id_b95890b5-92e4-432a-b709-a96b40733427"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_0e7aa526b09517fe",
+                "predecessor_ids": [
+                  "Id_b9abcbb0ab3baec0"
+                ],
+                "successor_ids": [
+                  "Id_0eb8841e8f18d4a0"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "matched_neighbors": []
+            }
+          ],
+          "observations": [
+            {
+              "source": "alignment",
+              "description": "Alignment label: unmatched."
+            },
+            {
+              "source": "alignment",
+              "description": "exact normalised label"
+            },
+            {
+              "source": "graph",
+              "description": "Direct predecessor and successor context for aligned nodes."
+            },
+            {
+              "source": "graph",
+              "description": "flow added (1x)",
+              "value": {
+                "before": null,
+                "after": {
+                  "source": "Start patient search",
+                  "target": "Wants Search for patient data information",
+                  "source_id": "Id_b9abcbb0ab3baec0",
+                  "target_id": "Id_0e7aa526b09517fe"
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "op": "INSERT_FLOW",
+        "legacy_op": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Wants Search for patient data information",
+          "target": "Patient search complete",
+          "source_id": "Id_0e7aa526b09517fe",
+          "target_id": "Id_0eb8841e8f18d4a0"
+        },
+        "detail": "flow added (1x)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false,
+        "schema_version": "change-v1",
+        "change": {
+          "type": "INSERT_FLOW",
+          "legacy_type": "INSERT_FLOW",
+          "category": 3,
+          "category_name": "Sequence, flow, and branching",
+          "element": "flow",
+          "before": null,
+          "after": {
+            "source": "Wants Search for patient data information",
+            "target": "Patient search complete",
+            "source_id": "Id_0e7aa526b09517fe",
+            "target_id": "Id_0eb8841e8f18d4a0"
+          },
+          "detail": "flow added (1x)",
+          "label": "unmatched",
+          "confidence": "high",
+          "needs_review": false
+        },
+        "evidence": {
+          "alignment": [
+            {
+              "reference_node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+              "variant_node_id": "Id_0e7aa526b09517fe",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "exact normalised label",
+              "confidence": "high",
+              "needs_review": false
+            },
+            {
+              "reference_node_id": null,
+              "variant_node_id": "Id_0eb8841e8f18d4a0",
+              "label": "unmatched",
+              "score": 0.0,
+              "reason": "",
+              "confidence": "high",
+              "needs_review": false
+            }
+          ],
+          "structural_context": [
+            {
+              "reference": {
+                "node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+                "predecessor_ids": [
+                  "Id_92cb515c-ae81-4364-a587-772f1bcc50f5"
+                ],
+                "successor_ids": [
+                  "Id_b95890b5-92e4-432a-b709-a96b40733427"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_0e7aa526b09517fe",
+                "predecessor_ids": [
+                  "Id_b9abcbb0ab3baec0"
+                ],
+                "successor_ids": [
+                  "Id_0eb8841e8f18d4a0"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "matched_neighbors": []
+            },
+            {
+              "reference": null,
+              "variant": {
+                "node_id": "Id_0eb8841e8f18d4a0",
+                "predecessor_ids": [
+                  "Id_0e7aa526b09517fe",
+                  "Id_ecb021fe3a31398d"
+                ],
+                "successor_ids": [
+                  "Id_d4a3179ca2c9d0f3"
+                ],
+                "in_degree": 2,
+                "out_degree": 1
+              },
+              "matched_neighbors": []
+            }
+          ],
+          "observations": [
+            {
+              "source": "alignment",
+              "description": "exact normalised label"
+            },
+            {
+              "source": "alignment",
+              "description": "Alignment label: unmatched."
+            },
+            {
+              "source": "graph",
+              "description": "Direct predecessor and successor context for aligned nodes."
+            },
+            {
+              "source": "graph",
+              "description": "flow added (1x)",
+              "value": {
+                "before": null,
+                "after": {
+                  "source": "Wants Search for patient data information",
+                  "target": "Patient search complete",
+                  "source_id": "Id_0e7aa526b09517fe",
+                  "target_id": "Id_0eb8841e8f18d4a0"
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "op": "PARALLELIZE",
+        "legacy_op": "PARALLELIZE",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "node",
+        "before": {
+          "nodes": [
+            "Wants Search for patient data information",
+            "Displays the Search for patient data information form"
+          ],
+          "node_ids": [
+            "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "Id_b95890b5-92e4-432a-b709-a96b40733427"
+          ]
+        },
+        "after": {
+          "nodes": [
+            "Wants Search for patient data information",
+            "Displays the Search for patient data information form"
+          ],
+          "node_ids": [
+            "Id_0e7aa526b09517fe",
+            "Id_ecb021fe3a31398d"
+          ]
+        },
+        "detail": "\"Wants Search for patient data information\" and \"Displays the Search for patient data information form\" made parallel via AND gateway",
+        "confidence": "high",
+        "needs_review": false,
+        "schema_version": "change-v1",
+        "change": {
+          "type": "PARALLELIZE",
+          "legacy_type": "PARALLELIZE",
+          "category": 3,
+          "category_name": "Sequence, flow, and branching",
+          "element": "node",
+          "before": {
+            "nodes": [
+              "Wants Search for patient data information",
+              "Displays the Search for patient data information form"
+            ],
+            "node_ids": [
+              "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+              "Id_b95890b5-92e4-432a-b709-a96b40733427"
+            ]
+          },
+          "after": {
+            "nodes": [
+              "Wants Search for patient data information",
+              "Displays the Search for patient data information form"
+            ],
+            "node_ids": [
+              "Id_0e7aa526b09517fe",
+              "Id_ecb021fe3a31398d"
+            ]
+          },
+          "detail": "\"Wants Search for patient data information\" and \"Displays the Search for patient data information form\" made parallel via AND gateway",
+          "confidence": "high",
+          "needs_review": false
+        },
+        "evidence": {
+          "alignment": [
+            {
+              "reference_node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+              "variant_node_id": "Id_0e7aa526b09517fe",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "exact normalised label",
+              "confidence": "high",
+              "needs_review": false
+            },
+            {
+              "reference_node_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+              "variant_node_id": "Id_ecb021fe3a31398d",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "exact normalised label",
+              "confidence": "high",
+              "needs_review": false
+            }
+          ],
+          "structural_context": [
+            {
+              "reference": {
+                "node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+                "predecessor_ids": [
+                  "Id_92cb515c-ae81-4364-a587-772f1bcc50f5"
+                ],
+                "successor_ids": [
+                  "Id_b95890b5-92e4-432a-b709-a96b40733427"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_0e7aa526b09517fe",
+                "predecessor_ids": [
+                  "Id_b9abcbb0ab3baec0"
+                ],
+                "successor_ids": [
+                  "Id_0eb8841e8f18d4a0"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "matched_neighbors": []
+            },
+            {
+              "reference": {
+                "node_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+                "predecessor_ids": [
+                  "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+                ],
+                "successor_ids": [
+                  "Id_1164e919-3f27-4d09-9a69-2a33a2e98847"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_ecb021fe3a31398d",
+                "predecessor_ids": [
+                  "Id_b9abcbb0ab3baec0"
+                ],
+                "successor_ids": [
+                  "Id_0eb8841e8f18d4a0"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "matched_neighbors": []
+            }
+          ],
+          "observations": [
+            {
+              "source": "alignment",
+              "description": "exact normalised label"
+            },
+            {
+              "source": "alignment",
+              "description": "exact normalised label"
+            },
+            {
+              "source": "graph",
+              "description": "Direct predecessor and successor context for aligned nodes."
+            },
+            {
+              "source": "graph",
+              "description": "\"Wants Search for patient data information\" and \"Displays the Search for patient data information form\" made parallel via AND gateway",
+              "value": {
+                "before": {
+                  "nodes": [
+                    "Wants Search for patient data information",
+                    "Displays the Search for patient data information form"
+                  ],
+                  "node_ids": [
+                    "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+                    "Id_b95890b5-92e4-432a-b709-a96b40733427"
+                  ]
+                },
+                "after": {
+                  "nodes": [
+                    "Wants Search for patient data information",
+                    "Displays the Search for patient data information form"
+                  ],
+                  "node_ids": [
+                    "Id_0e7aa526b09517fe",
+                    "Id_ecb021fe3a31398d"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "op": "EXTRACT_SUBPROCESS",
+        "legacy_op": "EXTRACT_SUBPROCESS",
+        "category": 4,
+        "category_name": "Sub-process structure",
+        "element": "subprocess",
+        "before": {
+          "tasks": [
+            "Displays the query results to a table",
+            "Queries the Patient database,"
+          ],
+          "task_ids": [
+            "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598",
+            "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49"
+          ]
+        },
+        "after": {
+          "subprocess": "Retrieve patient search results",
+          "subprocess_id": "Id_ca37911823d08ff1"
+        },
+        "detail": "elements ['Displays the query results to a table', 'Queries the Patient database,'] extracted into sub-process \"Retrieve patient search results\"",
+        "confidence": "high",
+        "needs_review": false,
+        "schema_version": "change-v1",
+        "change": {
+          "type": "EXTRACT_SUBPROCESS",
+          "legacy_type": "EXTRACT_SUBPROCESS",
+          "category": 4,
+          "category_name": "Sub-process structure",
+          "element": "subprocess",
+          "before": {
+            "tasks": [
+              "Displays the query results to a table",
+              "Queries the Patient database,"
+            ],
+            "task_ids": [
+              "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598",
+              "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49"
+            ]
+          },
+          "after": {
+            "subprocess": "Retrieve patient search results",
+            "subprocess_id": "Id_ca37911823d08ff1"
+          },
+          "detail": "elements ['Displays the query results to a table', 'Queries the Patient database,'] extracted into sub-process \"Retrieve patient search results\"",
+          "confidence": "high",
+          "needs_review": false
+        },
+        "evidence": {
+          "alignment": [
+            {
+              "reference_node_id": "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598",
+              "variant_node_id": "Id_de28b8971315af16",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "exact normalised label",
+              "confidence": "high",
+              "needs_review": false
+            },
+            {
+              "reference_node_id": "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+              "variant_node_id": "Id_eb31ed39376e289e",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "exact normalised label",
+              "confidence": "high",
+              "needs_review": false
+            },
+            {
+              "reference_node_id": null,
+              "variant_node_id": "Id_ca37911823d08ff1",
+              "label": "unmatched",
+              "score": 0.0,
+              "reason": "",
+              "confidence": "high",
+              "needs_review": false
+            }
+          ],
+          "structural_context": [
+            {
+              "reference": {
+                "node_id": "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598",
+                "predecessor_ids": [
+                  "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49"
+                ],
+                "successor_ids": [
+                  "Id_ffd9beac-13dd-4c0f-9c58-f3f304cf90f3"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_de28b8971315af16",
+                "predecessor_ids": [
+                  "Id_eb31ed39376e289e"
+                ],
+                "successor_ids": [
+                  "Id_31bb1b225375c9db"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "matched_neighbors": [
+                {
+                  "direction": "predecessor",
+                  "reference_node_id": "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+                  "variant_node_id": "Id_eb31ed39376e289e"
+                },
+                {
+                  "direction": "successor",
+                  "reference_node_id": "Id_ffd9beac-13dd-4c0f-9c58-f3f304cf90f3",
+                  "variant_node_id": "Id_31bb1b225375c9db"
+                }
+              ]
+            },
+            {
+              "reference": {
+                "node_id": "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+                "predecessor_ids": [
+                  "Id_a7308178-06d5-4269-8dc8-3ff4655e05ad"
+                ],
+                "successor_ids": [
+                  "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_eb31ed39376e289e",
+                "predecessor_ids": [
+                  "Id_01a699ced486f83f"
+                ],
+                "successor_ids": [
+                  "Id_de28b8971315af16"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "matched_neighbors": [
+                {
+                  "direction": "predecessor",
+                  "reference_node_id": "Id_a7308178-06d5-4269-8dc8-3ff4655e05ad",
+                  "variant_node_id": "Id_01a699ced486f83f"
+                },
+                {
+                  "direction": "successor",
+                  "reference_node_id": "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598",
+                  "variant_node_id": "Id_de28b8971315af16"
+                }
+              ]
+            },
+            {
+              "reference": null,
+              "variant": {
+                "node_id": "Id_ca37911823d08ff1",
+                "predecessor_ids": [],
+                "successor_ids": [],
+                "in_degree": 0,
+                "out_degree": 0
+              },
+              "matched_neighbors": []
+            }
+          ],
+          "observations": [
+            {
+              "source": "alignment",
+              "description": "exact normalised label"
+            },
+            {
+              "source": "alignment",
+              "description": "exact normalised label"
+            },
+            {
+              "source": "alignment",
+              "description": "Alignment label: unmatched."
+            },
+            {
+              "source": "graph",
+              "description": "Direct predecessor and successor context for aligned nodes."
+            },
+            {
+              "source": "operation",
+              "description": "elements ['Displays the query results to a table', 'Queries the Patient database,'] extracted into sub-process \"Retrieve patient search results\"",
+              "value": {
+                "before": {
+                  "tasks": [
+                    "Displays the query results to a table",
+                    "Queries the Patient database,"
+                  ],
+                  "task_ids": [
+                    "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598",
+                    "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49"
+                  ]
+                },
+                "after": {
+                  "subprocess": "Retrieve patient search results",
+                  "subprocess_id": "Id_ca37911823d08ff1"
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "op": "MESSAGE_FLOW_CHANGE",
+        "legacy_op": "MESSAGE_FLOW_CHANGE",
+        "category": 5,
+        "category_name": "Data and cross-pool communication",
+        "element": "message_flow",
+        "before": null,
+        "after": {
+          "source": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+          "target": "Id_9c7a2716e90104cc",
+          "name": "Patient search request"
+        },
+        "detail": "message flow added: \"Patient search request\"",
+        "confidence": "high",
+        "needs_review": false,
+        "schema_version": "change-v1",
+        "change": {
+          "type": "MESSAGE_FLOW_CHANGE",
+          "legacy_type": "MESSAGE_FLOW_CHANGE",
+          "category": 5,
+          "category_name": "Data and cross-pool communication",
+          "element": "message_flow",
+          "before": null,
+          "after": {
+            "source": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+            "target": "Id_9c7a2716e90104cc",
+            "name": "Patient search request"
+          },
+          "detail": "message flow added: \"Patient search request\"",
+          "confidence": "high",
+          "needs_review": false
+        },
+        "evidence": {
+          "alignment": [],
+          "structural_context": [],
+          "observations": [
+            {
+              "source": "operation",
+              "description": "message flow added: \"Patient search request\"",
+              "value": {
+                "before": null,
+                "after": {
+                  "source": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+                  "target": "Id_9c7a2716e90104cc",
+                  "name": "Patient search request"
+                }
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "behavior": {
+      "equivalent": false,
+      "inconclusive": false,
+      "method": "trace_equivalence (tau-closure + subset construction)",
+      "counterexample": {
+        "direction": "variant_only",
+        "trace": [
+          "Displays the Search for patient data information form",
+          "Wants Search for patient data information",
+          "Enters the patient's name",
+          "Selects a search button",
+          "Invisible Task"
+        ],
+        "detail": "only this model can execute the differing task and still complete"
+      },
+      "dfa_states": {
+        "reference": 7,
+        "variant": 34
+      },
+      "truncated": false,
+      "reference_lts": {
+        "states": 12,
+        "transitions": 12,
+        "final_states": 1,
+        "deadlock_states": 0,
+        "truncated": false
+      },
+      "variant_lts": {
+        "states": 69,
+        "transitions": 134,
+        "final_states": 1,
+        "deadlock_states": 0,
+        "truncated": false
+      },
+      "trace_samples": {
+        "reference": {
+          "count": 2,
+          "traces": [
+            [
+              "Wants Search for patient data information",
+              "Displays the Search for patient data information form",
+              "Enters the patient's name",
+              "Selects a search button",
+              "Invisible Task"
+            ],
+            [
+              "Wants Search for patient data information",
+              "Displays the Search for patient data information form",
+              "Enters the patient's name",
+              "Selects a search button",
+              "Queries the Patient database,",
+              "Displays the query results to a table"
+            ]
+          ],
+          "truncated": false
+        },
+        "variant": {
+          "count": 8,
+          "traces": [
+            [
+              "Wants Search for patient data information",
+              "Enters the patient's name",
+              "Selects a search button",
+              "Queries the Patient database,",
+              "Displays the Search for patient data information form",
+              "Enters the patient's name",
+              "Displays the query results to a table",
+              "Selects a search button",
+              "Invisible Task"
+            ],
+            [
+              "Wants Search for patient data information",
+              "Enters the patient's name",
+              "Selects a search button",
+              "Queries the Patient database,",
+              "Displays the Search for patient data information form",
+              "Enters the patient's name",
+              "Selects a search button",
+              "Displays the query results to a table",
+              "Invisible Task"
+            ],
+            [
+              "Wants Search for patient data information",
+              "Enters the patient's name",
+              "Selects a search button",
+              "Queries the Patient database,",
+              "Displays the Search for patient data information form",
+              "Enters the patient's name",
+              "Selects a search button",
+              "Invisible Task",
+              "Displays the query results to a table"
+            ],
+            [
+              "Wants Search for patient data information",
+              "Enters the patient's name",
+              "Selects a search button",
+              "Queries the Patient database,",
+              "Displays the Search for patient data information form",
+              "Enters the patient's name",
+              "Selects a search button",
+              "Queries the Patient database,",
+              "Displays the query results to a table"
+            ],
+            [
+              "Wants Search for patient data information",
+              "Enters the patient's name",
+              "Selects a search button",
+              "Queries the Patient database,",
+              "Displays the query results to a table",
+              "Displays the Search for patient data information form",
+              "Enters the patient's name",
+              "Selects a search button",
+              "Invisible Task"
+            ],
+            [
+              "Wants Search for patient data information",
+              "Enters the patient's name",
+              "Selects a search button",
+              "Queries the Patient database,",
+              "Displays the Search for patient data information form",
+              "Enters the patient's name",
+              "Displays the query results to a table",
+              "Selects a search button",
+              "Queries the Patient database,",
+              "Displays the query results to a table"
+            ],
+            [
+              "Wants Search for patient data information",
+              "Enters the patient's name",
+              "Selects a search button",
+              "Queries the Patient database,",
+              "Displays the Search for patient data information form",
+              "Enters the patient's name",
+              "Selects a search button",
+              "Displays the query results to a table",
+              "Queries the Patient database,",
+              "Displays the query results to a table"
+            ],
+            [
+              "Wants Search for patient data information",
+              "Enters the patient's name",
+              "Selects a search button",
+              "Queries the Patient database,",
+              "Displays the query results to a table",
+              "Displays the Search for patient data information form",
+              "Enters the patient's name",
+              "Selects a search button",
+              "Queries the Patient database,",
+              "Displays the query results to a table"
+            ]
+          ],
+          "truncated": true
+        }
+      }
+    },
+    "fragments": {
+      "count": 23,
+      "affected": [
+        {
+          "id": "R00",
+          "entry": "Enters the patient's name",
+          "exit": "Selects a search button",
+          "size": 2,
+          "nodes": [
+            "Enters the patient's name",
+            "Selects a search button"
+          ],
+          "node_ids": [
+            "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+            "Id_ac3f7a9c-28e9-4a90-8928-edfd64206da8"
+          ],
+          "status": "checked",
+          "equivalent": true,
+          "method": "trace_equivalence (tau-closure + subset construction)",
+          "counterexample": null,
+          "states": {
+            "reference": 3,
+            "variant": 3
+          }
+        },
+        {
+          "id": "R05",
+          "entry": "Wants Search for patient data information",
+          "exit": "Enters the patient's name",
+          "size": 3,
+          "nodes": [
+            "Enters the patient's name",
+            "Wants Search for patient data information",
+            "Displays the Search for patient data information form"
+          ],
+          "node_ids": [
+            "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+            "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "Id_b95890b5-92e4-432a-b709-a96b40733427"
+          ],
+          "status": "checked",
+          "equivalent": false,
+          "method": "trace_equivalence (tau-closure + subset construction)",
+          "counterexample": {
+            "direction": "variant_only",
+            "trace": [
+              "Displays the Search for patient data information form",
+              "Wants Search for patient data information",
+              "Enters the patient's name"
+            ],
+            "detail": "only this model can execute the differing task and still complete"
+          },
+          "states": {
+            "reference": 4,
+            "variant": 11
+          }
+        },
+        {
+          "id": "R07",
+          "entry": "(start)",
+          "exit": "Displays the Search for patient data information form",
+          "size": 3,
+          "nodes": [
+            "Wants Search for patient data information",
+            "<start event>",
+            "Displays the Search for patient data information form"
+          ],
+          "node_ids": [
+            "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+            "Id_b95890b5-92e4-432a-b709-a96b40733427"
+          ],
+          "status": "checked",
+          "equivalent": false,
+          "method": "trace_equivalence (tau-closure + subset construction)",
+          "counterexample": {
+            "direction": "variant_only",
+            "trace": [
+              "Displays the Search for patient data information form",
+              "Wants Search for patient data information"
+            ],
+            "detail": "only this model can execute the differing task and still complete"
+          },
+          "states": {
+            "reference": 4,
+            "variant": 6
+          }
+        }
+      ]
+    },
+    "fusion": {
+      "overall": "behavioral_change",
+      "needs_review": false,
+      "element_verdicts": [
+        {
+          "a": "Displays the query results to a table",
+          "b": "Displays the query results to a table",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Displays the Search for patient data information form",
+          "b": "Displays the Search for patient data information form",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Enters the patient's name",
+          "b": "Enters the patient's name",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Queries the Patient database,",
+          "b": "Queries the Patient database,",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Selects a search button",
+          "b": "Selects a search button",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Wants Search for patient data information",
+          "b": "Wants Search for patient data information",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "<exclusive gateway (XOR)>",
+          "b": "<exclusive gateway (XOR)>",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "<exclusive gateway (XOR)>",
+          "b": "<exclusive gateway (XOR)>",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "<start event>",
+          "b": "<start event>",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "<end event>",
+          "b": "<end event>",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Invisible Task",
+          "b": "Invisible Task",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": null,
+          "b": "Start patient search",
+          "label": "unmatched",
+          "verdict": "structural_change",
+          "behaviour_scope": "element",
+          "equivalent": false,
+          "needs_review": false
+        },
+        {
+          "a": null,
+          "b": "Patient search complete",
+          "label": "unmatched",
+          "verdict": "structural_change",
+          "behaviour_scope": "element",
+          "equivalent": false,
+          "needs_review": false
+        },
+        {
+          "a": null,
+          "b": "Retrieve patient search results",
+          "label": "unmatched",
+          "verdict": "structural_change",
+          "behaviour_scope": "element",
+          "equivalent": false,
+          "needs_review": false
+        }
+      ],
+      "verdict_counts": {
+        "unchanged": 11,
+        "structural_change": 3
+      },
+      "operation_counts": {
+        "INSERT_NODE": 3,
+        "DELETE_LANE": 1,
+        "DELETE_FLOW": 3,
+        "INSERT_FLOW": 6,
+        "PARALLELIZE": 1,
+        "EXTRACT_SUBPROCESS": 1,
+        "MESSAGE_FLOW_CHANGE": 1
+      },
+      "legacy_operation_counts": {
+        "INSERT": 3,
+        "DELETE_LANE": 1,
+        "DELETE_FLOW": 3,
+        "INSERT_FLOW": 6,
+        "PARALLELIZE": 1,
+        "EXTRACT_SUBPROCESS": 1,
+        "MESSAGE_FLOW_CHANGE": 1
+      }
+    }
+  }
+}

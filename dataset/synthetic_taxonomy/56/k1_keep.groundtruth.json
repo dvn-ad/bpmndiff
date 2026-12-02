@@ -1,0 +1,200 @@
+{
+  "schema_version": "change-v1",
+  "dataset": "bpmndiff-taxonomy-synthetic-v1",
+  "base_id": "56",
+  "variant": "k1_keep",
+  "k": 1,
+  "id_policy": "keep",
+  "fixtures": [],
+  "mutations": [
+    {
+      "kind": "insert_node",
+      "node_id": "Mut_Patient_Search_Verification",
+      "name": "Verify patient search criteria",
+      "after_node": "Id_ffd9beac-13dd-4c0f-9c58-f3f304cf90f3",
+      "edge_id": "Id_14c3b15b-e9f9-4d54-bfe1-2d60a5969384"
+    }
+  ],
+  "operations": [
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_NODE",
+        "legacy_type": "INSERT",
+        "category": 1,
+        "category_name": "Steps (tasks and events)",
+        "element": "node",
+        "before": null,
+        "after": {
+          "id": "Mut_Patient_Search_Verification",
+          "name": "Verify patient search criteria",
+          "kind": "task",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "lane": "System",
+          "pool": "Search for patient data information"
+        },
+        "detail": "added task: Verify patient search criteria",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "added task: Verify patient search criteria",
+            "value": {
+              "before": null,
+              "after": {
+                "id": "Mut_Patient_Search_Verification",
+                "name": "Verify patient search criteria",
+                "kind": "task",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "none",
+                "lane": "System",
+                "pool": "Search for patient data information"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "DELETE_FLOW",
+        "legacy_type": "DELETE_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": {
+          "source": "Displays the query results to a table",
+          "target": "<exclusive gateway (XOR)>",
+          "source_id": "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598",
+          "target_id": "Id_ffd9beac-13dd-4c0f-9c58-f3f304cf90f3",
+          "condition": "",
+          "is_default": false
+        },
+        "after": null,
+        "detail": "flow removed from \"Displays the query results to a table\" to \"<exclusive gateway (XOR)>\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow removed from \"Displays the query results to a table\" to \"<exclusive gateway (XOR)>\" (1x)",
+            "value": {
+              "before": {
+                "source": "Displays the query results to a table",
+                "target": "<exclusive gateway (XOR)>",
+                "source_id": "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598",
+                "target_id": "Id_ffd9beac-13dd-4c0f-9c58-f3f304cf90f3",
+                "condition": "",
+                "is_default": false
+              },
+              "after": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_FLOW",
+        "legacy_type": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Displays the query results to a table",
+          "target": "Verify patient search criteria",
+          "source_id": "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598",
+          "target_id": "Mut_Patient_Search_Verification",
+          "condition": "",
+          "is_default": false
+        },
+        "detail": "flow added from \"Displays the query results to a table\" to \"Verify patient search criteria\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow added from \"Displays the query results to a table\" to \"Verify patient search criteria\" (1x)",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "Displays the query results to a table",
+                "target": "Verify patient search criteria",
+                "source_id": "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598",
+                "target_id": "Mut_Patient_Search_Verification",
+                "condition": "",
+                "is_default": false
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_FLOW",
+        "legacy_type": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Verify patient search criteria",
+          "target": "<exclusive gateway (XOR)>",
+          "source_id": "Mut_Patient_Search_Verification",
+          "target_id": "Id_ffd9beac-13dd-4c0f-9c58-f3f304cf90f3",
+          "condition": "",
+          "is_default": false
+        },
+        "detail": "flow added from \"Verify patient search criteria\" to \"<exclusive gateway (XOR)>\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow added from \"Verify patient search criteria\" to \"<exclusive gateway (XOR)>\" (1x)",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "Verify patient search criteria",
+                "target": "<exclusive gateway (XOR)>",
+                "source_id": "Mut_Patient_Search_Verification",
+                "target_id": "Id_ffd9beac-13dd-4c0f-9c58-f3f304cf90f3",
+                "condition": "",
+                "is_default": false
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

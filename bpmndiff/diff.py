@@ -7,6 +7,7 @@ from dataclasses import dataclass, field
 
 from .alignment import Alignment, AlignmentConfig, align, normalize_label, relabel_map
 from .bisimulation import weak_bisimilar
+from .contract import assert_diff_invariants, standardize_operations
 from .decomposition import Decomposition, Region, decompose
 from .lts import build_lts, compare_trace_equivalence, enumerate_traces
 from .model import KIND_LABELS, ProcessModel
@@ -45,6 +46,7 @@ class Comparison:
                 item["b"] = self.variant.nodes[pair.b].display_name
         return {
             "mode": "A",
+            "alignment_strategy": self.options.alignment_config.strategy,
             "reference": {
                 "id": self.reference.id,
                 "name": self.reference.name,
@@ -62,6 +64,7 @@ class Comparison:
                 "stats": self.variant.stats(),
             },
             "alignment": alignment,
+            "change_schema_version": "change-v1",
             "operations": self.operations,
             "behavior": self.behavior,
             "fragments": {
@@ -102,7 +105,7 @@ def _reachable_nodes(model: ProcessModel, start_id: str) -> set[str]:
 
 
 def _parallel_pairs(model: ProcessModel) -> set[tuple[str, str]]:
-    """Return pairs of task ids that run in parallel under an AND split gateway."""
+    """Return task pairs on separate branches before their common AND join."""
     pairs: set[tuple[str, str]] = set()
     for gw in model.nodes.values():
         if gw.kind != "and":
@@ -110,24 +113,64 @@ def _parallel_pairs(model: ProcessModel) -> set[tuple[str, str]]:
         succs = model.successors(gw.id)
         if len(succs) < 2:
             continue
-        branch_nodes: list[set[str]] = []
-        for succ in succs:
-            branch_nodes.append({succ} | _reachable_nodes(model, succ))
+        branch_distances: list[dict[str, int]] = []
+        for successor in succs:
+            distances = {successor: 0}
+            pending = [successor]
+            while pending:
+                current = pending.pop(0)
+                for next_id in model.successors(current):
+                    if next_id not in distances:
+                        distances[next_id] = distances[current] + 1
+                        pending.append(next_id)
+            branch_distances.append(distances)
 
-        for i in range(len(branch_nodes)):
-            for j in range(i + 1, len(branch_nodes)):
-                for n1 in branch_nodes[i]:
-                    for n2 in branch_nodes[j]:
-                        if n1 == n2:
+        for left_index, left_distances in enumerate(branch_distances):
+            for right_index in range(left_index + 1, len(branch_distances)):
+                right_distances = branch_distances[right_index]
+                joins = [
+                    node_id
+                    for node_id in left_distances.keys() & right_distances.keys()
+                    if node_id != gw.id
+                    and node_id in model.nodes
+                    and model.nodes[node_id].kind == "and"
+                    and model.in_degree(node_id) >= 2
+                ]
+                if not joins:
+                    continue
+                join_id = min(
+                    joins,
+                    key=lambda node_id: (
+                        max(left_distances[node_id], right_distances[node_id]),
+                        left_distances[node_id] + right_distances[node_id],
+                        node_id,
+                    ),
+                )
+
+                def branch_tasks(start: str) -> set[str]:
+                    found: set[str] = set()
+                    pending_nodes = [start]
+                    visited: set[str] = set()
+                    while pending_nodes:
+                        current = pending_nodes.pop()
+                        if current == join_id or current in visited:
                             continue
-                        if n1 not in model.nodes or n2 not in model.nodes:
-                            continue
-                        if model.nodes[n1].kind not in {"task", "subprocess", "call_activity"}:
-                            continue
-                        if model.nodes[n2].kind not in {"task", "subprocess", "call_activity"}:
-                            continue
-                        pair = (min(n1, n2), max(n1, n2))
-                        pairs.add(pair)
+                        visited.add(current)
+                        if current in model.nodes and model.nodes[current].kind in {
+                            "task",
+                            "subprocess",
+                            "call_activity",
+                        }:
+                            found.add(current)
+                        pending_nodes.extend(model.successors(current))
+                    return found
+
+                left_tasks = branch_tasks(succs[left_index])
+                right_tasks = branch_tasks(succs[right_index])
+                for first in left_tasks:
+                    for second in right_tasks:
+                        if first != second:
+                            pairs.add(tuple(sorted((first, second))))
     return pairs
 
 
@@ -516,12 +559,16 @@ def _build_operations(
                             "is_default": ref_e.is_default,
                             "source": reference.nodes[ref_e.source].display_name,
                             "target": reference.nodes[ref_e.target].display_name,
+                            "source_id": ref_e.source,
+                            "target_id": ref_e.target,
                         },
                         "after": {
                             "condition": var_e.condition,
                             "is_default": var_e.is_default,
                             "source": variant.nodes[var_e.source].display_name,
                             "target": variant.nodes[var_e.target].display_name,
+                            "source_id": var_e.source,
+                            "target_id": var_e.target,
                         },
                         "detail": (
                             f'condition: "{ref_e.condition}" -> "{var_e.condition}"'
@@ -570,10 +617,14 @@ def _build_operations(
                             "before": {
                                 "first": reference.nodes[first_ref].display_name,
                                 "second": reference.nodes[sec_ref].display_name,
+                                "first_id": first_ref,
+                                "second_id": sec_ref,
                             },
                             "after": {
                                 "first": variant.nodes[first_var].display_name,
                                 "second": variant.nodes[sec_var].display_name,
+                                "first_id": first_var,
+                                "second_id": sec_var,
                             },
                             "detail": (
                                 f'execution order swapped between '
@@ -606,13 +657,15 @@ def _build_operations(
                                 "nodes": [
                                     reference.nodes[a1].display_name,
                                     reference.nodes[a2].display_name,
-                                ]
+                                ],
+                                "node_ids": [a1, a2],
                             },
                             "after": {
                                 "nodes": [
                                     variant.nodes[b1].display_name,
                                     variant.nodes[b2].display_name,
-                                ]
+                                ],
+                                "node_ids": [b1, b2],
                             },
                             "detail": (
                                 f'"{reference.nodes[a1].display_name}" and '
@@ -640,13 +693,15 @@ def _build_operations(
                                 "nodes": [
                                     reference.nodes[a1].display_name,
                                     reference.nodes[a2].display_name,
-                                ]
+                                ],
+                                "node_ids": [a1, a2],
                             },
                             "after": {
                                 "nodes": [
                                     variant.nodes[b1].display_name,
                                     variant.nodes[b2].display_name,
-                                ]
+                                ],
+                                "node_ids": [b1, b2],
                             },
                             "detail": (
                                 f'"{reference.nodes[a1].display_name}" and '
@@ -685,8 +740,15 @@ def _build_operations(
                 "category": 4,
                 "category_name": "Sub-process structure",
                 "element": "subprocess",
-                "before": {"tasks": task_names},
-                "after": {"subprocess": sub_name},
+                "before": {
+                    "tasks": task_names,
+                    "task_ids": [
+                        pair.a
+                        for pair in alignment.matched_pairs
+                        if pair.b in variant.nodes[sub_id].submodel_node_ids
+                    ],
+                },
+                "after": {"subprocess": sub_name, "subprocess_id": sub_id},
                 "detail": f'elements {task_names} extracted into sub-process "{sub_name}"',
                 "confidence": "high",
                 "needs_review": False,
@@ -710,8 +772,15 @@ def _build_operations(
                 "category": 4,
                 "category_name": "Sub-process structure",
                 "element": "subprocess",
-                "before": {"subprocess": sub_name},
-                "after": {"tasks": task_names},
+                "before": {"subprocess": sub_name, "subprocess_id": sub_id},
+                "after": {
+                    "tasks": task_names,
+                    "task_ids": [
+                        pair.b
+                        for pair in alignment.matched_pairs
+                        if pair.a in reference.nodes[sub_id].submodel_node_ids
+                    ],
+                },
                 "detail": f'sub-process "{sub_name}" inlined into root tasks {task_names}',
                 "confidence": "high",
                 "needs_review": False,
@@ -740,7 +809,7 @@ def _build_operations(
                     "element": "message_flow",
                     "before": None,
                     "after": {"source": src, "target": tgt, "name": name},
-                    "detail": f'message flow added from "{src}" to "{tgt}"',
+                    "detail": f'message flow added: "{name or "unnamed message"}"',
                     "confidence": "high",
                     "needs_review": False,
                 }
@@ -756,7 +825,7 @@ def _build_operations(
                     "element": "message_flow",
                     "before": {"source": src, "target": tgt, "name": name},
                     "after": None,
-                    "detail": f'message flow removed from "{src}" to "{tgt}"',
+                    "detail": f'message flow removed: "{name or "unnamed message"}"',
                     "confidence": "high",
                     "needs_review": False,
                 }
@@ -954,7 +1023,9 @@ def diff_models(
     config.use_llm = options.use_llm
     alignment = align(reference, variant, config, llm=options.llm)
 
-    operations = _build_operations(reference, variant, alignment)
+    operations = standardize_operations(
+        reference, variant, alignment, _build_operations(reference, variant, alignment)
+    )
     label_override = relabel_map(reference, variant, alignment)
 
     if operations:
@@ -1093,7 +1164,7 @@ def diff_models(
         "legacy_operation_counts": dict(legacy_counts),
     }
 
-    return Comparison(
+    comparison = Comparison(
         reference=reference,
         variant=variant,
         alignment=alignment,
@@ -1104,3 +1175,5 @@ def diff_models(
         fusion=fusion,
         options=options,
     )
+    assert_diff_invariants(reference, variant, alignment, operations)
+    return comparison

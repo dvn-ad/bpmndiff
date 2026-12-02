@@ -1,0 +1,1330 @@
+<?xml version='1.0' encoding='utf-8'?>
+<definitions xmlns="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bizagi="http://www.bizagi.com/bpmn20" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" id="Id_6f28f58ce83b8397" targetNamespace="http://www.bizagi.com/definitions/_2026111804555">
+  <dataStore id="Id_27e001811e691996" name="Unit work">
+    <documentation />
+    <dataState id="Id_30d6ba8ad89258de" />
+  </dataStore>
+  <dataStore id="Id_faa784f59c4e4103" name="mandatory Savings">
+    <documentation />
+    <dataState id="Id_afe1ef1a564484cd" />
+  </dataStore>
+  <dataStore id="Id_11c5892ebd60472d" name="Goods">
+    <documentation />
+    <dataState id="Id_51c73a629e449c57" />
+  </dataStore>
+  <dataStore id="Id_02ade7d497b8cc7d" name="Registration">
+    <documentation />
+    <dataState id="Id_8252e74c5cd24ca0" name="" />
+  </dataStore>
+  <dataStore id="Id_676e4be3ccaedc63" name="Triage">
+    <documentation />
+    <dataState id="Id_8820445fc6e30338" name="" />
+  </dataStore>
+  <dataStore id="Id_3aada8e3ba87e3b2" name="Patient">
+    <documentation />
+    <dataState id="Id_3182f587cce133d3" name="" />
+  </dataStore>
+  <process id="Id_116ebeb6ea43d5ae" name="Main Process">
+    <documentation />
+    <laneSet id="Id_250003d7cdf00506" />
+  </process>
+  <process id="Id_7184a4be8e9f2162">
+    <documentation />
+    <laneSet id="Id_fce36b1bec1c18a4">
+      <lane id="Id_1218e145561f7ef2" name="ED">
+        <childLaneSet id="Id_3dfa7d40a813dd97" />
+      </lane>
+      <lane id="Id_b635bd0e046f2ecb" name="System">
+        <childLaneSet id="Id_8c4aa3f351d68423" />
+      </lane>
+    </laneSet>
+    <dataStoreReference id="Id_47057f9f9de89e6b" dataStoreRef="Id_02ade7d497b8cc7d">
+      <extensionElements>
+        <bizagi:BizagiExtensions>
+          <bizagi:BizagiProperties>
+            <bizagi:BizagiProperty name="bgColor" value="#F0F0F0" />
+            <bizagi:BizagiProperty name="borderColor" value="#666666" />
+            <bizagi:BizagiProperty name="textColor" value="Black" />
+            <bizagi:BizagiProperty name="textBackgroundColor" value="Transparent" />
+            <bizagi:BizagiProperty name="textDirection" value="" />
+          </bizagi:BizagiProperties>
+        </bizagi:BizagiExtensions>
+      </extensionElements>
+    </dataStoreReference>
+    <dataStoreReference id="Id_6c1d4283ad6b7576" dataStoreRef="Id_676e4be3ccaedc63">
+      <extensionElements>
+        <bizagi:BizagiExtensions>
+          <bizagi:BizagiProperties>
+            <bizagi:BizagiProperty name="bgColor" value="#F0F0F0" />
+            <bizagi:BizagiProperty name="borderColor" value="#666666" />
+            <bizagi:BizagiProperty name="textColor" value="Black" />
+            <bizagi:BizagiProperty name="textBackgroundColor" value="Transparent" />
+            <bizagi:BizagiProperty name="textDirection" value="" />
+          </bizagi:BizagiProperties>
+        </bizagi:BizagiExtensions>
+      </extensionElements>
+    </dataStoreReference>
+    <dataStoreReference id="Id_bf28b24aff861323" dataStoreRef="Id_3aada8e3ba87e3b2">
+      <extensionElements>
+        <bizagi:BizagiExtensions>
+          <bizagi:BizagiProperties>
+            <bizagi:BizagiProperty name="bgColor" value="#F0F0F0" />
+            <bizagi:BizagiProperty name="borderColor" value="#666666" />
+            <bizagi:BizagiProperty name="textColor" value="Black" />
+            <bizagi:BizagiProperty name="textBackgroundColor" value="Transparent" />
+            <bizagi:BizagiProperty name="textDirection" value="" />
+          </bizagi:BizagiProperties>
+        </bizagi:BizagiExtensions>
+      </extensionElements>
+    </dataStoreReference>
+    <startEvent id="Id_cf2b68db9d934079" name="">
+      <documentation />
+      <extensionElements>
+        <bizagi:BizagiExtensions>
+          <bizagi:BizagiProperties>
+            <bizagi:BizagiProperty name="bgColor" value="#E6FF97" />
+            <bizagi:BizagiProperty name="borderColor" value="#62A716" />
+            <bizagi:BizagiProperty name="textColor" value="Black" />
+            <bizagi:BizagiProperty name="textBackgroundColor" value="Transparent" />
+            <bizagi:BizagiProperty name="textDirection" value="" />
+            <bizagi:BizagiProperty name="runtimeProperties" value="{}" />
+          </bizagi:BizagiProperties>
+        </bizagi:BizagiExtensions>
+      </extensionElements>
+      <outgoing>Id_2379aa145503926c</outgoing></startEvent>
+    <task id="Id_15d11332fecaf44e" name="Wants to create an Emergency room Triage">
+      <documentation />
+      <extensionElements>
+        <bizagi:BizagiExtensions>
+          <bizagi:BizagiProperties>
+            <bizagi:BizagiProperty name="bgColor" value="#ECEFFF" />
+            <bizagi:BizagiProperty name="borderColor" value="#03689A" />
+            <bizagi:BizagiProperty name="textColor" value="Black" />
+            <bizagi:BizagiProperty name="textBackgroundColor" value="Transparent" />
+            <bizagi:BizagiProperty name="textDirection" value="" />
+          </bizagi:BizagiProperties>
+        </bizagi:BizagiExtensions>
+      </extensionElements>
+      <incoming>Id_2e64610ddafd4400</incoming><outgoing>Id_fcb2a83e9673b9c6</outgoing></task>
+    <task id="Id_44954b8f717630a2" name="Displays patient information ">
+      <documentation />
+      <extensionElements>
+        <bizagi:BizagiExtensions>
+          <bizagi:BizagiProperties>
+            <bizagi:BizagiProperty name="bgColor" value="#ECEFFF" />
+            <bizagi:BizagiProperty name="borderColor" value="#03689A" />
+            <bizagi:BizagiProperty name="textColor" value="Black" />
+            <bizagi:BizagiProperty name="textBackgroundColor" value="Transparent" />
+            <bizagi:BizagiProperty name="textDirection" value="" />
+          </bizagi:BizagiProperties>
+        </bizagi:BizagiExtensions>
+      </extensionElements>
+      <ioSpecification id="Id_98cd75ce9c16b6b0">
+        <inputSet id="Id_27b5c8d7f8f40d3c" />
+        <outputSet id="Id_bb44d1567bf69349" />
+      </ioSpecification>
+    <incoming>Id_b04868b63404a08b</incoming><outgoing>Id_d6a313c53c30cc1c</outgoing></task>
+    <task id="Id_500b9fe11f0b9051" name="Displays the Emergency room Triage form">
+      <documentation />
+      <extensionElements>
+        <bizagi:BizagiExtensions>
+          <bizagi:BizagiProperties>
+            <bizagi:BizagiProperty name="bgColor" value="#ECEFFF" />
+            <bizagi:BizagiProperty name="borderColor" value="#03689A" />
+            <bizagi:BizagiProperty name="textColor" value="Black" />
+            <bizagi:BizagiProperty name="textBackgroundColor" value="Transparent" />
+            <bizagi:BizagiProperty name="textDirection" value="" />
+          </bizagi:BizagiProperties>
+        </bizagi:BizagiExtensions>
+      </extensionElements>
+      <ioSpecification id="Id_dd1f02f108337c53">
+        <inputSet id="Id_944aa6cbc2bc48e6" />
+        <outputSet id="Id_5706194519323ba0" />
+      </ioSpecification>
+    <incoming>Id_2379aa145503926c</incoming><outgoing>Id_2e64610ddafd4400</outgoing></task>
+    <endEvent id="Id_df42544cc8026722" name="">
+      <documentation />
+      <extensionElements>
+        <bizagi:BizagiExtensions>
+          <bizagi:BizagiProperties>
+            <bizagi:BizagiProperty name="bgColor" value="#EEAAAA" />
+            <bizagi:BizagiProperty name="borderColor" value="#990000" />
+            <bizagi:BizagiProperty name="textColor" value="Black" />
+            <bizagi:BizagiProperty name="textBackgroundColor" value="Transparent" />
+            <bizagi:BizagiProperty name="textDirection" value="" />
+          </bizagi:BizagiProperties>
+        </bizagi:BizagiExtensions>
+      </extensionElements>
+      <incoming>Id_165f176d5448cbf9</incoming></endEvent>
+    <task id="Id_6aaab091c93acaa4" name="Enters register number of a patient">
+      <documentation />
+      <extensionElements>
+        <bizagi:BizagiExtensions>
+          <bizagi:BizagiProperties>
+            <bizagi:BizagiProperty name="bgColor" value="#ECEFFF" />
+            <bizagi:BizagiProperty name="borderColor" value="#03689A" />
+            <bizagi:BizagiProperty name="textColor" value="Black" />
+            <bizagi:BizagiProperty name="textBackgroundColor" value="Transparent" />
+            <bizagi:BizagiProperty name="textDirection" value="" />
+          </bizagi:BizagiProperties>
+        </bizagi:BizagiExtensions>
+      </extensionElements>
+      <incoming>Id_fcb2a83e9673b9c6</incoming><outgoing>Id_def38ff1df0ddbbe</outgoing></task>
+    <task id="Id_06e8222390782ad7" name="Sreads the Registration database">
+      <documentation />
+      <extensionElements>
+        <bizagi:BizagiExtensions>
+          <bizagi:BizagiProperties>
+            <bizagi:BizagiProperty name="bgColor" value="#ECEFFF" />
+            <bizagi:BizagiProperty name="borderColor" value="#03689A" />
+            <bizagi:BizagiProperty name="textColor" value="Black" />
+            <bizagi:BizagiProperty name="textBackgroundColor" value="Transparent" />
+            <bizagi:BizagiProperty name="textDirection" value="" />
+          </bizagi:BizagiProperties>
+        </bizagi:BizagiExtensions>
+      </extensionElements>
+      <ioSpecification id="Id_3b8dc5620801b104">
+        <dataInput id="Id_bfeca801558b4f16">
+          <documentation />
+          <dataState id="Id_816d40332a26056d" />
+        </dataInput>
+        <inputSet id="Id_90988dfc1bdd1087">
+          <dataInputRefs>Id_bfeca801558b4f16</dataInputRefs>
+        </inputSet>
+        <outputSet id="Id_535ce906882da271" />
+      </ioSpecification>
+      <dataInputAssociation id="Id_0a0e4a9c986df472">
+        <documentation />
+        <sourceRef>Id_47057f9f9de89e6b</sourceRef>
+        <targetRef>Id_bfeca801558b4f16</targetRef>
+      </dataInputAssociation>
+    <incoming>Id_def38ff1df0ddbbe</incoming><outgoing>Id_defb0bfbc7c5e6aa</outgoing></task>
+    <exclusiveGateway id="Id_327e5ec56043b07b" name="" gatewayDirection="Diverging">
+      <documentation />
+      <extensionElements>
+        <bizagi:BizagiExtensions>
+          <bizagi:BizagiProperties>
+            <bizagi:BizagiProperty name="bgColor" value="#FFFFCC" />
+            <bizagi:BizagiProperty name="borderColor" value="#A6A61D" />
+            <bizagi:BizagiProperty name="textColor" value="Black" />
+            <bizagi:BizagiProperty name="textBackgroundColor" value="Transparent" />
+            <bizagi:BizagiProperty name="textDirection" value="" />
+          </bizagi:BizagiProperties>
+        </bizagi:BizagiExtensions>
+      </extensionElements>
+      <incoming>Id_defb0bfbc7c5e6aa</incoming><outgoing>Id_b04868b63404a08b</outgoing><outgoing>Id_bc3a1e1bfbf50edc</outgoing></exclusiveGateway>
+    <exclusiveGateway id="Id_38ed93243a45433b" name="" gatewayDirection="Converging">
+      <documentation />
+      <extensionElements>
+        <bizagi:BizagiExtensions>
+          <bizagi:BizagiProperties>
+            <bizagi:BizagiProperty name="bgColor" value="#FFFFCC" />
+            <bizagi:BizagiProperty name="borderColor" value="#A6A61D" />
+            <bizagi:BizagiProperty name="textColor" value="Black" />
+            <bizagi:BizagiProperty name="textBackgroundColor" value="Transparent" />
+            <bizagi:BizagiProperty name="textDirection" value="" />
+          </bizagi:BizagiProperties>
+        </bizagi:BizagiExtensions>
+      </extensionElements>
+      <incoming>Id_d6a313c53c30cc1c</incoming><outgoing>Id_20560428915e2b7b</outgoing><incoming>Id_68f5653c89322882</incoming></exclusiveGateway>
+    <task id="Id_858a03c913f5eb5a" name="Selects the condition button">
+      <documentation />
+      <extensionElements>
+        <bizagi:BizagiExtensions>
+          <bizagi:BizagiProperties>
+            <bizagi:BizagiProperty name="bgColor" value="#ECEFFF" />
+            <bizagi:BizagiProperty name="borderColor" value="#03689A" />
+            <bizagi:BizagiProperty name="textColor" value="Black" />
+            <bizagi:BizagiProperty name="textBackgroundColor" value="Transparent" />
+            <bizagi:BizagiProperty name="textDirection" value="" />
+          </bizagi:BizagiProperties>
+        </bizagi:BizagiExtensions>
+      </extensionElements>
+      <incoming>Id_20560428915e2b7b</incoming><outgoing>Id_e701b97c1df2e275</outgoing></task>
+    <exclusiveGateway id="Id_628ca1b0047726d1" name="" gatewayDirection="Diverging">
+      <documentation />
+      <extensionElements>
+        <bizagi:BizagiExtensions>
+          <bizagi:BizagiProperties>
+            <bizagi:BizagiProperty name="bgColor" value="#FFFFCC" />
+            <bizagi:BizagiProperty name="borderColor" value="#A6A61D" />
+            <bizagi:BizagiProperty name="textColor" value="Black" />
+            <bizagi:BizagiProperty name="textBackgroundColor" value="Transparent" />
+            <bizagi:BizagiProperty name="textDirection" value="" />
+          </bizagi:BizagiProperties>
+        </bizagi:BizagiExtensions>
+      </extensionElements>
+      <incoming>Id_e701b97c1df2e275</incoming><outgoing>Id_853e8db8e3b0e3d8</outgoing><outgoing>Id_9149ca840f7bb4e3</outgoing><outgoing>Id_fe480e03ce3c5d2f</outgoing><outgoing>Id_fde3a48d1c343567</outgoing></exclusiveGateway>
+    <exclusiveGateway id="Id_41bf8d2106cecf51" name="" gatewayDirection="Converging">
+      <documentation />
+      <extensionElements>
+        <bizagi:BizagiExtensions>
+          <bizagi:BizagiProperties>
+            <bizagi:BizagiProperty name="bgColor" value="#FFFFCC" />
+            <bizagi:BizagiProperty name="borderColor" value="#A6A61D" />
+            <bizagi:BizagiProperty name="textColor" value="Black" />
+            <bizagi:BizagiProperty name="textBackgroundColor" value="Transparent" />
+            <bizagi:BizagiProperty name="textDirection" value="" />
+          </bizagi:BizagiProperties>
+        </bizagi:BizagiExtensions>
+      </extensionElements>
+      <incoming>Id_b282694e3dd7de9d</incoming><incoming>Id_df6ff72e960b009f</incoming><incoming>Id_5536780d1b1f70d9</incoming><incoming>Id_cdf24350654e4351</incoming><outgoing>Id_be76899251087e22</outgoing></exclusiveGateway>
+    <task id="Id_6c28c88349100b0c" name="Displays the message &quot;data not found&quot;.">
+      <documentation />
+      <extensionElements>
+        <bizagi:BizagiExtensions>
+          <bizagi:BizagiProperties>
+            <bizagi:BizagiProperty name="bgColor" value="#ECEFFF" />
+            <bizagi:BizagiProperty name="borderColor" value="#03689A" />
+            <bizagi:BizagiProperty name="textColor" value="Black" />
+            <bizagi:BizagiProperty name="textBackgroundColor" value="Transparent" />
+            <bizagi:BizagiProperty name="textDirection" value="" />
+          </bizagi:BizagiProperties>
+        </bizagi:BizagiExtensions>
+      </extensionElements>
+      <incoming>Id_bc3a1e1bfbf50edc</incoming><outgoing>Id_68f5653c89322882</outgoing></task>
+    <task id="Id_28f3d5ac67fd1e7c" name="Selects the save button">
+      <documentation />
+      <extensionElements>
+        <bizagi:BizagiExtensions>
+          <bizagi:BizagiProperties>
+            <bizagi:BizagiProperty name="bgColor" value="#ECEFFF" />
+            <bizagi:BizagiProperty name="borderColor" value="#03689A" />
+            <bizagi:BizagiProperty name="textColor" value="Black" />
+            <bizagi:BizagiProperty name="textBackgroundColor" value="Transparent" />
+            <bizagi:BizagiProperty name="textDirection" value="" />
+          </bizagi:BizagiProperties>
+        </bizagi:BizagiExtensions>
+      </extensionElements>
+      <incoming>Id_be76899251087e22</incoming><outgoing>Id_f63fbf800688f089</outgoing></task>
+    <exclusiveGateway id="Id_5c1da891a72e9a63" name="" gatewayDirection="Diverging">
+      <documentation />
+      <extensionElements>
+        <bizagi:BizagiExtensions>
+          <bizagi:BizagiProperties>
+            <bizagi:BizagiProperty name="bgColor" value="#FFFFCC" />
+            <bizagi:BizagiProperty name="borderColor" value="#A6A61D" />
+            <bizagi:BizagiProperty name="textColor" value="Black" />
+            <bizagi:BizagiProperty name="textBackgroundColor" value="Transparent" />
+            <bizagi:BizagiProperty name="textDirection" value="" />
+          </bizagi:BizagiProperties>
+        </bizagi:BizagiExtensions>
+      </extensionElements>
+      <incoming>Id_f63fbf800688f089</incoming><outgoing>Id_c229cdc4a31cb8a7</outgoing><outgoing>Id_4335235502b76395</outgoing></exclusiveGateway>
+    <exclusiveGateway id="Id_accf3bb5a09cc968" name="" gatewayDirection="Converging">
+      <documentation />
+      <extensionElements>
+        <bizagi:BizagiExtensions>
+          <bizagi:BizagiProperties>
+            <bizagi:BizagiProperty name="bgColor" value="#FFFFCC" />
+            <bizagi:BizagiProperty name="borderColor" value="#A6A61D" />
+            <bizagi:BizagiProperty name="textColor" value="Black" />
+            <bizagi:BizagiProperty name="textBackgroundColor" value="Transparent" />
+            <bizagi:BizagiProperty name="textDirection" value="" />
+          </bizagi:BizagiProperties>
+        </bizagi:BizagiExtensions>
+      </extensionElements>
+      <incoming>Id_af06f90cb0897447</incoming><outgoing>Id_165f176d5448cbf9</outgoing><incoming>Id_d3c400f1fbbc6e4d</incoming></exclusiveGateway>
+    <task id="Id_a8c179ccec8f770c" name="Saves the triages ">
+      <documentation />
+      <extensionElements>
+        <bizagi:BizagiExtensions>
+          <bizagi:BizagiProperties>
+            <bizagi:BizagiProperty name="bgColor" value="#ECEFFF" />
+            <bizagi:BizagiProperty name="borderColor" value="#03689A" />
+            <bizagi:BizagiProperty name="textColor" value="Black" />
+            <bizagi:BizagiProperty name="textBackgroundColor" value="Transparent" />
+            <bizagi:BizagiProperty name="textDirection" value="" />
+          </bizagi:BizagiProperties>
+        </bizagi:BizagiExtensions>
+      </extensionElements>
+      <ioSpecification id="Id_94c77ce151dbb2ab">
+        <dataOutput id="Id_1ee4e02a3fc475d4">
+          <documentation />
+          <dataState id="Id_f6e7b099000a8c06" />
+        </dataOutput>
+        <dataOutput id="Id_2ad90e605d3e3675">
+          <documentation />
+          <dataState id="Id_c0fad1720c176c4b" />
+        </dataOutput>
+        <inputSet id="Id_0dfd79cc49ce60a1" />
+        <outputSet id="Id_e94a9421d49c652d">
+          <dataOutputRefs>Id_1ee4e02a3fc475d4</dataOutputRefs>
+          <dataOutputRefs>Id_2ad90e605d3e3675</dataOutputRefs>
+        </outputSet>
+      </ioSpecification>
+      <dataOutputAssociation id="Id_d8b3222a990ea486">
+        <documentation />
+        <sourceRef>Id_1ee4e02a3fc475d4</sourceRef>
+        <targetRef>Id_6c1d4283ad6b7576</targetRef>
+      </dataOutputAssociation>
+      <dataOutputAssociation id="Id_a9885efa3ee629cf">
+        <documentation />
+        <sourceRef>Id_2ad90e605d3e3675</sourceRef>
+        <targetRef>Id_bf28b24aff861323</targetRef>
+      </dataOutputAssociation>
+    <incoming>Id_c229cdc4a31cb8a7</incoming><outgoing>Id_af06f90cb0897447</outgoing></task>
+    <intermediateThrowEvent id="Id_ab593cc5ace3bc8f" name="Bad">
+      <documentation />
+      <extensionElements>
+        <bizagi:BizagiExtensions>
+          <bizagi:BizagiProperties>
+            <bizagi:BizagiProperty name="bgColor" value="#FEFAEF" />
+            <bizagi:BizagiProperty name="borderColor" value="#969149" />
+            <bizagi:BizagiProperty name="textColor" value="Black" />
+            <bizagi:BizagiProperty name="textBackgroundColor" value="Transparent" />
+            <bizagi:BizagiProperty name="textDirection" value="" />
+            <bizagi:BizagiProperty name="runtimeProperties" value="{&quot;cost&quot;:0,&quot;priority&quot;:0}" />
+          </bizagi:BizagiProperties>
+        </bizagi:BizagiExtensions>
+      </extensionElements>
+      <incoming>Id_853e8db8e3b0e3d8</incoming><outgoing>Id_b282694e3dd7de9d</outgoing></intermediateThrowEvent>
+    <intermediateThrowEvent id="Id_f2f0c781d5c6da73" name="Bad not emerfency">
+      <documentation />
+      <extensionElements>
+        <bizagi:BizagiExtensions>
+          <bizagi:BizagiProperties>
+            <bizagi:BizagiProperty name="bgColor" value="#FEFAEF" />
+            <bizagi:BizagiProperty name="borderColor" value="#969149" />
+            <bizagi:BizagiProperty name="textColor" value="Black" />
+            <bizagi:BizagiProperty name="textBackgroundColor" value="Transparent" />
+            <bizagi:BizagiProperty name="textDirection" value="" />
+            <bizagi:BizagiProperty name="runtimeProperties" value="{&quot;cost&quot;:0,&quot;priority&quot;:0}" />
+          </bizagi:BizagiProperties>
+        </bizagi:BizagiExtensions>
+      </extensionElements>
+      <incoming>Id_9149ca840f7bb4e3</incoming><outgoing>Id_df6ff72e960b009f</outgoing></intermediateThrowEvent>
+    <intermediateThrowEvent id="Id_17a8024a9ae1dc07" name="Emerfency">
+      <documentation />
+      <extensionElements>
+        <bizagi:BizagiExtensions>
+          <bizagi:BizagiProperties>
+            <bizagi:BizagiProperty name="bgColor" value="#FEFAEF" />
+            <bizagi:BizagiProperty name="borderColor" value="#969149" />
+            <bizagi:BizagiProperty name="textColor" value="Black" />
+            <bizagi:BizagiProperty name="textBackgroundColor" value="Transparent" />
+            <bizagi:BizagiProperty name="textDirection" value="" />
+            <bizagi:BizagiProperty name="runtimeProperties" value="{&quot;cost&quot;:0,&quot;priority&quot;:0}" />
+          </bizagi:BizagiProperties>
+        </bizagi:BizagiExtensions>
+      </extensionElements>
+      <incoming>Id_fe480e03ce3c5d2f</incoming><outgoing>Id_5536780d1b1f70d9</outgoing></intermediateThrowEvent>
+    <intermediateThrowEvent id="Id_d40b242c9d255e16" name="Deceased">
+      <documentation />
+      <extensionElements>
+        <bizagi:BizagiExtensions>
+          <bizagi:BizagiProperties>
+            <bizagi:BizagiProperty name="bgColor" value="#FEFAEF" />
+            <bizagi:BizagiProperty name="borderColor" value="#969149" />
+            <bizagi:BizagiProperty name="textColor" value="Black" />
+            <bizagi:BizagiProperty name="textBackgroundColor" value="Transparent" />
+            <bizagi:BizagiProperty name="textDirection" value="" />
+            <bizagi:BizagiProperty name="runtimeProperties" value="{&quot;cost&quot;:0,&quot;priority&quot;:0}" />
+          </bizagi:BizagiProperties>
+        </bizagi:BizagiExtensions>
+      </extensionElements>
+      <incoming>Id_fde3a48d1c343567</incoming><outgoing>Id_cdf24350654e4351</outgoing></intermediateThrowEvent>
+    <task id="Id_789b5e1cf2e190c9" name="Invisible Task">
+      <documentation />
+      <extensionElements>
+        <bizagi:BizagiExtensions>
+          <bizagi:BizagiProperties>
+            <bizagi:BizagiProperty name="bgColor" value="#ECEFFF" />
+            <bizagi:BizagiProperty name="borderColor" value="#03689A" />
+            <bizagi:BizagiProperty name="textColor" value="Black" />
+            <bizagi:BizagiProperty name="textBackgroundColor" value="Transparent" />
+            <bizagi:BizagiProperty name="textDirection" value="" />
+          </bizagi:BizagiProperties>
+        </bizagi:BizagiExtensions>
+      </extensionElements>
+      <incoming>Id_4335235502b76395</incoming><outgoing>Id_d3c400f1fbbc6e4d</outgoing></task>
+    <sequenceFlow id="Id_2379aa145503926c" sourceRef="Id_cf2b68db9d934079" targetRef="Id_500b9fe11f0b9051">
+      <documentation />
+      <extensionElements>
+        <bizagi:BizagiExtensions>
+          <bizagi:BizagiProperties>
+            <bizagi:BizagiProperty name="bgColor" value="White" />
+            <bizagi:BizagiProperty name="borderColor" value="#000000" />
+            <bizagi:BizagiProperty name="textColor" value="Black" />
+            <bizagi:BizagiProperty name="textBackgroundColor" value="Transparent" />
+            <bizagi:BizagiProperty name="textDirection" value="" />
+          </bizagi:BizagiProperties>
+        </bizagi:BizagiExtensions>
+      </extensionElements>
+    </sequenceFlow>
+    <sequenceFlow id="Id_2e64610ddafd4400" sourceRef="Id_500b9fe11f0b9051" targetRef="Id_15d11332fecaf44e">
+      <documentation />
+      <extensionElements>
+        <bizagi:BizagiExtensions>
+          <bizagi:BizagiProperties>
+            <bizagi:BizagiProperty name="bgColor" value="White" />
+            <bizagi:BizagiProperty name="borderColor" value="#000000" />
+            <bizagi:BizagiProperty name="textColor" value="Black" />
+            <bizagi:BizagiProperty name="textBackgroundColor" value="Transparent" />
+            <bizagi:BizagiProperty name="textDirection" value="" />
+          </bizagi:BizagiProperties>
+        </bizagi:BizagiExtensions>
+      </extensionElements>
+    </sequenceFlow>
+    <sequenceFlow id="Id_fcb2a83e9673b9c6" sourceRef="Id_15d11332fecaf44e" targetRef="Id_6aaab091c93acaa4">
+      <documentation />
+      <extensionElements>
+        <bizagi:BizagiExtensions>
+          <bizagi:BizagiProperties>
+            <bizagi:BizagiProperty name="bgColor" value="White" />
+            <bizagi:BizagiProperty name="borderColor" value="#000000" />
+            <bizagi:BizagiProperty name="textColor" value="Black" />
+            <bizagi:BizagiProperty name="textBackgroundColor" value="Transparent" />
+            <bizagi:BizagiProperty name="textDirection" value="" />
+          </bizagi:BizagiProperties>
+        </bizagi:BizagiExtensions>
+      </extensionElements>
+    </sequenceFlow>
+    <sequenceFlow id="Id_def38ff1df0ddbbe" sourceRef="Id_6aaab091c93acaa4" targetRef="Id_06e8222390782ad7">
+      <documentation />
+      <extensionElements>
+        <bizagi:BizagiExtensions>
+          <bizagi:BizagiProperties>
+            <bizagi:BizagiProperty name="bgColor" value="White" />
+            <bizagi:BizagiProperty name="borderColor" value="#000000" />
+            <bizagi:BizagiProperty name="textColor" value="Black" />
+            <bizagi:BizagiProperty name="textBackgroundColor" value="Transparent" />
+            <bizagi:BizagiProperty name="textDirection" value="" />
+          </bizagi:BizagiProperties>
+        </bizagi:BizagiExtensions>
+      </extensionElements>
+    </sequenceFlow>
+    <sequenceFlow id="Id_defb0bfbc7c5e6aa" name="" sourceRef="Id_06e8222390782ad7" targetRef="Id_327e5ec56043b07b">
+      <documentation />
+      <extensionElements>
+        <bizagi:BizagiExtensions>
+          <bizagi:BizagiProperties>
+            <bizagi:BizagiProperty name="bgColor" value="White" />
+            <bizagi:BizagiProperty name="borderColor" value="#000000" />
+            <bizagi:BizagiProperty name="textColor" value="Black" />
+            <bizagi:BizagiProperty name="textBackgroundColor" value="Transparent" />
+            <bizagi:BizagiProperty name="textDirection" value="" />
+          </bizagi:BizagiProperties>
+        </bizagi:BizagiExtensions>
+      </extensionElements>
+    </sequenceFlow>
+    <sequenceFlow id="Id_b04868b63404a08b" name="found" sourceRef="Id_327e5ec56043b07b" targetRef="Id_44954b8f717630a2">
+      <documentation />
+      <extensionElements>
+        <bizagi:BizagiExtensions>
+          <bizagi:BizagiProperties>
+            <bizagi:BizagiProperty name="bgColor" value="White" />
+            <bizagi:BizagiProperty name="borderColor" value="#000000" />
+            <bizagi:BizagiProperty name="textColor" value="Black" />
+            <bizagi:BizagiProperty name="textBackgroundColor" value="Transparent" />
+            <bizagi:BizagiProperty name="textDirection" value="" />
+          </bizagi:BizagiProperties>
+        </bizagi:BizagiExtensions>
+      </extensionElements>
+      <conditionExpression id="Id_5bbfb7d47d9e09b5" />
+    </sequenceFlow>
+    <sequenceFlow id="Id_bc3a1e1bfbf50edc" sourceRef="Id_327e5ec56043b07b" targetRef="Id_6c28c88349100b0c">
+      <documentation />
+      <extensionElements>
+        <bizagi:BizagiExtensions>
+          <bizagi:BizagiProperties>
+            <bizagi:BizagiProperty name="bgColor" value="White" />
+            <bizagi:BizagiProperty name="borderColor" value="#000000" />
+            <bizagi:BizagiProperty name="textColor" value="Black" />
+            <bizagi:BizagiProperty name="textBackgroundColor" value="Transparent" />
+            <bizagi:BizagiProperty name="textDirection" value="" />
+          </bizagi:BizagiProperties>
+        </bizagi:BizagiExtensions>
+      </extensionElements>
+      <conditionExpression id="Id_fd4ce88aab974de3" />
+    </sequenceFlow>
+    <sequenceFlow id="Id_d6a313c53c30cc1c" sourceRef="Id_44954b8f717630a2" targetRef="Id_38ed93243a45433b">
+      <documentation />
+      <extensionElements>
+        <bizagi:BizagiExtensions>
+          <bizagi:BizagiProperties>
+            <bizagi:BizagiProperty name="bgColor" value="White" />
+            <bizagi:BizagiProperty name="borderColor" value="#000000" />
+            <bizagi:BizagiProperty name="textColor" value="Black" />
+            <bizagi:BizagiProperty name="textBackgroundColor" value="Transparent" />
+            <bizagi:BizagiProperty name="textDirection" value="" />
+          </bizagi:BizagiProperties>
+        </bizagi:BizagiExtensions>
+      </extensionElements>
+    </sequenceFlow>
+    <sequenceFlow id="Id_20560428915e2b7b" sourceRef="Id_38ed93243a45433b" targetRef="Id_858a03c913f5eb5a">
+      <documentation />
+      <extensionElements>
+        <bizagi:BizagiExtensions>
+          <bizagi:BizagiProperties>
+            <bizagi:BizagiProperty name="bgColor" value="White" />
+            <bizagi:BizagiProperty name="borderColor" value="#000000" />
+            <bizagi:BizagiProperty name="textColor" value="Black" />
+            <bizagi:BizagiProperty name="textBackgroundColor" value="Transparent" />
+            <bizagi:BizagiProperty name="textDirection" value="" />
+          </bizagi:BizagiProperties>
+        </bizagi:BizagiExtensions>
+      </extensionElements>
+      <conditionExpression id="Id_3b2c9272945988d5" />
+    </sequenceFlow>
+    <sequenceFlow id="Id_e701b97c1df2e275" sourceRef="Id_858a03c913f5eb5a" targetRef="Id_628ca1b0047726d1">
+      <documentation />
+      <extensionElements>
+        <bizagi:BizagiExtensions>
+          <bizagi:BizagiProperties>
+            <bizagi:BizagiProperty name="bgColor" value="White" />
+            <bizagi:BizagiProperty name="borderColor" value="#000000" />
+            <bizagi:BizagiProperty name="textColor" value="Black" />
+            <bizagi:BizagiProperty name="textBackgroundColor" value="Transparent" />
+            <bizagi:BizagiProperty name="textDirection" value="" />
+          </bizagi:BizagiProperties>
+        </bizagi:BizagiExtensions>
+      </extensionElements>
+    </sequenceFlow>
+    <sequenceFlow id="Id_853e8db8e3b0e3d8" name="" sourceRef="Id_628ca1b0047726d1" targetRef="Id_ab593cc5ace3bc8f">
+      <documentation />
+      <extensionElements>
+        <bizagi:BizagiExtensions>
+          <bizagi:BizagiProperties>
+            <bizagi:BizagiProperty name="bgColor" value="White" />
+            <bizagi:BizagiProperty name="borderColor" value="#000000" />
+            <bizagi:BizagiProperty name="textColor" value="Black" />
+            <bizagi:BizagiProperty name="textBackgroundColor" value="Transparent" />
+            <bizagi:BizagiProperty name="textDirection" value="" />
+          </bizagi:BizagiProperties>
+        </bizagi:BizagiExtensions>
+      </extensionElements>
+      <conditionExpression id="Id_97fb02cc58d269cd" />
+    </sequenceFlow>
+    <sequenceFlow id="Id_b282694e3dd7de9d" sourceRef="Id_ab593cc5ace3bc8f" targetRef="Id_41bf8d2106cecf51">
+      <documentation />
+      <extensionElements>
+        <bizagi:BizagiExtensions>
+          <bizagi:BizagiProperties>
+            <bizagi:BizagiProperty name="bgColor" value="White" />
+            <bizagi:BizagiProperty name="borderColor" value="#000000" />
+            <bizagi:BizagiProperty name="textColor" value="Black" />
+            <bizagi:BizagiProperty name="textBackgroundColor" value="Transparent" />
+            <bizagi:BizagiProperty name="textDirection" value="" />
+          </bizagi:BizagiProperties>
+        </bizagi:BizagiExtensions>
+      </extensionElements>
+    </sequenceFlow>
+    <sequenceFlow id="Id_9149ca840f7bb4e3" sourceRef="Id_628ca1b0047726d1" targetRef="Id_f2f0c781d5c6da73">
+      <documentation />
+      <extensionElements>
+        <bizagi:BizagiExtensions>
+          <bizagi:BizagiProperties>
+            <bizagi:BizagiProperty name="bgColor" value="White" />
+            <bizagi:BizagiProperty name="borderColor" value="#000000" />
+            <bizagi:BizagiProperty name="textColor" value="Black" />
+            <bizagi:BizagiProperty name="textBackgroundColor" value="Transparent" />
+            <bizagi:BizagiProperty name="textDirection" value="" />
+          </bizagi:BizagiProperties>
+        </bizagi:BizagiExtensions>
+      </extensionElements>
+      <conditionExpression id="Id_d16eba7807f020c3" />
+    </sequenceFlow>
+    <sequenceFlow id="Id_df6ff72e960b009f" sourceRef="Id_f2f0c781d5c6da73" targetRef="Id_41bf8d2106cecf51">
+      <documentation />
+      <extensionElements>
+        <bizagi:BizagiExtensions>
+          <bizagi:BizagiProperties>
+            <bizagi:BizagiProperty name="bgColor" value="White" />
+            <bizagi:BizagiProperty name="borderColor" value="#000000" />
+            <bizagi:BizagiProperty name="textColor" value="Black" />
+            <bizagi:BizagiProperty name="textBackgroundColor" value="Transparent" />
+            <bizagi:BizagiProperty name="textDirection" value="" />
+          </bizagi:BizagiProperties>
+        </bizagi:BizagiExtensions>
+      </extensionElements>
+    </sequenceFlow>
+    <sequenceFlow id="Id_68f5653c89322882" sourceRef="Id_6c28c88349100b0c" targetRef="Id_38ed93243a45433b">
+      <documentation />
+      <extensionElements>
+        <bizagi:BizagiExtensions>
+          <bizagi:BizagiProperties>
+            <bizagi:BizagiProperty name="bgColor" value="White" />
+            <bizagi:BizagiProperty name="borderColor" value="#000000" />
+            <bizagi:BizagiProperty name="textColor" value="Black" />
+            <bizagi:BizagiProperty name="textBackgroundColor" value="Transparent" />
+            <bizagi:BizagiProperty name="textDirection" value="" />
+          </bizagi:BizagiProperties>
+        </bizagi:BizagiExtensions>
+      </extensionElements>
+    </sequenceFlow>
+    <sequenceFlow id="Id_fe480e03ce3c5d2f" sourceRef="Id_628ca1b0047726d1" targetRef="Id_17a8024a9ae1dc07">
+      <documentation />
+      <extensionElements>
+        <bizagi:BizagiExtensions>
+          <bizagi:BizagiProperties>
+            <bizagi:BizagiProperty name="bgColor" value="White" />
+            <bizagi:BizagiProperty name="borderColor" value="#000000" />
+            <bizagi:BizagiProperty name="textColor" value="Black" />
+            <bizagi:BizagiProperty name="textBackgroundColor" value="Transparent" />
+            <bizagi:BizagiProperty name="textDirection" value="" />
+          </bizagi:BizagiProperties>
+        </bizagi:BizagiExtensions>
+      </extensionElements>
+      <conditionExpression id="Id_82c377a530648e5d" />
+    </sequenceFlow>
+    <sequenceFlow id="Id_fde3a48d1c343567" sourceRef="Id_628ca1b0047726d1" targetRef="Id_d40b242c9d255e16">
+      <documentation />
+      <extensionElements>
+        <bizagi:BizagiExtensions>
+          <bizagi:BizagiProperties>
+            <bizagi:BizagiProperty name="bgColor" value="White" />
+            <bizagi:BizagiProperty name="borderColor" value="#000000" />
+            <bizagi:BizagiProperty name="textColor" value="Black" />
+            <bizagi:BizagiProperty name="textBackgroundColor" value="Transparent" />
+            <bizagi:BizagiProperty name="textDirection" value="" />
+          </bizagi:BizagiProperties>
+        </bizagi:BizagiExtensions>
+      </extensionElements>
+      <conditionExpression id="Id_8332c4afc3f42f70" />
+    </sequenceFlow>
+    <sequenceFlow id="Id_5536780d1b1f70d9" sourceRef="Id_17a8024a9ae1dc07" targetRef="Id_41bf8d2106cecf51">
+      <documentation />
+      <extensionElements>
+        <bizagi:BizagiExtensions>
+          <bizagi:BizagiProperties>
+            <bizagi:BizagiProperty name="bgColor" value="White" />
+            <bizagi:BizagiProperty name="borderColor" value="#000000" />
+            <bizagi:BizagiProperty name="textColor" value="Black" />
+            <bizagi:BizagiProperty name="textBackgroundColor" value="Transparent" />
+            <bizagi:BizagiProperty name="textDirection" value="" />
+          </bizagi:BizagiProperties>
+        </bizagi:BizagiExtensions>
+      </extensionElements>
+    </sequenceFlow>
+    <sequenceFlow id="Id_cdf24350654e4351" sourceRef="Id_d40b242c9d255e16" targetRef="Id_41bf8d2106cecf51">
+      <documentation />
+      <extensionElements>
+        <bizagi:BizagiExtensions>
+          <bizagi:BizagiProperties>
+            <bizagi:BizagiProperty name="bgColor" value="White" />
+            <bizagi:BizagiProperty name="borderColor" value="#000000" />
+            <bizagi:BizagiProperty name="textColor" value="Black" />
+            <bizagi:BizagiProperty name="textBackgroundColor" value="Transparent" />
+            <bizagi:BizagiProperty name="textDirection" value="" />
+          </bizagi:BizagiProperties>
+        </bizagi:BizagiExtensions>
+      </extensionElements>
+    </sequenceFlow>
+    <sequenceFlow id="Id_be76899251087e22" sourceRef="Id_41bf8d2106cecf51" targetRef="Id_28f3d5ac67fd1e7c">
+      <documentation />
+      <extensionElements>
+        <bizagi:BizagiExtensions>
+          <bizagi:BizagiProperties>
+            <bizagi:BizagiProperty name="bgColor" value="White" />
+            <bizagi:BizagiProperty name="borderColor" value="#000000" />
+            <bizagi:BizagiProperty name="textColor" value="Black" />
+            <bizagi:BizagiProperty name="textBackgroundColor" value="Transparent" />
+            <bizagi:BizagiProperty name="textDirection" value="" />
+          </bizagi:BizagiProperties>
+        </bizagi:BizagiExtensions>
+      </extensionElements>
+      <conditionExpression id="Id_24a4297205001fc6" />
+    </sequenceFlow>
+    <sequenceFlow id="Id_f63fbf800688f089" sourceRef="Id_28f3d5ac67fd1e7c" targetRef="Id_5c1da891a72e9a63">
+      <documentation />
+      <extensionElements>
+        <bizagi:BizagiExtensions>
+          <bizagi:BizagiProperties>
+            <bizagi:BizagiProperty name="bgColor" value="White" />
+            <bizagi:BizagiProperty name="borderColor" value="#000000" />
+            <bizagi:BizagiProperty name="textColor" value="Black" />
+            <bizagi:BizagiProperty name="textBackgroundColor" value="Transparent" />
+            <bizagi:BizagiProperty name="textDirection" value="" />
+          </bizagi:BizagiProperties>
+        </bizagi:BizagiExtensions>
+      </extensionElements>
+    </sequenceFlow>
+    <sequenceFlow id="Id_c229cdc4a31cb8a7" name="Save" sourceRef="Id_5c1da891a72e9a63" targetRef="Id_a8c179ccec8f770c">
+      <documentation />
+      <extensionElements>
+        <bizagi:BizagiExtensions>
+          <bizagi:BizagiProperties>
+            <bizagi:BizagiProperty name="bgColor" value="White" />
+            <bizagi:BizagiProperty name="borderColor" value="#000000" />
+            <bizagi:BizagiProperty name="textColor" value="Black" />
+            <bizagi:BizagiProperty name="textBackgroundColor" value="Transparent" />
+            <bizagi:BizagiProperty name="textDirection" value="" />
+          </bizagi:BizagiProperties>
+        </bizagi:BizagiExtensions>
+      </extensionElements>
+      <conditionExpression id="Id_fe063f8884bca107" />
+    </sequenceFlow>
+    <sequenceFlow id="Id_af06f90cb0897447" sourceRef="Id_a8c179ccec8f770c" targetRef="Id_accf3bb5a09cc968">
+      <documentation />
+      <extensionElements>
+        <bizagi:BizagiExtensions>
+          <bizagi:BizagiProperties>
+            <bizagi:BizagiProperty name="bgColor" value="White" />
+            <bizagi:BizagiProperty name="borderColor" value="#000000" />
+            <bizagi:BizagiProperty name="textColor" value="Black" />
+            <bizagi:BizagiProperty name="textBackgroundColor" value="Transparent" />
+            <bizagi:BizagiProperty name="textDirection" value="" />
+          </bizagi:BizagiProperties>
+        </bizagi:BizagiExtensions>
+      </extensionElements>
+    </sequenceFlow>
+    <sequenceFlow id="Id_165f176d5448cbf9" sourceRef="Id_accf3bb5a09cc968" targetRef="Id_df42544cc8026722">
+      <documentation />
+      <extensionElements>
+        <bizagi:BizagiExtensions>
+          <bizagi:BizagiProperties>
+            <bizagi:BizagiProperty name="bgColor" value="White" />
+            <bizagi:BizagiProperty name="borderColor" value="#000000" />
+            <bizagi:BizagiProperty name="textColor" value="Black" />
+            <bizagi:BizagiProperty name="textBackgroundColor" value="Transparent" />
+            <bizagi:BizagiProperty name="textDirection" value="" />
+          </bizagi:BizagiProperties>
+        </bizagi:BizagiExtensions>
+      </extensionElements>
+      <conditionExpression id="Id_8e9f80ef3b923e1c" />
+    </sequenceFlow>
+    <sequenceFlow id="Id_4335235502b76395" sourceRef="Id_5c1da891a72e9a63" targetRef="Id_789b5e1cf2e190c9">
+      <documentation />
+      <extensionElements>
+        <bizagi:BizagiExtensions>
+          <bizagi:BizagiProperties>
+            <bizagi:BizagiProperty name="bgColor" value="White" />
+            <bizagi:BizagiProperty name="borderColor" value="#000000" />
+            <bizagi:BizagiProperty name="textColor" value="Black" />
+            <bizagi:BizagiProperty name="textBackgroundColor" value="Transparent" />
+            <bizagi:BizagiProperty name="textDirection" value="" />
+          </bizagi:BizagiProperties>
+        </bizagi:BizagiExtensions>
+      </extensionElements>
+      <conditionExpression id="Id_a300708dc65c4d81" />
+    </sequenceFlow>
+    <sequenceFlow id="Id_d3c400f1fbbc6e4d" sourceRef="Id_789b5e1cf2e190c9" targetRef="Id_accf3bb5a09cc968">
+      <documentation />
+      <extensionElements>
+        <bizagi:BizagiExtensions>
+          <bizagi:BizagiProperties>
+            <bizagi:BizagiProperty name="bgColor" value="White" />
+            <bizagi:BizagiProperty name="borderColor" value="#000000" />
+            <bizagi:BizagiProperty name="textColor" value="Black" />
+            <bizagi:BizagiProperty name="textBackgroundColor" value="Transparent" />
+            <bizagi:BizagiProperty name="textDirection" value="" />
+          </bizagi:BizagiProperties>
+        </bizagi:BizagiExtensions>
+      </extensionElements>
+    </sequenceFlow>
+    <association id="Id_7bc1de44d1a0148e" sourceRef="Id_47057f9f9de89e6b" targetRef="Id_06e8222390782ad7">
+      <extensionElements>
+        <bizagi:BizagiExtensions>
+          <bizagi:BizagiProperties>
+            <bizagi:BizagiProperty name="bgColor" value="White" />
+            <bizagi:BizagiProperty name="borderColor" value="#000000" />
+            <bizagi:BizagiProperty name="textColor" value="Black" />
+            <bizagi:BizagiProperty name="textBackgroundColor" value="Transparent" />
+            <bizagi:BizagiProperty name="textDirection" value="" />
+          </bizagi:BizagiProperties>
+        </bizagi:BizagiExtensions>
+      </extensionElements>
+    </association>
+    <association id="Id_24aa63f0de879f28" sourceRef="Id_a8c179ccec8f770c" targetRef="Id_6c1d4283ad6b7576">
+      <extensionElements>
+        <bizagi:BizagiExtensions>
+          <bizagi:BizagiProperties>
+            <bizagi:BizagiProperty name="bgColor" value="White" />
+            <bizagi:BizagiProperty name="borderColor" value="#000000" />
+            <bizagi:BizagiProperty name="textColor" value="Black" />
+            <bizagi:BizagiProperty name="textBackgroundColor" value="Transparent" />
+            <bizagi:BizagiProperty name="textDirection" value="" />
+          </bizagi:BizagiProperties>
+        </bizagi:BizagiExtensions>
+      </extensionElements>
+    </association>
+    <association id="Id_62eebd967d444e38" sourceRef="Id_a8c179ccec8f770c" targetRef="Id_bf28b24aff861323">
+      <extensionElements>
+        <bizagi:BizagiExtensions>
+          <bizagi:BizagiProperties>
+            <bizagi:BizagiProperty name="bgColor" value="White" />
+            <bizagi:BizagiProperty name="borderColor" value="#000000" />
+            <bizagi:BizagiProperty name="textColor" value="Black" />
+            <bizagi:BizagiProperty name="textBackgroundColor" value="Transparent" />
+            <bizagi:BizagiProperty name="textDirection" value="" />
+          </bizagi:BizagiProperties>
+        </bizagi:BizagiExtensions>
+      </extensionElements>
+    </association>
+  <dataObject id="Id_75718aa383d7f089" name="Triage Assessment" /></process>
+  <collaboration id="Id_07dc5b4f74060b3f" name="65">
+    <documentation />
+    <participant id="Id_9fc0cf5d43a67bd7" name="Main Process" processRef="Id_116ebeb6ea43d5ae">
+      <documentation />
+      <extensionElements>
+        <bizagi:BizagiExtensions>
+          <bizagi:BizagiProperties>
+            <bizagi:BizagiProperty name="bgColor" value="#FFFFFF" />
+            <bizagi:BizagiProperty name="borderColor" value="#000000" />
+            <bizagi:BizagiProperty name="textColor" value="Black" />
+            <bizagi:BizagiProperty name="textBackgroundColor" value="Transparent" />
+            <bizagi:BizagiProperty name="textDirection" value="" />
+            <bizagi:BizagiProperty name="isMainParticipant" />
+          </bizagi:BizagiProperties>
+        </bizagi:BizagiExtensions>
+      </extensionElements>
+    </participant>
+    <participant id="Id_fbd43003a80a95f9" name="Emergency room Triage" processRef="Id_7184a4be8e9f2162">
+      <documentation />
+      <extensionElements>
+        <bizagi:BizagiExtensions>
+          <bizagi:BizagiProperties>
+            <bizagi:BizagiProperty name="bgColor" value="#FFFFFF" />
+            <bizagi:BizagiProperty name="borderColor" value="#000000" />
+            <bizagi:BizagiProperty name="textColor" value="Black" />
+            <bizagi:BizagiProperty name="textBackgroundColor" value="Transparent" />
+            <bizagi:BizagiProperty name="textDirection" value="" />
+          </bizagi:BizagiProperties>
+        </bizagi:BizagiExtensions>
+      </extensionElements>
+    </participant>
+  </collaboration>
+  <bpmndi:BPMNDiagram id="Id_713458bf94320291">
+    <bpmndi:BPMNPlane id="Id_5e97205322f85dd8" bpmnElement="Id_07dc5b4f74060b3f">
+      <di:extension />
+      <bpmndi:BPMNShape id="Id_7320d1d1009f5eae" bpmnElement="Id_9fc0cf5d43a67bd7" isHorizontal="true">
+        <di:extension />
+        <dc:Bounds x="30" y="30" width="700" height="350" />
+        <bpmndi:BPMNLabel id="Id_871ae2b67956d024" labelStyle="Id_7572099a80dfd315">
+          <di:extension />
+          <dc:Bounds x="0" y="0" width="0" height="0" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Id_9a447222cc4c3558" bpmnElement="Id_fbd43003a80a95f9" isHorizontal="true">
+        <di:extension />
+        <dc:Bounds x="36" y="23" width="832" height="598" />
+        <bpmndi:BPMNLabel id="Id_00f97e320e637dbf" labelStyle="Id_755db59b9e8fb2c0">
+          <di:extension />
+          <dc:Bounds x="0" y="0" width="0" height="0" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Id_ae29bae5aaf99286" bpmnElement="Id_1218e145561f7ef2" isHorizontal="true">
+        <di:extension />
+        <dc:Bounds x="50" y="23" width="782" height="121" />
+        <bpmndi:BPMNLabel id="Id_54fc5f3259633fac" labelStyle="Id_22e26cd420e86ac9">
+          <di:extension />
+          <dc:Bounds x="0" y="0" width="0" height="0" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Id_c347f6835d380d35" bpmnElement="Id_b635bd0e046f2ecb" isHorizontal="true">
+        <di:extension />
+        <dc:Bounds x="50" y="144" width="782" height="477" />
+        <bpmndi:BPMNLabel id="Id_9d7d8910b985ab3e" labelStyle="Id_b56f18ab83ff23c6">
+          <di:extension />
+          <dc:Bounds x="0" y="0" width="0" height="0" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Id_e479709574a6ab09" bpmnElement="Id_47057f9f9de89e6b">
+        <di:extension />
+        <dc:Bounds x="484" y="295" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Id_fd5e88aea4485588" bpmnElement="Id_6c1d4283ad6b7576">
+        <di:extension />
+        <dc:Bounds x="647" y="342" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Id_d14020a064ac8ed9" bpmnElement="Id_bf28b24aff861323">
+        <di:extension />
+        <dc:Bounds x="526" y="377" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Id_9b64e09340d9c84e" bpmnElement="Id_cf2b68db9d934079">
+        <di:extension />
+        <dc:Bounds x="123" y="72" width="30" height="30" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Id_aab77ee45ac66f3e" bpmnElement="Id_15d11332fecaf44e">
+        <di:extension />
+        <dc:Bounds x="176" y="47" width="117" height="80" />
+        <bpmndi:BPMNLabel id="Id_069a1d8611af230f" labelStyle="Id_dbae3c94c350afc7">
+          <di:extension />
+          <dc:Bounds x="0" y="0" width="0" height="0" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Id_1340b5829aa88556" bpmnElement="Id_44954b8f717630a2">
+        <di:extension />
+        <dc:Bounds x="272" y="340" width="109" height="63" />
+        <bpmndi:BPMNLabel id="Id_045f0b1a1eeef52a" labelStyle="Id_81170c74376bca51">
+          <di:extension />
+          <dc:Bounds x="0" y="0" width="0" height="0" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Id_2f1088ab2ccfc692" bpmnElement="Id_500b9fe11f0b9051">
+        <di:extension />
+        <dc:Bounds x="140" y="229" width="96" height="85" />
+        <bpmndi:BPMNLabel id="Id_5b44f018bd778c87" labelStyle="Id_e6f40c0d6dfe0acb">
+          <di:extension />
+          <dc:Bounds x="0" y="0" width="0" height="0" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Id_881c0c8ba018243c" bpmnElement="Id_df42544cc8026722">
+        <di:extension />
+        <dc:Bounds x="414" y="474" width="30" height="30" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Id_70a635510b90f4d0" bpmnElement="Id_6aaab091c93acaa4">
+        <di:extension />
+        <dc:Bounds x="340" y="53" width="98" height="84" />
+        <bpmndi:BPMNLabel id="Id_ef355757933125d5" labelStyle="Id_109811f1a41de471">
+          <di:extension />
+          <dc:Bounds x="0" y="0" width="0" height="0" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Id_24d9169472481c21" bpmnElement="Id_06e8222390782ad7">
+        <di:extension />
+        <dc:Bounds x="331.99996948242188" y="184" width="114" height="69" />
+        <bpmndi:BPMNLabel id="Id_898d24a833bab82e" labelStyle="Id_4212320758230d4e">
+          <di:extension />
+          <dc:Bounds x="0" y="0" width="0" height="0" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Id_5144760b52183f95" bpmnElement="Id_327e5ec56043b07b">
+        <di:extension />
+        <dc:Bounds x="171" y="390" width="40" height="40" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Id_9bfd024d9e2c5a0f" bpmnElement="Id_38ed93243a45433b">
+        <di:extension />
+        <dc:Bounds x="434" y="383" width="40" height="40" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Id_d9b268a6fe33d36e" bpmnElement="Id_858a03c913f5eb5a">
+        <di:extension />
+        <dc:Bounds x="460" y="58" width="133" height="52" />
+        <bpmndi:BPMNLabel id="Id_287e327aa055a909" labelStyle="Id_07caa5682fcbdef1">
+          <di:extension />
+          <dc:Bounds x="0" y="0" width="0" height="0" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Id_498d815cf162831b" bpmnElement="Id_628ca1b0047726d1">
+        <di:extension />
+        <dc:Bounds x="653" y="64" width="40" height="40" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Id_9494d8bc5c41397c" bpmnElement="Id_41bf8d2106cecf51">
+        <di:extension />
+        <dc:Bounds x="673" y="268" width="40" height="40" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Id_dac3b75b6bf0f0b6" bpmnElement="Id_6c28c88349100b0c">
+        <di:extension />
+        <dc:Bounds x="251" y="430" width="136" height="64" />
+        <bpmndi:BPMNLabel id="Id_966bf71b545d3cd2" labelStyle="Id_8f68963acc5dcf3b">
+          <di:extension />
+          <dc:Bounds x="0" y="0" width="0" height="0" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Id_97107e8a3dd2b62a" bpmnElement="Id_28f3d5ac67fd1e7c">
+        <di:extension />
+        <dc:Bounds x="749" y="338" width="90" height="60" />
+        <bpmndi:BPMNLabel id="Id_70ed248736de25a1" labelStyle="Id_46e0d2b193b327a3">
+          <di:extension />
+          <dc:Bounds x="0" y="0" width="0" height="0" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Id_42e04ef752fe7dc8" bpmnElement="Id_5c1da891a72e9a63">
+        <di:extension />
+        <dc:Bounds x="774" y="469" width="40" height="40" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Id_a5b231e027d1e486" bpmnElement="Id_accf3bb5a09cc968">
+        <di:extension />
+        <dc:Bounds x="490" y="469" width="40" height="40" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Id_3f21e8a766a75586" bpmnElement="Id_a8c179ccec8f770c">
+        <di:extension />
+        <dc:Bounds x="596" y="465" width="108" height="48" />
+        <bpmndi:BPMNLabel id="Id_ad46884971f89452" labelStyle="Id_24ced4ea2297266c">
+          <di:extension />
+          <dc:Bounds x="0" y="0" width="0" height="0" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Id_4ec44d3082bb011d" bpmnElement="Id_ab593cc5ace3bc8f">
+        <di:extension />
+        <dc:Bounds x="543" y="204" width="30" height="30" />
+        <bpmndi:BPMNLabel id="Id_1137cb4f215fcece" labelStyle="Id_919c82604694be68">
+          <di:extension />
+          <dc:Bounds x="513" y="242" width="90" height="30" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Id_fb9fbde8b89fa3af" bpmnElement="Id_f2f0c781d5c6da73">
+        <di:extension />
+        <dc:Bounds x="629" y="205" width="30" height="30" />
+        <bpmndi:BPMNLabel id="Id_bbcb1e87b6543e06" labelStyle="Id_aa992d694fc4e87f">
+          <di:extension />
+          <dc:Bounds x="599" y="243" width="90" height="36" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Id_4b59414c2cb08f59" bpmnElement="Id_17a8024a9ae1dc07">
+        <di:extension />
+        <dc:Bounds x="722" y="205" width="30" height="30" />
+        <bpmndi:BPMNLabel id="Id_5b8b3e2c2497d281" labelStyle="Id_74c0ffaf800d22eb">
+          <di:extension />
+          <dc:Bounds x="692" y="243" width="90" height="30" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Id_3d823fccef0a86d0" bpmnElement="Id_d40b242c9d255e16">
+        <di:extension />
+        <dc:Bounds x="821" y="204" width="30" height="30" />
+        <bpmndi:BPMNLabel id="Id_2ddc6dd911e34969" labelStyle="Id_fc5f76b97b6bfa42">
+          <di:extension />
+          <dc:Bounds x="791" y="242" width="90" height="30" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Id_9efeec200205a3e9" bpmnElement="Id_789b5e1cf2e190c9">
+        <di:extension />
+        <dc:Bounds x="605" y="552" width="90" height="60" />
+        <bpmndi:BPMNLabel id="Id_261080091ad1ae73" labelStyle="Id_84240e5438323303">
+          <di:extension />
+          <dc:Bounds x="0" y="0" width="0" height="0" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="Id_b3c0243a6f0e6793" bpmnElement="Id_def38ff1df0ddbbe">
+        <di:extension />
+        <di:waypoint x="389" y="137" />
+        <di:waypoint x="389" y="160.5" />
+        <di:waypoint x="388" y="160.5" />
+        <di:waypoint x="388" y="184" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Id_e991df07e4d4bc7b" bpmnElement="Id_defb0bfbc7c5e6aa">
+        <di:extension />
+        <di:waypoint x="388" y="253" />
+        <di:waypoint x="388" y="321.5" />
+        <di:waypoint x="250" y="321.5" />
+        <di:waypoint x="250" y="328" />
+        <di:waypoint x="191" y="328" />
+        <di:waypoint x="191" y="390" />
+        <bpmndi:BPMNLabel id="Id_ce3b713ab73fa225" labelStyle="Id_62d0f41997617340">
+          <di:extension />
+          <dc:Bounds x="0" y="0" width="0" height="0" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Id_81096b8512288339" bpmnElement="Id_b04868b63404a08b">
+        <di:extension />
+        <di:waypoint x="211" y="410" />
+        <di:waypoint x="241.5" y="410" />
+        <di:waypoint x="241.5" y="371" />
+        <di:waypoint x="272" y="371" />
+        <bpmndi:BPMNLabel id="Id_3b21db6a450c43bf" labelStyle="Id_1a6f8352f34efde9">
+          <di:extension />
+          <dc:Bounds x="204.5" y="375.5" width="90" height="30" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Id_bbc5625b8c3bab2f" bpmnElement="Id_bc3a1e1bfbf50edc">
+        <di:extension />
+        <di:waypoint x="191" y="430" />
+        <di:waypoint x="191" y="462" />
+        <di:waypoint x="251" y="462" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Id_f942a01dae4083c0" bpmnElement="Id_d6a313c53c30cc1c">
+        <di:extension />
+        <di:waypoint x="381" y="371" />
+        <di:waypoint x="407.5" y="371" />
+        <di:waypoint x="407.5" y="403" />
+        <di:waypoint x="434" y="403" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Id_4cb1b6449c8344cd" bpmnElement="Id_20560428915e2b7b">
+        <di:extension />
+        <di:waypoint x="454" y="383" />
+        <di:waypoint x="454" y="267" />
+        <di:waypoint x="526" y="267" />
+        <di:waypoint x="526" y="110" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Id_78e4a348f904b2cf" bpmnElement="Id_e701b97c1df2e275">
+        <di:extension />
+        <di:waypoint x="593" y="84" />
+        <di:waypoint x="653" y="84" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Id_be7adaa8e5b1b90e" bpmnElement="Id_853e8db8e3b0e3d8">
+        <di:extension />
+        <di:waypoint x="673" y="104" />
+        <di:waypoint x="673" y="154" />
+        <di:waypoint x="558" y="154" />
+        <di:waypoint x="558" y="204" />
+        <bpmndi:BPMNLabel id="Id_235ac8ceb77ae7c4" labelStyle="Id_a50322a22415ecc1">
+          <di:extension />
+          <dc:Bounds x="0" y="0" width="0" height="0" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Id_21d158be62237741" bpmnElement="Id_b282694e3dd7de9d">
+        <di:extension />
+        <di:waypoint x="558" y="234" />
+        <di:waypoint x="558" y="288" />
+        <di:waypoint x="673" y="288" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Id_f136776e375fb1d8" bpmnElement="Id_9149ca840f7bb4e3">
+        <di:extension />
+        <di:waypoint x="673" y="104" />
+        <di:waypoint x="673" y="151.5" />
+        <di:waypoint x="644" y="151.5" />
+        <di:waypoint x="644" y="205" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Id_aa4a3cb15d289e28" bpmnElement="Id_df6ff72e960b009f">
+        <di:extension />
+        <di:waypoint x="644" y="235" />
+        <di:waypoint x="644" y="288" />
+        <di:waypoint x="673" y="288" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Id_59ca4d84cde4fd6f" bpmnElement="Id_68f5653c89322882">
+        <di:extension />
+        <di:waypoint x="387" y="462" />
+        <di:waypoint x="454" y="462" />
+        <di:waypoint x="454" y="423" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Id_5bd9a7ead4ff5d87" bpmnElement="Id_fe480e03ce3c5d2f">
+        <di:extension />
+        <di:waypoint x="673" y="104" />
+        <di:waypoint x="673" y="154.5" />
+        <di:waypoint x="737" y="154.5" />
+        <di:waypoint x="737" y="205" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Id_eccf211fd1a1230d" bpmnElement="Id_fde3a48d1c343567">
+        <di:extension />
+        <di:waypoint x="673" y="104" />
+        <di:waypoint x="673" y="154" />
+        <di:waypoint x="836" y="154" />
+        <di:waypoint x="836" y="204" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Id_15ef831072080b56" bpmnElement="Id_5536780d1b1f70d9">
+        <di:extension />
+        <di:waypoint x="737" y="235" />
+        <di:waypoint x="737" y="251.5" />
+        <di:waypoint x="693" y="251.5" />
+        <di:waypoint x="693" y="268" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Id_95c0eaa08871c875" bpmnElement="Id_cdf24350654e4351">
+        <di:extension />
+        <di:waypoint x="821" y="219" />
+        <di:waypoint x="807.5" y="219" />
+        <di:waypoint x="807.5" y="288" />
+        <di:waypoint x="713" y="288" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Id_e104b58861565d47" bpmnElement="Id_be76899251087e22">
+        <di:extension />
+        <di:waypoint x="693" y="308" />
+        <di:waypoint x="693" y="323" />
+        <di:waypoint x="794" y="323" />
+        <di:waypoint x="794" y="338" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Id_d107cd180ef8031a" bpmnElement="Id_f63fbf800688f089">
+        <di:extension />
+        <di:waypoint x="794" y="398" />
+        <di:waypoint x="794" y="469" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Id_5008d6fdf3e7e9f1" bpmnElement="Id_c229cdc4a31cb8a7">
+        <di:extension />
+        <di:waypoint x="774" y="489" />
+        <di:waypoint x="704" y="489" />
+        <bpmndi:BPMNLabel id="Id_036f3a3bc514bded" labelStyle="Id_5a6de5b6a32520cd">
+          <di:extension />
+          <dc:Bounds x="694" y="466" width="90" height="30" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Id_5817db7b22faed5b" bpmnElement="Id_af06f90cb0897447">
+        <di:extension />
+        <di:waypoint x="596" y="489" />
+        <di:waypoint x="530" y="489" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Id_d63c920e3ba1e370" bpmnElement="Id_165f176d5448cbf9">
+        <di:extension />
+        <di:waypoint x="490" y="489" />
+        <di:waypoint x="444" y="489" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Id_ce4f2fc2995cf592" bpmnElement="Id_4335235502b76395">
+        <di:extension />
+        <di:waypoint x="794" y="509" />
+        <di:waypoint x="794" y="582" />
+        <di:waypoint x="695" y="582" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Id_c15b106959a6f03a" bpmnElement="Id_d3c400f1fbbc6e4d">
+        <di:extension />
+        <di:waypoint x="605" y="582" />
+        <di:waypoint x="510" y="582" />
+        <di:waypoint x="510" y="509" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Id_de8977984ed8ed69" bpmnElement="Id_7bc1de44d1a0148e">
+        <di:extension />
+        <di:waypoint x="484" y="320" />
+        <di:waypoint x="411" y="320" />
+        <di:waypoint x="411" y="253" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Id_69ddd836c40e086f" bpmnElement="Id_24aa63f0de879f28">
+        <di:extension />
+        <di:waypoint x="670" y="465" />
+        <di:waypoint x="670" y="427.5" />
+        <di:waypoint x="672" y="427.5" />
+        <di:waypoint x="672" y="392" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Id_7e54257f61f177ef" bpmnElement="Id_62eebd967d444e38">
+        <di:extension />
+        <di:waypoint x="629" y="465" />
+        <di:waypoint x="629" y="450" />
+        <di:waypoint x="551" y="450" />
+        <di:waypoint x="551" y="427" />
+      </bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="Id_ded007545a04f12b" bpmnElement="Id_2379aa145503926c"><di:waypoint x="138" y="87" /><di:waypoint x="188" y="271.5" /></bpmndi:BPMNEdge><bpmndi:BPMNEdge id="Id_845aa3d4dbb9e925" bpmnElement="Id_2e64610ddafd4400"><di:waypoint x="188" y="271.5" /><di:waypoint x="234.5" y="87" /></bpmndi:BPMNEdge><bpmndi:BPMNEdge id="Id_dc69fc3a67bf435d" bpmnElement="Id_fcb2a83e9673b9c6"><di:waypoint x="234.5" y="87" /><di:waypoint x="389" y="95" /></bpmndi:BPMNEdge></bpmndi:BPMNPlane>
+    <bpmndi:BPMNLabelStyle id="Id_7572099a80dfd315">
+      <dc:Font name="Segoe UI" size="10" isBold="true" isItalic="false" isUnderline="false" isStrikeThrough="false" />
+    </bpmndi:BPMNLabelStyle>
+    <bpmndi:BPMNLabelStyle id="Id_755db59b9e8fb2c0">
+      <dc:Font name="Segoe UI" size="10" isBold="true" isItalic="false" isUnderline="false" isStrikeThrough="false" />
+    </bpmndi:BPMNLabelStyle>
+    <bpmndi:BPMNLabelStyle id="Id_22e26cd420e86ac9">
+      <dc:Font name="Segoe UI" size="8" isBold="true" isItalic="false" isUnderline="false" isStrikeThrough="false" />
+    </bpmndi:BPMNLabelStyle>
+    <bpmndi:BPMNLabelStyle id="Id_b56f18ab83ff23c6">
+      <dc:Font name="Segoe UI" size="8" isBold="true" isItalic="false" isUnderline="false" isStrikeThrough="false" />
+    </bpmndi:BPMNLabelStyle>
+    <bpmndi:BPMNLabelStyle id="Id_dbae3c94c350afc7">
+      <dc:Font name="Segoe UI" size="8" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false" />
+    </bpmndi:BPMNLabelStyle>
+    <bpmndi:BPMNLabelStyle id="Id_81170c74376bca51">
+      <dc:Font name="Segoe UI" size="8" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false" />
+    </bpmndi:BPMNLabelStyle>
+    <bpmndi:BPMNLabelStyle id="Id_e6f40c0d6dfe0acb">
+      <dc:Font name="Segoe UI" size="8" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false" />
+    </bpmndi:BPMNLabelStyle>
+    <bpmndi:BPMNLabelStyle id="Id_109811f1a41de471">
+      <dc:Font name="Segoe UI" size="8" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false" />
+    </bpmndi:BPMNLabelStyle>
+    <bpmndi:BPMNLabelStyle id="Id_4212320758230d4e">
+      <dc:Font name="Segoe UI" size="8" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false" />
+    </bpmndi:BPMNLabelStyle>
+    <bpmndi:BPMNLabelStyle id="Id_07caa5682fcbdef1">
+      <dc:Font name="Segoe UI" size="8" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false" />
+    </bpmndi:BPMNLabelStyle>
+    <bpmndi:BPMNLabelStyle id="Id_8f68963acc5dcf3b">
+      <dc:Font name="Segoe UI" size="8" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false" />
+    </bpmndi:BPMNLabelStyle>
+    <bpmndi:BPMNLabelStyle id="Id_46e0d2b193b327a3">
+      <dc:Font name="Segoe UI" size="8" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false" />
+    </bpmndi:BPMNLabelStyle>
+    <bpmndi:BPMNLabelStyle id="Id_24ced4ea2297266c">
+      <dc:Font name="Segoe UI" size="8" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false" />
+    </bpmndi:BPMNLabelStyle>
+    <bpmndi:BPMNLabelStyle id="Id_919c82604694be68">
+      <dc:Font name="Segoe UI" size="8" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false" />
+    </bpmndi:BPMNLabelStyle>
+    <bpmndi:BPMNLabelStyle id="Id_aa992d694fc4e87f">
+      <dc:Font name="Segoe UI" size="8" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false" />
+    </bpmndi:BPMNLabelStyle>
+    <bpmndi:BPMNLabelStyle id="Id_74c0ffaf800d22eb">
+      <dc:Font name="Segoe UI" size="8" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false" />
+    </bpmndi:BPMNLabelStyle>
+    <bpmndi:BPMNLabelStyle id="Id_fc5f76b97b6bfa42">
+      <dc:Font name="Segoe UI" size="8" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false" />
+    </bpmndi:BPMNLabelStyle>
+    <bpmndi:BPMNLabelStyle id="Id_84240e5438323303">
+      <dc:Font name="Segoe UI" size="8" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false" />
+    </bpmndi:BPMNLabelStyle>
+    <bpmndi:BPMNLabelStyle id="Id_62d0f41997617340">
+      <dc:Font name="Segoe UI" size="8" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false" />
+    </bpmndi:BPMNLabelStyle>
+    <bpmndi:BPMNLabelStyle id="Id_1a6f8352f34efde9">
+      <dc:Font name="Segoe UI" size="8" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false" />
+    </bpmndi:BPMNLabelStyle>
+    <bpmndi:BPMNLabelStyle id="Id_a50322a22415ecc1">
+      <dc:Font name="Segoe UI" size="8" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false" />
+    </bpmndi:BPMNLabelStyle>
+    <bpmndi:BPMNLabelStyle id="Id_5a6de5b6a32520cd">
+      <dc:Font name="Segoe UI" size="8" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false" />
+    </bpmndi:BPMNLabelStyle>
+  </bpmndi:BPMNDiagram>
+</definitions>

@@ -1,0 +1,2223 @@
+{
+  "schema": "bpmndiff-pair-evaluation-v1",
+  "pair": {
+    "base_id": "63",
+    "variant": "k4_keep",
+    "k": 4,
+    "id_policy": "keep",
+    "scenario": "keep_ids",
+    "mode": "hybrid",
+    "reference": "63/reference_k4.bpmn",
+    "variant_path": "63/k4_keep.bpmn",
+    "ground_truth": "63/k4_keep.groundtruth.json"
+  },
+  "metrics": {
+    "overall": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "support": 5,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "by_change_type": {
+      "DELETE_NODE": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "MARKER_CHANGE": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "INSERT_LANE": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "GATEWAY_TYPE_CHANGE": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "INSERT_FLOW": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    }
+  },
+  "false_positives": [],
+  "false_negatives": [],
+  "normalized_keys": {
+    "predicted": [
+      {
+        "change_type": "DELETE_NODE",
+        "identity": [
+          "Id_082521f7-2373-493e-b116-ed46f8443646"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "GATEWAY_TYPE_CHANGE",
+        "identity": [
+          "Id_7a3f28d2-8c48-4551-9672-ee6753bda510"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "INSERT_FLOW",
+        "identity": [
+          "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+          "Id_b95890b5-92e4-432a-b709-a96b40733427"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "INSERT_LANE",
+        "identity": [
+          "Medical Records Clerk"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "MARKER_CHANGE",
+        "identity": [
+          "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde"
+        ],
+        "count": 1
+      }
+    ],
+    "ground_truth": [
+      {
+        "change_type": "DELETE_NODE",
+        "identity": [
+          "Id_082521f7-2373-493e-b116-ed46f8443646"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "GATEWAY_TYPE_CHANGE",
+        "identity": [
+          "Id_7a3f28d2-8c48-4551-9672-ee6753bda510"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "INSERT_FLOW",
+        "identity": [
+          "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+          "Id_b95890b5-92e4-432a-b709-a96b40733427"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "INSERT_LANE",
+        "identity": [
+          "Medical Records Clerk"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "MARKER_CHANGE",
+        "identity": [
+          "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde"
+        ],
+        "count": 1
+      }
+    ]
+  },
+  "predicted_operations": [
+    {
+      "op": "DELETE_NODE",
+      "legacy_op": "DELETE",
+      "category": 1,
+      "category_name": "Steps (tasks and events)",
+      "element": "node",
+      "before": {
+        "id": "Id_082521f7-2373-493e-b116-ed46f8443646",
+        "name": "Queries database",
+        "kind": "task",
+        "kind_label": "task",
+        "task_type": "abstract",
+        "event_definition": "none",
+        "marker": "none",
+        "attached_to": null,
+        "cancel_activity": true,
+        "lane": "System",
+        "pool": "Updates Patient Information"
+      },
+      "after": null,
+      "detail": "removed task",
+      "label": "unmatched",
+      "confidence": "high",
+      "needs_review": false,
+      "schema_version": "change-v1",
+      "change": {
+        "type": "DELETE_NODE",
+        "legacy_type": "DELETE",
+        "category": 1,
+        "category_name": "Steps (tasks and events)",
+        "element": "node",
+        "before": {
+          "id": "Id_082521f7-2373-493e-b116-ed46f8443646",
+          "name": "Queries database",
+          "kind": "task",
+          "kind_label": "task",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "attached_to": null,
+          "cancel_activity": true,
+          "lane": "System",
+          "pool": "Updates Patient Information"
+        },
+        "after": null,
+        "detail": "removed task",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [
+          {
+            "reference_node_id": "Id_082521f7-2373-493e-b116-ed46f8443646",
+            "variant_node_id": null,
+            "label": "unmatched",
+            "score": 0.0,
+            "reason": "",
+            "confidence": "high",
+            "needs_review": false
+          }
+        ],
+        "structural_context": [
+          {
+            "reference": {
+              "node_id": "Id_082521f7-2373-493e-b116-ed46f8443646",
+              "predecessor_ids": [
+                "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde"
+              ],
+              "successor_ids": [
+                "Id_b95890b5-92e4-432a-b709-a96b40733427"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": null,
+            "matched_neighbors": []
+          }
+        ],
+        "observations": [
+          {
+            "source": "alignment",
+            "description": "Alignment label: unmatched."
+          },
+          {
+            "source": "graph",
+            "description": "Direct predecessor and successor context for aligned nodes."
+          },
+          {
+            "source": "operation",
+            "description": "removed task",
+            "value": {
+              "before": {
+                "id": "Id_082521f7-2373-493e-b116-ed46f8443646",
+                "name": "Queries database",
+                "kind": "task",
+                "kind_label": "task",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "none",
+                "attached_to": null,
+                "cancel_activity": true,
+                "lane": "System",
+                "pool": "Updates Patient Information"
+              },
+              "after": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "op": "MARKER_CHANGE",
+      "legacy_op": "MARKER_CHANGE",
+      "category": 1,
+      "category_name": "Steps (tasks and events)",
+      "element": "node",
+      "before": {
+        "id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+        "name": "Enters the medical record ID number",
+        "kind": "task",
+        "kind_label": "task",
+        "task_type": "abstract",
+        "event_definition": "none",
+        "marker": "none",
+        "attached_to": null,
+        "cancel_activity": true,
+        "lane": "ED",
+        "pool": "Updates Patient Information"
+      },
+      "after": {
+        "id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+        "name": "Enters the medical record ID number",
+        "kind": "task",
+        "kind_label": "task",
+        "task_type": "abstract",
+        "event_definition": "none",
+        "marker": "loop",
+        "attached_to": null,
+        "cancel_activity": true,
+        "lane": "ED",
+        "pool": "Updates Patient Information"
+      },
+      "detail": "marker: \"none\" -> \"loop\"",
+      "label": "identical",
+      "confidence": "high",
+      "needs_review": false,
+      "schema_version": "change-v1",
+      "change": {
+        "type": "MARKER_CHANGE",
+        "legacy_type": "MARKER_CHANGE",
+        "category": 1,
+        "category_name": "Steps (tasks and events)",
+        "element": "node",
+        "before": {
+          "id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+          "name": "Enters the medical record ID number",
+          "kind": "task",
+          "kind_label": "task",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "attached_to": null,
+          "cancel_activity": true,
+          "lane": "ED",
+          "pool": "Updates Patient Information"
+        },
+        "after": {
+          "id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+          "name": "Enters the medical record ID number",
+          "kind": "task",
+          "kind_label": "task",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "loop",
+          "attached_to": null,
+          "cancel_activity": true,
+          "lane": "ED",
+          "pool": "Updates Patient Information"
+        },
+        "detail": "marker: \"none\" -> \"loop\"",
+        "label": "identical",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [
+          {
+            "reference_node_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+            "variant_node_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "same element ID; exact normalised label",
+            "confidence": "high",
+            "needs_review": false
+          }
+        ],
+        "structural_context": [
+          {
+            "reference": {
+              "node_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+              "predecessor_ids": [
+                "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+              ],
+              "successor_ids": [
+                "Id_082521f7-2373-493e-b116-ed46f8443646"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+              "predecessor_ids": [
+                "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+              ],
+              "successor_ids": [
+                "Id_b95890b5-92e4-432a-b709-a96b40733427"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "matched_neighbors": [
+              {
+                "direction": "predecessor",
+                "reference_node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+                "variant_node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+              }
+            ]
+          }
+        ],
+        "observations": [
+          {
+            "source": "alignment",
+            "description": "same element ID; exact normalised label"
+          },
+          {
+            "source": "graph",
+            "description": "Direct predecessor and successor context for aligned nodes."
+          },
+          {
+            "source": "attribute",
+            "description": "marker: \"none\" -> \"loop\"",
+            "value": {
+              "before": {
+                "id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+                "name": "Enters the medical record ID number",
+                "kind": "task",
+                "kind_label": "task",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "none",
+                "attached_to": null,
+                "cancel_activity": true,
+                "lane": "ED",
+                "pool": "Updates Patient Information"
+              },
+              "after": {
+                "id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+                "name": "Enters the medical record ID number",
+                "kind": "task",
+                "kind_label": "task",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "loop",
+                "attached_to": null,
+                "cancel_activity": true,
+                "lane": "ED",
+                "pool": "Updates Patient Information"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "op": "INSERT_LANE",
+      "legacy_op": "INSERT_LANE",
+      "category": 2,
+      "category_name": "Actors (lanes and pools)",
+      "element": "swimlane",
+      "before": null,
+      "after": {
+        "name": "Medical Records Clerk"
+      },
+      "detail": "lane added: \"Medical Records Clerk\"",
+      "confidence": "high",
+      "needs_review": false,
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_LANE",
+        "legacy_type": "INSERT_LANE",
+        "category": 2,
+        "category_name": "Actors (lanes and pools)",
+        "element": "swimlane",
+        "before": null,
+        "after": {
+          "name": "Medical Records Clerk"
+        },
+        "detail": "lane added: \"Medical Records Clerk\"",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "lane",
+            "description": "lane added: \"Medical Records Clerk\"",
+            "value": {
+              "before": null,
+              "after": {
+                "name": "Medical Records Clerk"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "op": "GATEWAY_TYPE_CHANGE",
+      "legacy_op": "CHANGE_GATEWAY_TYPE",
+      "category": 3,
+      "category_name": "Sequence, flow, and branching",
+      "element": "gateway",
+      "before": {
+        "id": "Id_7a3f28d2-8c48-4551-9672-ee6753bda510",
+        "name": "<exclusive gateway (XOR)>",
+        "kind": "xor",
+        "kind_label": "exclusive gateway (XOR)",
+        "task_type": "abstract",
+        "event_definition": "none",
+        "marker": "none",
+        "attached_to": null,
+        "cancel_activity": true,
+        "lane": "System",
+        "pool": "Updates Patient Information"
+      },
+      "after": {
+        "id": "Id_7a3f28d2-8c48-4551-9672-ee6753bda510",
+        "name": "<parallel gateway (AND)>",
+        "kind": "and",
+        "kind_label": "parallel gateway (AND)",
+        "task_type": "abstract",
+        "event_definition": "none",
+        "marker": "none",
+        "attached_to": null,
+        "cancel_activity": true,
+        "lane": "System",
+        "pool": "Updates Patient Information"
+      },
+      "detail": "XOR -> AND",
+      "label": "identical",
+      "confidence": "high",
+      "needs_review": false,
+      "schema_version": "change-v1",
+      "change": {
+        "type": "GATEWAY_TYPE_CHANGE",
+        "legacy_type": "CHANGE_GATEWAY_TYPE",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "gateway",
+        "before": {
+          "id": "Id_7a3f28d2-8c48-4551-9672-ee6753bda510",
+          "name": "<exclusive gateway (XOR)>",
+          "kind": "xor",
+          "kind_label": "exclusive gateway (XOR)",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "attached_to": null,
+          "cancel_activity": true,
+          "lane": "System",
+          "pool": "Updates Patient Information"
+        },
+        "after": {
+          "id": "Id_7a3f28d2-8c48-4551-9672-ee6753bda510",
+          "name": "<parallel gateway (AND)>",
+          "kind": "and",
+          "kind_label": "parallel gateway (AND)",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "attached_to": null,
+          "cancel_activity": true,
+          "lane": "System",
+          "pool": "Updates Patient Information"
+        },
+        "detail": "XOR -> AND",
+        "label": "identical",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [
+          {
+            "reference_node_id": "Id_7a3f28d2-8c48-4551-9672-ee6753bda510",
+            "variant_node_id": "Id_7a3f28d2-8c48-4551-9672-ee6753bda510",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "same element ID; empty label",
+            "confidence": "high",
+            "needs_review": false
+          }
+        ],
+        "structural_context": [
+          {
+            "reference": {
+              "node_id": "Id_7a3f28d2-8c48-4551-9672-ee6753bda510",
+              "predecessor_ids": [
+                "Id_259b95ad-426d-4d16-8f7b-6371212aaf57",
+                "Id_e5fb9f12-f98a-4a68-8087-c5d428355b13"
+              ],
+              "successor_ids": [
+                "Id_b210868a-cf5c-4157-b86e-b21d426d3851"
+              ],
+              "in_degree": 2,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_7a3f28d2-8c48-4551-9672-ee6753bda510",
+              "predecessor_ids": [
+                "Id_259b95ad-426d-4d16-8f7b-6371212aaf57",
+                "Id_e5fb9f12-f98a-4a68-8087-c5d428355b13"
+              ],
+              "successor_ids": [
+                "Id_b210868a-cf5c-4157-b86e-b21d426d3851"
+              ],
+              "in_degree": 2,
+              "out_degree": 1
+            },
+            "matched_neighbors": [
+              {
+                "direction": "predecessor",
+                "reference_node_id": "Id_259b95ad-426d-4d16-8f7b-6371212aaf57",
+                "variant_node_id": "Id_259b95ad-426d-4d16-8f7b-6371212aaf57"
+              },
+              {
+                "direction": "predecessor",
+                "reference_node_id": "Id_e5fb9f12-f98a-4a68-8087-c5d428355b13",
+                "variant_node_id": "Id_e5fb9f12-f98a-4a68-8087-c5d428355b13"
+              },
+              {
+                "direction": "successor",
+                "reference_node_id": "Id_b210868a-cf5c-4157-b86e-b21d426d3851",
+                "variant_node_id": "Id_b210868a-cf5c-4157-b86e-b21d426d3851"
+              }
+            ]
+          }
+        ],
+        "observations": [
+          {
+            "source": "alignment",
+            "description": "same element ID; empty label"
+          },
+          {
+            "source": "graph",
+            "description": "Direct predecessor and successor context for aligned nodes."
+          },
+          {
+            "source": "operation",
+            "description": "XOR -> AND",
+            "value": {
+              "before": {
+                "id": "Id_7a3f28d2-8c48-4551-9672-ee6753bda510",
+                "name": "<exclusive gateway (XOR)>",
+                "kind": "xor",
+                "kind_label": "exclusive gateway (XOR)",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "none",
+                "attached_to": null,
+                "cancel_activity": true,
+                "lane": "System",
+                "pool": "Updates Patient Information"
+              },
+              "after": {
+                "id": "Id_7a3f28d2-8c48-4551-9672-ee6753bda510",
+                "name": "<parallel gateway (AND)>",
+                "kind": "and",
+                "kind_label": "parallel gateway (AND)",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "none",
+                "attached_to": null,
+                "cancel_activity": true,
+                "lane": "System",
+                "pool": "Updates Patient Information"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "op": "INSERT_FLOW",
+      "legacy_op": "INSERT_FLOW",
+      "category": 3,
+      "category_name": "Sequence, flow, and branching",
+      "element": "flow",
+      "before": null,
+      "after": {
+        "source": "Enters the medical record ID number",
+        "target": "Displays the query result",
+        "source_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+        "target_id": "Id_b95890b5-92e4-432a-b709-a96b40733427"
+      },
+      "detail": "flow added (1x)",
+      "label": "unmatched",
+      "confidence": "high",
+      "needs_review": false,
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_FLOW",
+        "legacy_type": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Enters the medical record ID number",
+          "target": "Displays the query result",
+          "source_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+          "target_id": "Id_b95890b5-92e4-432a-b709-a96b40733427"
+        },
+        "detail": "flow added (1x)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [
+          {
+            "reference_node_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+            "variant_node_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "same element ID; exact normalised label",
+            "confidence": "high",
+            "needs_review": false
+          },
+          {
+            "reference_node_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+            "variant_node_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "same element ID; exact normalised label",
+            "confidence": "high",
+            "needs_review": false
+          }
+        ],
+        "structural_context": [
+          {
+            "reference": {
+              "node_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+              "predecessor_ids": [
+                "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+              ],
+              "successor_ids": [
+                "Id_082521f7-2373-493e-b116-ed46f8443646"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+              "predecessor_ids": [
+                "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+              ],
+              "successor_ids": [
+                "Id_b95890b5-92e4-432a-b709-a96b40733427"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "matched_neighbors": [
+              {
+                "direction": "predecessor",
+                "reference_node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+                "variant_node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+              }
+            ]
+          },
+          {
+            "reference": {
+              "node_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+              "predecessor_ids": [
+                "Id_082521f7-2373-493e-b116-ed46f8443646"
+              ],
+              "successor_ids": [
+                "Id_d7a120da-02a8-4de0-b984-e63dd5cda792"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+              "predecessor_ids": [
+                "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde"
+              ],
+              "successor_ids": [
+                "Id_d7a120da-02a8-4de0-b984-e63dd5cda792"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "matched_neighbors": [
+              {
+                "direction": "successor",
+                "reference_node_id": "Id_d7a120da-02a8-4de0-b984-e63dd5cda792",
+                "variant_node_id": "Id_d7a120da-02a8-4de0-b984-e63dd5cda792"
+              }
+            ]
+          }
+        ],
+        "observations": [
+          {
+            "source": "alignment",
+            "description": "same element ID; exact normalised label"
+          },
+          {
+            "source": "alignment",
+            "description": "same element ID; exact normalised label"
+          },
+          {
+            "source": "graph",
+            "description": "Direct predecessor and successor context for aligned nodes."
+          },
+          {
+            "source": "graph",
+            "description": "flow added (1x)",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "Enters the medical record ID number",
+                "target": "Displays the query result",
+                "source_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+                "target_id": "Id_b95890b5-92e4-432a-b709-a96b40733427"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "ground_truth_operations": [
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "DELETE_NODE",
+        "legacy_type": "DELETE",
+        "category": 1,
+        "category_name": "Steps (tasks and events)",
+        "element": "node",
+        "before": {
+          "id": "Id_082521f7-2373-493e-b116-ed46f8443646",
+          "name": "Queries database",
+          "kind": "task",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "lane": "System",
+          "pool": "Updates Patient Information"
+        },
+        "after": null,
+        "detail": "removed task: Queries database",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "removed task: Queries database",
+            "value": {
+              "before": {
+                "id": "Id_082521f7-2373-493e-b116-ed46f8443646",
+                "name": "Queries database",
+                "kind": "task",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "none",
+                "lane": "System",
+                "pool": "Updates Patient Information"
+              },
+              "after": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "MARKER_CHANGE",
+        "legacy_type": "MARKER_CHANGE",
+        "category": 1,
+        "category_name": "Steps (tasks and events)",
+        "element": "node",
+        "before": {
+          "id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+          "name": "Enters the medical record ID number",
+          "kind": "task",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "lane": "ED",
+          "pool": "Updates Patient Information"
+        },
+        "after": {
+          "id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+          "name": "Enters the medical record ID number",
+          "kind": "task",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "loop",
+          "lane": "ED",
+          "pool": "Updates Patient Information"
+        },
+        "detail": "marker: \"none\" -> \"loop\"",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "marker: \"none\" -> \"loop\"",
+            "value": {
+              "before": {
+                "id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+                "name": "Enters the medical record ID number",
+                "kind": "task",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "none",
+                "lane": "ED",
+                "pool": "Updates Patient Information"
+              },
+              "after": {
+                "id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+                "name": "Enters the medical record ID number",
+                "kind": "task",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "loop",
+                "lane": "ED",
+                "pool": "Updates Patient Information"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_LANE",
+        "legacy_type": "INSERT_LANE",
+        "category": 2,
+        "category_name": "Actors (lanes and pools)",
+        "element": "swimlane",
+        "before": null,
+        "after": {
+          "name": "Medical Records Clerk"
+        },
+        "detail": "lane added: \"Medical Records Clerk\"",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "lane added: \"Medical Records Clerk\"",
+            "value": {
+              "before": null,
+              "after": {
+                "name": "Medical Records Clerk"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "GATEWAY_TYPE_CHANGE",
+        "legacy_type": "CHANGE_GATEWAY_TYPE",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "gateway",
+        "before": {
+          "id": "Id_7a3f28d2-8c48-4551-9672-ee6753bda510",
+          "name": "<exclusive gateway (XOR)>",
+          "kind": "xor",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "lane": "System",
+          "pool": "Updates Patient Information"
+        },
+        "after": {
+          "id": "Id_7a3f28d2-8c48-4551-9672-ee6753bda510",
+          "name": "<parallel gateway (AND)>",
+          "kind": "and",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "lane": "System",
+          "pool": "Updates Patient Information"
+        },
+        "detail": "XOR -> AND",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "XOR -> AND",
+            "value": {
+              "before": {
+                "id": "Id_7a3f28d2-8c48-4551-9672-ee6753bda510",
+                "name": "<exclusive gateway (XOR)>",
+                "kind": "xor",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "none",
+                "lane": "System",
+                "pool": "Updates Patient Information"
+              },
+              "after": {
+                "id": "Id_7a3f28d2-8c48-4551-9672-ee6753bda510",
+                "name": "<parallel gateway (AND)>",
+                "kind": "and",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "none",
+                "lane": "System",
+                "pool": "Updates Patient Information"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_FLOW",
+        "legacy_type": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Enters the medical record ID number",
+          "target": "Displays the query result",
+          "source_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+          "target_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+          "condition": "",
+          "is_default": false
+        },
+        "detail": "flow added from \"Enters the medical record ID number\" to \"Displays the query result\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow added from \"Enters the medical record ID number\" to \"Displays the query result\" (1x)",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "Enters the medical record ID number",
+                "target": "Displays the query result",
+                "source_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+                "target_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+                "condition": "",
+                "is_default": false
+              }
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "comparison": {
+    "mode": "A",
+    "alignment_strategy": "hybrid",
+    "reference": {
+      "id": "Id_936a3d55-24cf-4edf-b0f2-e8dab5e9be29",
+      "name": "reference_k4.bpmn",
+      "source": "C:\\Users\\User\\Documents\\Kuliah\\Semester 5\\Sistem Enterprise\\bpmndiff\\dataset\\synthetic_taxonomy\\63\\reference_k4.bpmn",
+      "format": "bpmn",
+      "pool": "Updates Patient Information",
+      "stats": {
+        "nodes": 13,
+        "edges": 13,
+        "tasks": 9,
+        "gateways": 2,
+        "events": 2,
+        "lanes": 2,
+        "message_flows": 0,
+        "data_elements": 23
+      }
+    },
+    "variant": {
+      "id": "Id_936a3d55-24cf-4edf-b0f2-e8dab5e9be29",
+      "name": "k4_keep.bpmn",
+      "source": "C:\\Users\\User\\Documents\\Kuliah\\Semester 5\\Sistem Enterprise\\bpmndiff\\dataset\\synthetic_taxonomy\\63\\k4_keep.bpmn",
+      "format": "bpmn",
+      "pool": "Updates Patient Information",
+      "stats": {
+        "nodes": 12,
+        "edges": 12,
+        "tasks": 8,
+        "gateways": 2,
+        "events": 2,
+        "lanes": 3,
+        "message_flows": 0,
+        "data_elements": 17
+      }
+    },
+    "alignment": {
+      "counts": {
+        "identical": 12,
+        "synonym": 0,
+        "meaning_changed": 0,
+        "unmatched": 1,
+        "matched": 12,
+        "needs_review": 0
+      },
+      "pairs": [
+        {
+          "a": "Enters the medical record ID number",
+          "b": "Enters the medical record ID number",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "same element ID; exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+          "b_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde"
+        },
+        {
+          "a": "Saves the Patient information",
+          "b": "Saves the Patient information",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "same element ID; exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_259b95ad-426d-4d16-8f7b-6371212aaf57",
+          "b_id": "Id_259b95ad-426d-4d16-8f7b-6371212aaf57"
+        },
+        {
+          "a": "<exclusive gateway (XOR)>",
+          "b": "<parallel gateway (AND)>",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "same element ID; empty label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_7a3f28d2-8c48-4551-9672-ee6753bda510",
+          "b_id": "Id_7a3f28d2-8c48-4551-9672-ee6753bda510"
+        },
+        {
+          "a": "Wants to Update Patient Information",
+          "b": "Wants to Update Patient Information",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "same element ID; exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+          "b_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+        },
+        {
+          "a": "<start event>",
+          "b": "<start event>",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "same element ID; empty label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+          "b_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5"
+        },
+        {
+          "a": "<end event>",
+          "b": "<end event>",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "same element ID; empty label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_b210868a-cf5c-4157-b86e-b21d426d3851",
+          "b_id": "Id_b210868a-cf5c-4157-b86e-b21d426d3851"
+        },
+        {
+          "a": "Displays the query result",
+          "b": "Displays the query result",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "same element ID; exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+          "b_id": "Id_b95890b5-92e4-432a-b709-a96b40733427"
+        },
+        {
+          "a": "Displays form of Updates Patient Information",
+          "b": "Displays form of Updates Patient Information",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "same element ID; exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+          "b_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+        },
+        {
+          "a": "<exclusive gateway (XOR)>",
+          "b": "<exclusive gateway (XOR)>",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "same element ID; empty label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_ccb484c1-0a50-4c27-be4e-ac809400520e",
+          "b_id": "Id_ccb484c1-0a50-4c27-be4e-ac809400520e"
+        },
+        {
+          "a": "Enter an update information",
+          "b": "Enter an update information",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "same element ID; exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_d7a120da-02a8-4de0-b984-e63dd5cda792",
+          "b_id": "Id_d7a120da-02a8-4de0-b984-e63dd5cda792"
+        },
+        {
+          "a": "Select an update button",
+          "b": "Select an update button",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "same element ID; exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_e024b86e-10e6-46f3-891a-4cf17601323b",
+          "b_id": "Id_e024b86e-10e6-46f3-891a-4cf17601323b"
+        },
+        {
+          "a": "Invisible Task",
+          "b": "Invisible Task",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "same element ID; exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_e5fb9f12-f98a-4a68-8087-c5d428355b13",
+          "b_id": "Id_e5fb9f12-f98a-4a68-8087-c5d428355b13"
+        },
+        {
+          "a": "Queries database",
+          "b": null,
+          "label": "unmatched",
+          "score": 0.0,
+          "reason": "",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_082521f7-2373-493e-b116-ed46f8443646"
+        }
+      ]
+    },
+    "change_schema_version": "change-v1",
+    "operations": [
+      {
+        "op": "DELETE_NODE",
+        "legacy_op": "DELETE",
+        "category": 1,
+        "category_name": "Steps (tasks and events)",
+        "element": "node",
+        "before": {
+          "id": "Id_082521f7-2373-493e-b116-ed46f8443646",
+          "name": "Queries database",
+          "kind": "task",
+          "kind_label": "task",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "attached_to": null,
+          "cancel_activity": true,
+          "lane": "System",
+          "pool": "Updates Patient Information"
+        },
+        "after": null,
+        "detail": "removed task",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false,
+        "schema_version": "change-v1",
+        "change": {
+          "type": "DELETE_NODE",
+          "legacy_type": "DELETE",
+          "category": 1,
+          "category_name": "Steps (tasks and events)",
+          "element": "node",
+          "before": {
+            "id": "Id_082521f7-2373-493e-b116-ed46f8443646",
+            "name": "Queries database",
+            "kind": "task",
+            "kind_label": "task",
+            "task_type": "abstract",
+            "event_definition": "none",
+            "marker": "none",
+            "attached_to": null,
+            "cancel_activity": true,
+            "lane": "System",
+            "pool": "Updates Patient Information"
+          },
+          "after": null,
+          "detail": "removed task",
+          "label": "unmatched",
+          "confidence": "high",
+          "needs_review": false
+        },
+        "evidence": {
+          "alignment": [
+            {
+              "reference_node_id": "Id_082521f7-2373-493e-b116-ed46f8443646",
+              "variant_node_id": null,
+              "label": "unmatched",
+              "score": 0.0,
+              "reason": "",
+              "confidence": "high",
+              "needs_review": false
+            }
+          ],
+          "structural_context": [
+            {
+              "reference": {
+                "node_id": "Id_082521f7-2373-493e-b116-ed46f8443646",
+                "predecessor_ids": [
+                  "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde"
+                ],
+                "successor_ids": [
+                  "Id_b95890b5-92e4-432a-b709-a96b40733427"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": null,
+              "matched_neighbors": []
+            }
+          ],
+          "observations": [
+            {
+              "source": "alignment",
+              "description": "Alignment label: unmatched."
+            },
+            {
+              "source": "graph",
+              "description": "Direct predecessor and successor context for aligned nodes."
+            },
+            {
+              "source": "operation",
+              "description": "removed task",
+              "value": {
+                "before": {
+                  "id": "Id_082521f7-2373-493e-b116-ed46f8443646",
+                  "name": "Queries database",
+                  "kind": "task",
+                  "kind_label": "task",
+                  "task_type": "abstract",
+                  "event_definition": "none",
+                  "marker": "none",
+                  "attached_to": null,
+                  "cancel_activity": true,
+                  "lane": "System",
+                  "pool": "Updates Patient Information"
+                },
+                "after": null
+              }
+            }
+          ]
+        }
+      },
+      {
+        "op": "MARKER_CHANGE",
+        "legacy_op": "MARKER_CHANGE",
+        "category": 1,
+        "category_name": "Steps (tasks and events)",
+        "element": "node",
+        "before": {
+          "id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+          "name": "Enters the medical record ID number",
+          "kind": "task",
+          "kind_label": "task",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "attached_to": null,
+          "cancel_activity": true,
+          "lane": "ED",
+          "pool": "Updates Patient Information"
+        },
+        "after": {
+          "id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+          "name": "Enters the medical record ID number",
+          "kind": "task",
+          "kind_label": "task",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "loop",
+          "attached_to": null,
+          "cancel_activity": true,
+          "lane": "ED",
+          "pool": "Updates Patient Information"
+        },
+        "detail": "marker: \"none\" -> \"loop\"",
+        "label": "identical",
+        "confidence": "high",
+        "needs_review": false,
+        "schema_version": "change-v1",
+        "change": {
+          "type": "MARKER_CHANGE",
+          "legacy_type": "MARKER_CHANGE",
+          "category": 1,
+          "category_name": "Steps (tasks and events)",
+          "element": "node",
+          "before": {
+            "id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+            "name": "Enters the medical record ID number",
+            "kind": "task",
+            "kind_label": "task",
+            "task_type": "abstract",
+            "event_definition": "none",
+            "marker": "none",
+            "attached_to": null,
+            "cancel_activity": true,
+            "lane": "ED",
+            "pool": "Updates Patient Information"
+          },
+          "after": {
+            "id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+            "name": "Enters the medical record ID number",
+            "kind": "task",
+            "kind_label": "task",
+            "task_type": "abstract",
+            "event_definition": "none",
+            "marker": "loop",
+            "attached_to": null,
+            "cancel_activity": true,
+            "lane": "ED",
+            "pool": "Updates Patient Information"
+          },
+          "detail": "marker: \"none\" -> \"loop\"",
+          "label": "identical",
+          "confidence": "high",
+          "needs_review": false
+        },
+        "evidence": {
+          "alignment": [
+            {
+              "reference_node_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+              "variant_node_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "same element ID; exact normalised label",
+              "confidence": "high",
+              "needs_review": false
+            }
+          ],
+          "structural_context": [
+            {
+              "reference": {
+                "node_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+                "predecessor_ids": [
+                  "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+                ],
+                "successor_ids": [
+                  "Id_082521f7-2373-493e-b116-ed46f8443646"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+                "predecessor_ids": [
+                  "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+                ],
+                "successor_ids": [
+                  "Id_b95890b5-92e4-432a-b709-a96b40733427"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "matched_neighbors": [
+                {
+                  "direction": "predecessor",
+                  "reference_node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+                  "variant_node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            {
+              "source": "alignment",
+              "description": "same element ID; exact normalised label"
+            },
+            {
+              "source": "graph",
+              "description": "Direct predecessor and successor context for aligned nodes."
+            },
+            {
+              "source": "attribute",
+              "description": "marker: \"none\" -> \"loop\"",
+              "value": {
+                "before": {
+                  "id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+                  "name": "Enters the medical record ID number",
+                  "kind": "task",
+                  "kind_label": "task",
+                  "task_type": "abstract",
+                  "event_definition": "none",
+                  "marker": "none",
+                  "attached_to": null,
+                  "cancel_activity": true,
+                  "lane": "ED",
+                  "pool": "Updates Patient Information"
+                },
+                "after": {
+                  "id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+                  "name": "Enters the medical record ID number",
+                  "kind": "task",
+                  "kind_label": "task",
+                  "task_type": "abstract",
+                  "event_definition": "none",
+                  "marker": "loop",
+                  "attached_to": null,
+                  "cancel_activity": true,
+                  "lane": "ED",
+                  "pool": "Updates Patient Information"
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "op": "INSERT_LANE",
+        "legacy_op": "INSERT_LANE",
+        "category": 2,
+        "category_name": "Actors (lanes and pools)",
+        "element": "swimlane",
+        "before": null,
+        "after": {
+          "name": "Medical Records Clerk"
+        },
+        "detail": "lane added: \"Medical Records Clerk\"",
+        "confidence": "high",
+        "needs_review": false,
+        "schema_version": "change-v1",
+        "change": {
+          "type": "INSERT_LANE",
+          "legacy_type": "INSERT_LANE",
+          "category": 2,
+          "category_name": "Actors (lanes and pools)",
+          "element": "swimlane",
+          "before": null,
+          "after": {
+            "name": "Medical Records Clerk"
+          },
+          "detail": "lane added: \"Medical Records Clerk\"",
+          "confidence": "high",
+          "needs_review": false
+        },
+        "evidence": {
+          "alignment": [],
+          "structural_context": [],
+          "observations": [
+            {
+              "source": "lane",
+              "description": "lane added: \"Medical Records Clerk\"",
+              "value": {
+                "before": null,
+                "after": {
+                  "name": "Medical Records Clerk"
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "op": "GATEWAY_TYPE_CHANGE",
+        "legacy_op": "CHANGE_GATEWAY_TYPE",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "gateway",
+        "before": {
+          "id": "Id_7a3f28d2-8c48-4551-9672-ee6753bda510",
+          "name": "<exclusive gateway (XOR)>",
+          "kind": "xor",
+          "kind_label": "exclusive gateway (XOR)",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "attached_to": null,
+          "cancel_activity": true,
+          "lane": "System",
+          "pool": "Updates Patient Information"
+        },
+        "after": {
+          "id": "Id_7a3f28d2-8c48-4551-9672-ee6753bda510",
+          "name": "<parallel gateway (AND)>",
+          "kind": "and",
+          "kind_label": "parallel gateway (AND)",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "attached_to": null,
+          "cancel_activity": true,
+          "lane": "System",
+          "pool": "Updates Patient Information"
+        },
+        "detail": "XOR -> AND",
+        "label": "identical",
+        "confidence": "high",
+        "needs_review": false,
+        "schema_version": "change-v1",
+        "change": {
+          "type": "GATEWAY_TYPE_CHANGE",
+          "legacy_type": "CHANGE_GATEWAY_TYPE",
+          "category": 3,
+          "category_name": "Sequence, flow, and branching",
+          "element": "gateway",
+          "before": {
+            "id": "Id_7a3f28d2-8c48-4551-9672-ee6753bda510",
+            "name": "<exclusive gateway (XOR)>",
+            "kind": "xor",
+            "kind_label": "exclusive gateway (XOR)",
+            "task_type": "abstract",
+            "event_definition": "none",
+            "marker": "none",
+            "attached_to": null,
+            "cancel_activity": true,
+            "lane": "System",
+            "pool": "Updates Patient Information"
+          },
+          "after": {
+            "id": "Id_7a3f28d2-8c48-4551-9672-ee6753bda510",
+            "name": "<parallel gateway (AND)>",
+            "kind": "and",
+            "kind_label": "parallel gateway (AND)",
+            "task_type": "abstract",
+            "event_definition": "none",
+            "marker": "none",
+            "attached_to": null,
+            "cancel_activity": true,
+            "lane": "System",
+            "pool": "Updates Patient Information"
+          },
+          "detail": "XOR -> AND",
+          "label": "identical",
+          "confidence": "high",
+          "needs_review": false
+        },
+        "evidence": {
+          "alignment": [
+            {
+              "reference_node_id": "Id_7a3f28d2-8c48-4551-9672-ee6753bda510",
+              "variant_node_id": "Id_7a3f28d2-8c48-4551-9672-ee6753bda510",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "same element ID; empty label",
+              "confidence": "high",
+              "needs_review": false
+            }
+          ],
+          "structural_context": [
+            {
+              "reference": {
+                "node_id": "Id_7a3f28d2-8c48-4551-9672-ee6753bda510",
+                "predecessor_ids": [
+                  "Id_259b95ad-426d-4d16-8f7b-6371212aaf57",
+                  "Id_e5fb9f12-f98a-4a68-8087-c5d428355b13"
+                ],
+                "successor_ids": [
+                  "Id_b210868a-cf5c-4157-b86e-b21d426d3851"
+                ],
+                "in_degree": 2,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_7a3f28d2-8c48-4551-9672-ee6753bda510",
+                "predecessor_ids": [
+                  "Id_259b95ad-426d-4d16-8f7b-6371212aaf57",
+                  "Id_e5fb9f12-f98a-4a68-8087-c5d428355b13"
+                ],
+                "successor_ids": [
+                  "Id_b210868a-cf5c-4157-b86e-b21d426d3851"
+                ],
+                "in_degree": 2,
+                "out_degree": 1
+              },
+              "matched_neighbors": [
+                {
+                  "direction": "predecessor",
+                  "reference_node_id": "Id_259b95ad-426d-4d16-8f7b-6371212aaf57",
+                  "variant_node_id": "Id_259b95ad-426d-4d16-8f7b-6371212aaf57"
+                },
+                {
+                  "direction": "predecessor",
+                  "reference_node_id": "Id_e5fb9f12-f98a-4a68-8087-c5d428355b13",
+                  "variant_node_id": "Id_e5fb9f12-f98a-4a68-8087-c5d428355b13"
+                },
+                {
+                  "direction": "successor",
+                  "reference_node_id": "Id_b210868a-cf5c-4157-b86e-b21d426d3851",
+                  "variant_node_id": "Id_b210868a-cf5c-4157-b86e-b21d426d3851"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            {
+              "source": "alignment",
+              "description": "same element ID; empty label"
+            },
+            {
+              "source": "graph",
+              "description": "Direct predecessor and successor context for aligned nodes."
+            },
+            {
+              "source": "operation",
+              "description": "XOR -> AND",
+              "value": {
+                "before": {
+                  "id": "Id_7a3f28d2-8c48-4551-9672-ee6753bda510",
+                  "name": "<exclusive gateway (XOR)>",
+                  "kind": "xor",
+                  "kind_label": "exclusive gateway (XOR)",
+                  "task_type": "abstract",
+                  "event_definition": "none",
+                  "marker": "none",
+                  "attached_to": null,
+                  "cancel_activity": true,
+                  "lane": "System",
+                  "pool": "Updates Patient Information"
+                },
+                "after": {
+                  "id": "Id_7a3f28d2-8c48-4551-9672-ee6753bda510",
+                  "name": "<parallel gateway (AND)>",
+                  "kind": "and",
+                  "kind_label": "parallel gateway (AND)",
+                  "task_type": "abstract",
+                  "event_definition": "none",
+                  "marker": "none",
+                  "attached_to": null,
+                  "cancel_activity": true,
+                  "lane": "System",
+                  "pool": "Updates Patient Information"
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "op": "INSERT_FLOW",
+        "legacy_op": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Enters the medical record ID number",
+          "target": "Displays the query result",
+          "source_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+          "target_id": "Id_b95890b5-92e4-432a-b709-a96b40733427"
+        },
+        "detail": "flow added (1x)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false,
+        "schema_version": "change-v1",
+        "change": {
+          "type": "INSERT_FLOW",
+          "legacy_type": "INSERT_FLOW",
+          "category": 3,
+          "category_name": "Sequence, flow, and branching",
+          "element": "flow",
+          "before": null,
+          "after": {
+            "source": "Enters the medical record ID number",
+            "target": "Displays the query result",
+            "source_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+            "target_id": "Id_b95890b5-92e4-432a-b709-a96b40733427"
+          },
+          "detail": "flow added (1x)",
+          "label": "unmatched",
+          "confidence": "high",
+          "needs_review": false
+        },
+        "evidence": {
+          "alignment": [
+            {
+              "reference_node_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+              "variant_node_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "same element ID; exact normalised label",
+              "confidence": "high",
+              "needs_review": false
+            },
+            {
+              "reference_node_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+              "variant_node_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "same element ID; exact normalised label",
+              "confidence": "high",
+              "needs_review": false
+            }
+          ],
+          "structural_context": [
+            {
+              "reference": {
+                "node_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+                "predecessor_ids": [
+                  "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+                ],
+                "successor_ids": [
+                  "Id_082521f7-2373-493e-b116-ed46f8443646"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+                "predecessor_ids": [
+                  "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+                ],
+                "successor_ids": [
+                  "Id_b95890b5-92e4-432a-b709-a96b40733427"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "matched_neighbors": [
+                {
+                  "direction": "predecessor",
+                  "reference_node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+                  "variant_node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+                }
+              ]
+            },
+            {
+              "reference": {
+                "node_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+                "predecessor_ids": [
+                  "Id_082521f7-2373-493e-b116-ed46f8443646"
+                ],
+                "successor_ids": [
+                  "Id_d7a120da-02a8-4de0-b984-e63dd5cda792"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+                "predecessor_ids": [
+                  "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde"
+                ],
+                "successor_ids": [
+                  "Id_d7a120da-02a8-4de0-b984-e63dd5cda792"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "matched_neighbors": [
+                {
+                  "direction": "successor",
+                  "reference_node_id": "Id_d7a120da-02a8-4de0-b984-e63dd5cda792",
+                  "variant_node_id": "Id_d7a120da-02a8-4de0-b984-e63dd5cda792"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            {
+              "source": "alignment",
+              "description": "same element ID; exact normalised label"
+            },
+            {
+              "source": "alignment",
+              "description": "same element ID; exact normalised label"
+            },
+            {
+              "source": "graph",
+              "description": "Direct predecessor and successor context for aligned nodes."
+            },
+            {
+              "source": "graph",
+              "description": "flow added (1x)",
+              "value": {
+                "before": null,
+                "after": {
+                  "source": "Enters the medical record ID number",
+                  "target": "Displays the query result",
+                  "source_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+                  "target_id": "Id_b95890b5-92e4-432a-b709-a96b40733427"
+                }
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "behavior": {
+      "equivalent": false,
+      "inconclusive": false,
+      "method": "trace_equivalence (tau-closure + subset construction)",
+      "counterexample": {
+        "direction": "variant_only",
+        "trace": [
+          "Wants to Update Patient Information",
+          "Displays form of Updates Patient Information",
+          "Enters the medical record ID number",
+          "Displays the query result",
+          "Enter an update information",
+          "Select an update button",
+          "Invisible Task"
+        ],
+        "detail": "only this model can execute the differing task and still complete"
+      },
+      "dfa_states": {
+        "reference": 9,
+        "variant": 8
+      },
+      "truncated": false,
+      "reference_lts": {
+        "states": 14,
+        "transitions": 14,
+        "final_states": 1,
+        "deadlock_states": 0,
+        "truncated": false
+      },
+      "variant_lts": {
+        "states": 13,
+        "transitions": 13,
+        "final_states": 1,
+        "deadlock_states": 0,
+        "truncated": false
+      },
+      "trace_samples": {
+        "reference": {
+          "count": 2,
+          "traces": [
+            [
+              "Wants to Update Patient Information",
+              "Displays form of Updates Patient Information",
+              "Enters the medical record ID number",
+              "Queries database",
+              "Displays the query result",
+              "Enter an update information",
+              "Select an update button",
+              "Invisible Task"
+            ],
+            [
+              "Wants to Update Patient Information",
+              "Displays form of Updates Patient Information",
+              "Enters the medical record ID number",
+              "Queries database",
+              "Displays the query result",
+              "Enter an update information",
+              "Select an update button",
+              "Saves the Patient information"
+            ]
+          ],
+          "truncated": false
+        },
+        "variant": {
+          "count": 2,
+          "traces": [
+            [
+              "Wants to Update Patient Information",
+              "Displays form of Updates Patient Information",
+              "Enters the medical record ID number",
+              "Displays the query result",
+              "Enter an update information",
+              "Select an update button",
+              "Invisible Task"
+            ],
+            [
+              "Wants to Update Patient Information",
+              "Displays form of Updates Patient Information",
+              "Enters the medical record ID number",
+              "Displays the query result",
+              "Enter an update information",
+              "Select an update button",
+              "Saves the Patient information"
+            ]
+          ],
+          "truncated": false
+        }
+      }
+    },
+    "fragments": {
+      "count": 46,
+      "affected": [
+        {
+          "id": "R02",
+          "entry": "Displays form of Updates Patient Information",
+          "exit": "Enters the medical record ID number",
+          "size": 2,
+          "nodes": [
+            "Enters the medical record ID number",
+            "Displays form of Updates Patient Information"
+          ],
+          "node_ids": [
+            "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+            "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+          ],
+          "status": "checked",
+          "equivalent": true,
+          "method": "trace_equivalence (tau-closure + subset construction)",
+          "counterexample": null,
+          "states": {
+            "reference": 3,
+            "variant": 3
+          }
+        },
+        {
+          "id": "R07",
+          "entry": "Enters the medical record ID number",
+          "exit": "Displays the query result",
+          "size": 3,
+          "nodes": [
+            "Queries database",
+            "Enters the medical record ID number",
+            "Displays the query result"
+          ],
+          "node_ids": [
+            "Id_082521f7-2373-493e-b116-ed46f8443646",
+            "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+            "Id_b95890b5-92e4-432a-b709-a96b40733427"
+          ],
+          "status": "checked",
+          "equivalent": false,
+          "method": "trace_equivalence (tau-closure + subset construction)",
+          "counterexample": {
+            "direction": "variant_only",
+            "trace": [
+              "Enters the medical record ID number",
+              "Displays the query result"
+            ],
+            "detail": "only this model can execute the differing task and still complete"
+          },
+          "states": {
+            "reference": 4,
+            "variant": 3
+          }
+        },
+        {
+          "id": "R23",
+          "entry": "<exclusive gateway (XOR)>",
+          "exit": "(end)",
+          "size": 5,
+          "nodes": [
+            "Saves the Patient information",
+            "<exclusive gateway (XOR)>",
+            "<end event>",
+            "<exclusive gateway (XOR)>",
+            "Invisible Task"
+          ],
+          "node_ids": [
+            "Id_259b95ad-426d-4d16-8f7b-6371212aaf57",
+            "Id_7a3f28d2-8c48-4551-9672-ee6753bda510",
+            "Id_b210868a-cf5c-4157-b86e-b21d426d3851",
+            "Id_ccb484c1-0a50-4c27-be4e-ac809400520e",
+            "Id_e5fb9f12-f98a-4a68-8087-c5d428355b13"
+          ],
+          "status": "checked",
+          "equivalent": true,
+          "method": "trace_equivalence (tau-closure + subset construction)",
+          "counterexample": null,
+          "states": {
+            "reference": 6,
+            "variant": 6
+          }
+        }
+      ]
+    },
+    "fusion": {
+      "overall": "behavioral_change",
+      "needs_review": false,
+      "element_verdicts": [
+        {
+          "a": "Enters the medical record ID number",
+          "b": "Enters the medical record ID number",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "R02",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Saves the Patient information",
+          "b": "Saves the Patient information",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "<exclusive gateway (XOR)>",
+          "b": "<parallel gateway (AND)>",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "R23",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Wants to Update Patient Information",
+          "b": "Wants to Update Patient Information",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "<start event>",
+          "b": "<start event>",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "<end event>",
+          "b": "<end event>",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Displays the query result",
+          "b": "Displays the query result",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Displays form of Updates Patient Information",
+          "b": "Displays form of Updates Patient Information",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "<exclusive gateway (XOR)>",
+          "b": "<exclusive gateway (XOR)>",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Enter an update information",
+          "b": "Enter an update information",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Select an update button",
+          "b": "Select an update button",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Invisible Task",
+          "b": "Invisible Task",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Queries database",
+          "b": null,
+          "label": "unmatched",
+          "verdict": "structural_change",
+          "behaviour_scope": "element",
+          "equivalent": false,
+          "needs_review": false
+        }
+      ],
+      "verdict_counts": {
+        "unchanged": 12,
+        "structural_change": 1
+      },
+      "operation_counts": {
+        "DELETE_NODE": 1,
+        "MARKER_CHANGE": 1,
+        "INSERT_LANE": 1,
+        "GATEWAY_TYPE_CHANGE": 1,
+        "INSERT_FLOW": 1
+      },
+      "legacy_operation_counts": {
+        "DELETE": 1,
+        "MARKER_CHANGE": 1,
+        "INSERT_LANE": 1,
+        "CHANGE_GATEWAY_TYPE": 1,
+        "INSERT_FLOW": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,2799 @@
+{
+  "schema": "bpmndiff-pair-evaluation-v1",
+  "pair": {
+    "base_id": "65",
+    "variant": "k4_newids",
+    "k": 4,
+    "id_policy": "newids",
+    "scenario": "new_ids",
+    "mode": "hybrid",
+    "reference": "65/reference_k4.bpmn",
+    "variant_path": "65/k4_newids.bpmn",
+    "ground_truth": "65/k4_newids.groundtruth.json"
+  },
+  "metrics": {
+    "overall": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "support": 4,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "by_change_type": {
+      "BOUNDARY_CHANGE": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "RENAME_LANE": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "INSERT_FLOW": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "DELETE_FLOW": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    }
+  },
+  "false_positives": [],
+  "false_negatives": [],
+  "normalized_keys": {
+    "predicted": [
+      {
+        "change_type": "BOUNDARY_CHANGE",
+        "identity": [
+          "Mut_Triage_Deadline"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "DELETE_FLOW",
+        "identity": [
+          "Id_8a71f31d-70b3-48c5-bc2c-eea96af4d56f",
+          "Id_d877f453-58b4-46a1-aa8c-b53c44b2a526"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "INSERT_FLOW",
+        "identity": [
+          "Id_778fd50a-2f20-4db3-9a8b-ea705dc632c1",
+          "Id_c4d65e81-c03c-4448-b16e-30e66f1889ea"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "RENAME_LANE",
+        "identity": [
+          "ED"
+        ],
+        "count": 1
+      }
+    ],
+    "ground_truth": [
+      {
+        "change_type": "BOUNDARY_CHANGE",
+        "identity": [
+          "Mut_Triage_Deadline"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "DELETE_FLOW",
+        "identity": [
+          "Id_8a71f31d-70b3-48c5-bc2c-eea96af4d56f",
+          "Id_d877f453-58b4-46a1-aa8c-b53c44b2a526"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "INSERT_FLOW",
+        "identity": [
+          "Id_778fd50a-2f20-4db3-9a8b-ea705dc632c1",
+          "Id_c4d65e81-c03c-4448-b16e-30e66f1889ea"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "RENAME_LANE",
+        "identity": [
+          "ED"
+        ],
+        "count": 1
+      }
+    ]
+  },
+  "predicted_operations": [
+    {
+      "op": "BOUNDARY_CHANGE",
+      "legacy_op": "BOUNDARY_CHANGE",
+      "category": 1,
+      "category_name": "Steps (tasks and events)",
+      "element": "boundary_event",
+      "before": {
+        "id": "Mut_Triage_Deadline",
+        "name": "Triage response deadline reached",
+        "kind": "boundary_event",
+        "kind_label": "boundary event",
+        "task_type": "abstract",
+        "event_definition": "timer",
+        "marker": "none",
+        "attached_to": "Id_082521f7-2373-493e-b116-ed46f8443646",
+        "cancel_activity": true,
+        "lane": "System",
+        "pool": "Emergency room Triage"
+      },
+      "after": {
+        "id": "Id_3053599eae35db47",
+        "name": "Triage response deadline reached",
+        "kind": "boundary_event",
+        "kind_label": "boundary event",
+        "task_type": "abstract",
+        "event_definition": "timer",
+        "marker": "none",
+        "attached_to": "Id_5eb3e937ded6d785",
+        "cancel_activity": false,
+        "lane": "System",
+        "pool": "Emergency room Triage"
+      },
+      "detail": "attached: \"Id_082521f7-2373-493e-b116-ed46f8443646\" -> \"Id_5eb3e937ded6d785\", interrupting: True -> False",
+      "label": "identical",
+      "confidence": "high",
+      "needs_review": false,
+      "schema_version": "change-v1",
+      "change": {
+        "type": "BOUNDARY_CHANGE",
+        "legacy_type": "BOUNDARY_CHANGE",
+        "category": 1,
+        "category_name": "Steps (tasks and events)",
+        "element": "boundary_event",
+        "before": {
+          "id": "Mut_Triage_Deadline",
+          "name": "Triage response deadline reached",
+          "kind": "boundary_event",
+          "kind_label": "boundary event",
+          "task_type": "abstract",
+          "event_definition": "timer",
+          "marker": "none",
+          "attached_to": "Id_082521f7-2373-493e-b116-ed46f8443646",
+          "cancel_activity": true,
+          "lane": "System",
+          "pool": "Emergency room Triage"
+        },
+        "after": {
+          "id": "Id_3053599eae35db47",
+          "name": "Triage response deadline reached",
+          "kind": "boundary_event",
+          "kind_label": "boundary event",
+          "task_type": "abstract",
+          "event_definition": "timer",
+          "marker": "none",
+          "attached_to": "Id_5eb3e937ded6d785",
+          "cancel_activity": false,
+          "lane": "System",
+          "pool": "Emergency room Triage"
+        },
+        "detail": "attached: \"Id_082521f7-2373-493e-b116-ed46f8443646\" -> \"Id_5eb3e937ded6d785\", interrupting: True -> False",
+        "label": "identical",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [
+          {
+            "reference_node_id": "Mut_Triage_Deadline",
+            "variant_node_id": "Id_3053599eae35db47",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "exact normalised label",
+            "confidence": "high",
+            "needs_review": false
+          }
+        ],
+        "structural_context": [
+          {
+            "reference": {
+              "node_id": "Mut_Triage_Deadline",
+              "predecessor_ids": [],
+              "successor_ids": [],
+              "in_degree": 0,
+              "out_degree": 0
+            },
+            "variant": {
+              "node_id": "Id_3053599eae35db47",
+              "predecessor_ids": [],
+              "successor_ids": [],
+              "in_degree": 0,
+              "out_degree": 0
+            },
+            "matched_neighbors": []
+          }
+        ],
+        "observations": [
+          {
+            "source": "alignment",
+            "description": "exact normalised label"
+          },
+          {
+            "source": "graph",
+            "description": "Direct predecessor and successor context for aligned nodes."
+          },
+          {
+            "source": "attribute",
+            "description": "attached: \"Id_082521f7-2373-493e-b116-ed46f8443646\" -> \"Id_5eb3e937ded6d785\", interrupting: True -> False",
+            "value": {
+              "before": {
+                "id": "Mut_Triage_Deadline",
+                "name": "Triage response deadline reached",
+                "kind": "boundary_event",
+                "kind_label": "boundary event",
+                "task_type": "abstract",
+                "event_definition": "timer",
+                "marker": "none",
+                "attached_to": "Id_082521f7-2373-493e-b116-ed46f8443646",
+                "cancel_activity": true,
+                "lane": "System",
+                "pool": "Emergency room Triage"
+              },
+              "after": {
+                "id": "Id_3053599eae35db47",
+                "name": "Triage response deadline reached",
+                "kind": "boundary_event",
+                "kind_label": "boundary event",
+                "task_type": "abstract",
+                "event_definition": "timer",
+                "marker": "none",
+                "attached_to": "Id_5eb3e937ded6d785",
+                "cancel_activity": false,
+                "lane": "System",
+                "pool": "Emergency room Triage"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "op": "RENAME_LANE",
+      "legacy_op": "RENAME_SWIMLANE",
+      "category": 2,
+      "category_name": "Actors (lanes and pools)",
+      "element": "swimlane",
+      "before": {
+        "name": "ED"
+      },
+      "after": {
+        "name": "Emergency Desk"
+      },
+      "detail": "\"ED\" -> \"Emergency Desk\"",
+      "confidence": "high",
+      "needs_review": false,
+      "schema_version": "change-v1",
+      "change": {
+        "type": "RENAME_LANE",
+        "legacy_type": "RENAME_SWIMLANE",
+        "category": 2,
+        "category_name": "Actors (lanes and pools)",
+        "element": "swimlane",
+        "before": {
+          "name": "ED"
+        },
+        "after": {
+          "name": "Emergency Desk"
+        },
+        "detail": "\"ED\" -> \"Emergency Desk\"",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [
+          {
+            "reference_node_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+            "variant_node_id": "Id_24cc506f5b6534b7",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "exact normalised label",
+            "confidence": "high",
+            "needs_review": false
+          },
+          {
+            "reference_node_id": "Id_778fd50a-2f20-4db3-9a8b-ea705dc632c1",
+            "variant_node_id": "Id_fe6dfa668ab83cbb",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "exact normalised label",
+            "confidence": "high",
+            "needs_review": false
+          },
+          {
+            "reference_node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "variant_node_id": "Id_cc3911e8a95642ec",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "exact normalised label",
+            "confidence": "high",
+            "needs_review": false
+          },
+          {
+            "reference_node_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+            "variant_node_id": "Id_f54c6bbff9e24188",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "structural context 1.00, degree 1.00",
+            "confidence": "high",
+            "needs_review": false
+          },
+          {
+            "reference_node_id": "Id_c4d65e81-c03c-4448-b16e-30e66f1889ea",
+            "variant_node_id": "Id_e21cb0fb5a88b9f5",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "structural context 1.00, degree 0.91",
+            "confidence": "high",
+            "needs_review": false
+          }
+        ],
+        "structural_context": [
+          {
+            "reference": {
+              "node_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+              "predecessor_ids": [
+                "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+              ],
+              "successor_ids": [
+                "Id_082521f7-2373-493e-b116-ed46f8443646"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_24cc506f5b6534b7",
+              "predecessor_ids": [
+                "Id_0b0aacfdfb0eb6cb"
+              ],
+              "successor_ids": [
+                "Id_5eb3e937ded6d785"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "matched_neighbors": [
+              {
+                "direction": "predecessor",
+                "reference_node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+                "variant_node_id": "Id_0b0aacfdfb0eb6cb"
+              },
+              {
+                "direction": "successor",
+                "reference_node_id": "Id_082521f7-2373-493e-b116-ed46f8443646",
+                "variant_node_id": "Id_5eb3e937ded6d785"
+              }
+            ]
+          },
+          {
+            "reference": {
+              "node_id": "Id_778fd50a-2f20-4db3-9a8b-ea705dc632c1",
+              "predecessor_ids": [
+                "Id_7bcfb632-b79c-4c0f-b3d7-4da10fd0b486"
+              ],
+              "successor_ids": [
+                "Id_c4d65e81-c03c-4448-b16e-30e66f1889ea"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_fe6dfa668ab83cbb",
+              "predecessor_ids": [
+                "Id_4b9d853b63b62d4b"
+              ],
+              "successor_ids": [
+                "Id_e21cb0fb5a88b9f5",
+                "Id_e21cb0fb5a88b9f5"
+              ],
+              "in_degree": 1,
+              "out_degree": 2
+            },
+            "matched_neighbors": [
+              {
+                "direction": "predecessor",
+                "reference_node_id": "Id_7bcfb632-b79c-4c0f-b3d7-4da10fd0b486",
+                "variant_node_id": "Id_4b9d853b63b62d4b"
+              },
+              {
+                "direction": "successor",
+                "reference_node_id": "Id_c4d65e81-c03c-4448-b16e-30e66f1889ea",
+                "variant_node_id": "Id_e21cb0fb5a88b9f5"
+              }
+            ]
+          },
+          {
+            "reference": {
+              "node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+              "predecessor_ids": [
+                "Id_92cb515c-ae81-4364-a587-772f1bcc50f5"
+              ],
+              "successor_ids": [
+                "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_cc3911e8a95642ec",
+              "predecessor_ids": [
+                "Id_f54c6bbff9e24188"
+              ],
+              "successor_ids": [
+                "Id_0b0aacfdfb0eb6cb"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "matched_neighbors": [
+              {
+                "direction": "predecessor",
+                "reference_node_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+                "variant_node_id": "Id_f54c6bbff9e24188"
+              },
+              {
+                "direction": "successor",
+                "reference_node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+                "variant_node_id": "Id_0b0aacfdfb0eb6cb"
+              }
+            ]
+          },
+          {
+            "reference": {
+              "node_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+              "predecessor_ids": [],
+              "successor_ids": [
+                "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+              ],
+              "in_degree": 0,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_f54c6bbff9e24188",
+              "predecessor_ids": [],
+              "successor_ids": [
+                "Id_cc3911e8a95642ec"
+              ],
+              "in_degree": 0,
+              "out_degree": 1
+            },
+            "matched_neighbors": [
+              {
+                "direction": "successor",
+                "reference_node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+                "variant_node_id": "Id_cc3911e8a95642ec"
+              }
+            ]
+          },
+          {
+            "reference": {
+              "node_id": "Id_c4d65e81-c03c-4448-b16e-30e66f1889ea",
+              "predecessor_ids": [
+                "Id_778fd50a-2f20-4db3-9a8b-ea705dc632c1"
+              ],
+              "successor_ids": [
+                "Id_69abd614-343f-4d22-a7e2-5d546051dc02",
+                "Id_39e26069-902c-4ec6-84c8-f2431c97c4d8",
+                "Id_febfcfab-7199-445f-ac65-16405d5968d7",
+                "Id_00c1c0de-a945-4c67-8347-f9569d10f77f"
+              ],
+              "in_degree": 1,
+              "out_degree": 4
+            },
+            "variant": {
+              "node_id": "Id_e21cb0fb5a88b9f5",
+              "predecessor_ids": [
+                "Id_fe6dfa668ab83cbb",
+                "Id_fe6dfa668ab83cbb"
+              ],
+              "successor_ids": [
+                "Id_bdddce074993a8e7",
+                "Id_849ec2be6663d51f",
+                "Id_5792e5c3c4587144",
+                "Id_75944a15a2960eff"
+              ],
+              "in_degree": 2,
+              "out_degree": 4
+            },
+            "matched_neighbors": [
+              {
+                "direction": "predecessor",
+                "reference_node_id": "Id_778fd50a-2f20-4db3-9a8b-ea705dc632c1",
+                "variant_node_id": "Id_fe6dfa668ab83cbb"
+              },
+              {
+                "direction": "successor",
+                "reference_node_id": "Id_69abd614-343f-4d22-a7e2-5d546051dc02",
+                "variant_node_id": "Id_bdddce074993a8e7"
+              },
+              {
+                "direction": "successor",
+                "reference_node_id": "Id_39e26069-902c-4ec6-84c8-f2431c97c4d8",
+                "variant_node_id": "Id_849ec2be6663d51f"
+              },
+              {
+                "direction": "successor",
+                "reference_node_id": "Id_febfcfab-7199-445f-ac65-16405d5968d7",
+                "variant_node_id": "Id_5792e5c3c4587144"
+              },
+              {
+                "direction": "successor",
+                "reference_node_id": "Id_00c1c0de-a945-4c67-8347-f9569d10f77f",
+                "variant_node_id": "Id_75944a15a2960eff"
+              }
+            ]
+          }
+        ],
+        "observations": [
+          {
+            "source": "alignment",
+            "description": "exact normalised label"
+          },
+          {
+            "source": "alignment",
+            "description": "exact normalised label"
+          },
+          {
+            "source": "alignment",
+            "description": "exact normalised label"
+          },
+          {
+            "source": "alignment",
+            "description": "structural context 1.00, degree 1.00"
+          },
+          {
+            "source": "alignment",
+            "description": "structural context 1.00, degree 0.91"
+          },
+          {
+            "source": "graph",
+            "description": "Direct predecessor and successor context for aligned nodes."
+          },
+          {
+            "source": "lane",
+            "description": "\"ED\" -> \"Emergency Desk\"",
+            "value": {
+              "before": {
+                "name": "ED"
+              },
+              "after": {
+                "name": "Emergency Desk"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "op": "DELETE_FLOW",
+      "legacy_op": "DELETE_FLOW",
+      "category": 3,
+      "category_name": "Sequence, flow, and branching",
+      "element": "flow",
+      "before": {
+        "source": "<exclusive gateway (XOR)>",
+        "target": "Displays the message \"data not found\".",
+        "source_id": "Id_8a71f31d-70b3-48c5-bc2c-eea96af4d56f",
+        "target_id": "Id_d877f453-58b4-46a1-aa8c-b53c44b2a526"
+      },
+      "after": null,
+      "detail": "flow removed (1x)",
+      "label": "unmatched",
+      "confidence": "high",
+      "needs_review": false,
+      "schema_version": "change-v1",
+      "change": {
+        "type": "DELETE_FLOW",
+        "legacy_type": "DELETE_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": {
+          "source": "<exclusive gateway (XOR)>",
+          "target": "Displays the message \"data not found\".",
+          "source_id": "Id_8a71f31d-70b3-48c5-bc2c-eea96af4d56f",
+          "target_id": "Id_d877f453-58b4-46a1-aa8c-b53c44b2a526"
+        },
+        "after": null,
+        "detail": "flow removed (1x)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [
+          {
+            "reference_node_id": "Id_8a71f31d-70b3-48c5-bc2c-eea96af4d56f",
+            "variant_node_id": "Id_4c7e1d951531c901",
+            "label": "identical",
+            "score": 0.773,
+            "reason": "structural context 0.67, degree 0.80",
+            "confidence": "high",
+            "needs_review": false
+          },
+          {
+            "reference_node_id": "Id_d877f453-58b4-46a1-aa8c-b53c44b2a526",
+            "variant_node_id": "Id_871ed5b3f61043db",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "exact normalised label",
+            "confidence": "high",
+            "needs_review": false
+          }
+        ],
+        "structural_context": [
+          {
+            "reference": {
+              "node_id": "Id_8a71f31d-70b3-48c5-bc2c-eea96af4d56f",
+              "predecessor_ids": [
+                "Id_082521f7-2373-493e-b116-ed46f8443646"
+              ],
+              "successor_ids": [
+                "Id_b95890b5-92e4-432a-b709-a96b40733427",
+                "Id_d877f453-58b4-46a1-aa8c-b53c44b2a526"
+              ],
+              "in_degree": 1,
+              "out_degree": 2
+            },
+            "variant": {
+              "node_id": "Id_4c7e1d951531c901",
+              "predecessor_ids": [
+                "Id_5eb3e937ded6d785"
+              ],
+              "successor_ids": [
+                "Id_4613fbfb3ef07c98"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "matched_neighbors": [
+              {
+                "direction": "predecessor",
+                "reference_node_id": "Id_082521f7-2373-493e-b116-ed46f8443646",
+                "variant_node_id": "Id_5eb3e937ded6d785"
+              },
+              {
+                "direction": "successor",
+                "reference_node_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+                "variant_node_id": "Id_4613fbfb3ef07c98"
+              }
+            ]
+          },
+          {
+            "reference": {
+              "node_id": "Id_d877f453-58b4-46a1-aa8c-b53c44b2a526",
+              "predecessor_ids": [
+                "Id_8a71f31d-70b3-48c5-bc2c-eea96af4d56f"
+              ],
+              "successor_ids": [
+                "Id_7bcfb632-b79c-4c0f-b3d7-4da10fd0b486"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_871ed5b3f61043db",
+              "predecessor_ids": [],
+              "successor_ids": [
+                "Id_4b9d853b63b62d4b"
+              ],
+              "in_degree": 0,
+              "out_degree": 1
+            },
+            "matched_neighbors": [
+              {
+                "direction": "successor",
+                "reference_node_id": "Id_7bcfb632-b79c-4c0f-b3d7-4da10fd0b486",
+                "variant_node_id": "Id_4b9d853b63b62d4b"
+              }
+            ]
+          }
+        ],
+        "observations": [
+          {
+            "source": "alignment",
+            "description": "structural context 0.67, degree 0.80"
+          },
+          {
+            "source": "alignment",
+            "description": "exact normalised label"
+          },
+          {
+            "source": "graph",
+            "description": "Direct predecessor and successor context for aligned nodes."
+          },
+          {
+            "source": "graph",
+            "description": "flow removed (1x)",
+            "value": {
+              "before": {
+                "source": "<exclusive gateway (XOR)>",
+                "target": "Displays the message \"data not found\".",
+                "source_id": "Id_8a71f31d-70b3-48c5-bc2c-eea96af4d56f",
+                "target_id": "Id_d877f453-58b4-46a1-aa8c-b53c44b2a526"
+              },
+              "after": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "op": "INSERT_FLOW",
+      "legacy_op": "INSERT_FLOW",
+      "category": 3,
+      "category_name": "Sequence, flow, and branching",
+      "element": "flow",
+      "before": null,
+      "after": {
+        "source": "Selects the condition button",
+        "target": "<exclusive gateway (XOR)>",
+        "source_id": "Id_fe6dfa668ab83cbb",
+        "target_id": "Id_e21cb0fb5a88b9f5"
+      },
+      "detail": "flow added (1x)",
+      "label": "unmatched",
+      "confidence": "high",
+      "needs_review": false,
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_FLOW",
+        "legacy_type": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Selects the condition button",
+          "target": "<exclusive gateway (XOR)>",
+          "source_id": "Id_fe6dfa668ab83cbb",
+          "target_id": "Id_e21cb0fb5a88b9f5"
+        },
+        "detail": "flow added (1x)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [
+          {
+            "reference_node_id": "Id_778fd50a-2f20-4db3-9a8b-ea705dc632c1",
+            "variant_node_id": "Id_fe6dfa668ab83cbb",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "exact normalised label",
+            "confidence": "high",
+            "needs_review": false
+          },
+          {
+            "reference_node_id": "Id_c4d65e81-c03c-4448-b16e-30e66f1889ea",
+            "variant_node_id": "Id_e21cb0fb5a88b9f5",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "structural context 1.00, degree 0.91",
+            "confidence": "high",
+            "needs_review": false
+          }
+        ],
+        "structural_context": [
+          {
+            "reference": {
+              "node_id": "Id_778fd50a-2f20-4db3-9a8b-ea705dc632c1",
+              "predecessor_ids": [
+                "Id_7bcfb632-b79c-4c0f-b3d7-4da10fd0b486"
+              ],
+              "successor_ids": [
+                "Id_c4d65e81-c03c-4448-b16e-30e66f1889ea"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_fe6dfa668ab83cbb",
+              "predecessor_ids": [
+                "Id_4b9d853b63b62d4b"
+              ],
+              "successor_ids": [
+                "Id_e21cb0fb5a88b9f5",
+                "Id_e21cb0fb5a88b9f5"
+              ],
+              "in_degree": 1,
+              "out_degree": 2
+            },
+            "matched_neighbors": [
+              {
+                "direction": "predecessor",
+                "reference_node_id": "Id_7bcfb632-b79c-4c0f-b3d7-4da10fd0b486",
+                "variant_node_id": "Id_4b9d853b63b62d4b"
+              },
+              {
+                "direction": "successor",
+                "reference_node_id": "Id_c4d65e81-c03c-4448-b16e-30e66f1889ea",
+                "variant_node_id": "Id_e21cb0fb5a88b9f5"
+              }
+            ]
+          },
+          {
+            "reference": {
+              "node_id": "Id_c4d65e81-c03c-4448-b16e-30e66f1889ea",
+              "predecessor_ids": [
+                "Id_778fd50a-2f20-4db3-9a8b-ea705dc632c1"
+              ],
+              "successor_ids": [
+                "Id_69abd614-343f-4d22-a7e2-5d546051dc02",
+                "Id_39e26069-902c-4ec6-84c8-f2431c97c4d8",
+                "Id_febfcfab-7199-445f-ac65-16405d5968d7",
+                "Id_00c1c0de-a945-4c67-8347-f9569d10f77f"
+              ],
+              "in_degree": 1,
+              "out_degree": 4
+            },
+            "variant": {
+              "node_id": "Id_e21cb0fb5a88b9f5",
+              "predecessor_ids": [
+                "Id_fe6dfa668ab83cbb",
+                "Id_fe6dfa668ab83cbb"
+              ],
+              "successor_ids": [
+                "Id_bdddce074993a8e7",
+                "Id_849ec2be6663d51f",
+                "Id_5792e5c3c4587144",
+                "Id_75944a15a2960eff"
+              ],
+              "in_degree": 2,
+              "out_degree": 4
+            },
+            "matched_neighbors": [
+              {
+                "direction": "predecessor",
+                "reference_node_id": "Id_778fd50a-2f20-4db3-9a8b-ea705dc632c1",
+                "variant_node_id": "Id_fe6dfa668ab83cbb"
+              },
+              {
+                "direction": "successor",
+                "reference_node_id": "Id_69abd614-343f-4d22-a7e2-5d546051dc02",
+                "variant_node_id": "Id_bdddce074993a8e7"
+              },
+              {
+                "direction": "successor",
+                "reference_node_id": "Id_39e26069-902c-4ec6-84c8-f2431c97c4d8",
+                "variant_node_id": "Id_849ec2be6663d51f"
+              },
+              {
+                "direction": "successor",
+                "reference_node_id": "Id_febfcfab-7199-445f-ac65-16405d5968d7",
+                "variant_node_id": "Id_5792e5c3c4587144"
+              },
+              {
+                "direction": "successor",
+                "reference_node_id": "Id_00c1c0de-a945-4c67-8347-f9569d10f77f",
+                "variant_node_id": "Id_75944a15a2960eff"
+              }
+            ]
+          }
+        ],
+        "observations": [
+          {
+            "source": "alignment",
+            "description": "exact normalised label"
+          },
+          {
+            "source": "alignment",
+            "description": "structural context 1.00, degree 0.91"
+          },
+          {
+            "source": "graph",
+            "description": "Direct predecessor and successor context for aligned nodes."
+          },
+          {
+            "source": "graph",
+            "description": "flow added (1x)",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "Selects the condition button",
+                "target": "<exclusive gateway (XOR)>",
+                "source_id": "Id_fe6dfa668ab83cbb",
+                "target_id": "Id_e21cb0fb5a88b9f5"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "ground_truth_operations": [
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "BOUNDARY_CHANGE",
+        "legacy_type": "BOUNDARY_CHANGE",
+        "category": 1,
+        "category_name": "Steps (tasks and events)",
+        "element": "boundary_event",
+        "before": {
+          "id": "Mut_Triage_Deadline",
+          "name": "Triage response deadline reached",
+          "kind": "boundary_event",
+          "task_type": "abstract",
+          "event_definition": "timer",
+          "marker": "none",
+          "lane": "System",
+          "pool": "Emergency room Triage"
+        },
+        "after": {
+          "id": "Id_3053599eae35db47",
+          "name": "Triage response deadline reached",
+          "kind": "boundary_event",
+          "task_type": "abstract",
+          "event_definition": "timer",
+          "marker": "none",
+          "lane": "System",
+          "pool": "Emergency room Triage"
+        },
+        "detail": "attached: \"Id_082521f7-2373-493e-b116-ed46f8443646\" -> \"Id_5eb3e937ded6d785\", interrupting: True -> False",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "attached: \"Id_082521f7-2373-493e-b116-ed46f8443646\" -> \"Id_5eb3e937ded6d785\", interrupting: True -> False",
+            "value": {
+              "before": {
+                "id": "Mut_Triage_Deadline",
+                "name": "Triage response deadline reached",
+                "kind": "boundary_event",
+                "task_type": "abstract",
+                "event_definition": "timer",
+                "marker": "none",
+                "lane": "System",
+                "pool": "Emergency room Triage"
+              },
+              "after": {
+                "id": "Id_3053599eae35db47",
+                "name": "Triage response deadline reached",
+                "kind": "boundary_event",
+                "task_type": "abstract",
+                "event_definition": "timer",
+                "marker": "none",
+                "lane": "System",
+                "pool": "Emergency room Triage"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "RENAME_LANE",
+        "legacy_type": "RENAME_SWIMLANE",
+        "category": 2,
+        "category_name": "Actors (lanes and pools)",
+        "element": "swimlane",
+        "before": {
+          "name": "ED"
+        },
+        "after": {
+          "name": "Emergency Desk"
+        },
+        "detail": "\"ED\" -> \"Emergency Desk\"",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "\"ED\" -> \"Emergency Desk\"",
+            "value": {
+              "before": {
+                "name": "ED"
+              },
+              "after": {
+                "name": "Emergency Desk"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "DELETE_FLOW",
+        "legacy_type": "DELETE_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": {
+          "source": "<exclusive gateway (XOR)>",
+          "target": "Displays the message \"data not found\".",
+          "source_id": "Id_8a71f31d-70b3-48c5-bc2c-eea96af4d56f",
+          "target_id": "Id_d877f453-58b4-46a1-aa8c-b53c44b2a526",
+          "condition": "",
+          "is_default": false
+        },
+        "after": null,
+        "detail": "flow removed from \"<exclusive gateway (XOR)>\" to \"Displays the message \"data not found\".\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow removed from \"<exclusive gateway (XOR)>\" to \"Displays the message \"data not found\".\" (1x)",
+            "value": {
+              "before": {
+                "source": "<exclusive gateway (XOR)>",
+                "target": "Displays the message \"data not found\".",
+                "source_id": "Id_8a71f31d-70b3-48c5-bc2c-eea96af4d56f",
+                "target_id": "Id_d877f453-58b4-46a1-aa8c-b53c44b2a526",
+                "condition": "",
+                "is_default": false
+              },
+              "after": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_FLOW",
+        "legacy_type": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Selects the condition button",
+          "target": "<exclusive gateway (XOR)>",
+          "source_id": "Id_fe6dfa668ab83cbb",
+          "target_id": "Id_e21cb0fb5a88b9f5",
+          "condition": "",
+          "is_default": false
+        },
+        "detail": "flow added from \"Selects the condition button\" to \"<exclusive gateway (XOR)>\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow added from \"Selects the condition button\" to \"<exclusive gateway (XOR)>\" (1x)",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "Selects the condition button",
+                "target": "<exclusive gateway (XOR)>",
+                "source_id": "Id_fe6dfa668ab83cbb",
+                "target_id": "Id_e21cb0fb5a88b9f5",
+                "condition": "",
+                "is_default": false
+              }
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "comparison": {
+    "mode": "A",
+    "alignment_strategy": "hybrid",
+    "reference": {
+      "id": "Id_57f4bdef-6ebc-41f5-83af-34608fc9b60c",
+      "name": "reference_k4.bpmn",
+      "source": "C:\\Users\\User\\Documents\\Kuliah\\Semester 5\\Sistem Enterprise\\bpmndiff\\dataset\\synthetic_taxonomy\\65\\reference_k4.bpmn",
+      "format": "bpmn",
+      "pool": "Emergency room Triage",
+      "stats": {
+        "nodes": 23,
+        "edges": 26,
+        "tasks": 10,
+        "gateways": 6,
+        "events": 7,
+        "lanes": 2,
+        "message_flows": 0,
+        "data_elements": 12
+      }
+    },
+    "variant": {
+      "id": "Id_743c0bb19c84c13d",
+      "name": "k4_newids.bpmn",
+      "source": "C:\\Users\\User\\Documents\\Kuliah\\Semester 5\\Sistem Enterprise\\bpmndiff\\dataset\\synthetic_taxonomy\\65\\k4_newids.bpmn",
+      "format": "bpmn",
+      "pool": "Emergency room Triage",
+      "stats": {
+        "nodes": 23,
+        "edges": 26,
+        "tasks": 10,
+        "gateways": 6,
+        "events": 7,
+        "lanes": 2,
+        "message_flows": 0,
+        "data_elements": 12
+      }
+    },
+    "alignment": {
+      "counts": {
+        "identical": 23,
+        "synonym": 0,
+        "meaning_changed": 0,
+        "unmatched": 0,
+        "matched": 23,
+        "needs_review": 0
+      },
+      "pairs": [
+        {
+          "a": "Bad",
+          "b": "Bad",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_69abd614-343f-4d22-a7e2-5d546051dc02",
+          "b_id": "Id_bdddce074993a8e7"
+        },
+        {
+          "a": "Bad not emerfency",
+          "b": "Bad not emerfency",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_39e26069-902c-4ec6-84c8-f2431c97c4d8",
+          "b_id": "Id_849ec2be6663d51f"
+        },
+        {
+          "a": "Deceased",
+          "b": "Deceased",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_00c1c0de-a945-4c67-8347-f9569d10f77f",
+          "b_id": "Id_75944a15a2960eff"
+        },
+        {
+          "a": "Displays patient information",
+          "b": "Displays patient information",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+          "b_id": "Id_4613fbfb3ef07c98"
+        },
+        {
+          "a": "Displays the Emergency room Triage form",
+          "b": "Displays the Emergency room Triage form",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+          "b_id": "Id_0b0aacfdfb0eb6cb"
+        },
+        {
+          "a": "Displays the message \"data not found\".",
+          "b": "Displays the message \"data not found\".",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_d877f453-58b4-46a1-aa8c-b53c44b2a526",
+          "b_id": "Id_871ed5b3f61043db"
+        },
+        {
+          "a": "Emerfency",
+          "b": "Emerfency",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_febfcfab-7199-445f-ac65-16405d5968d7",
+          "b_id": "Id_5792e5c3c4587144"
+        },
+        {
+          "a": "Enters register number of a patient",
+          "b": "Enters register number of a patient",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+          "b_id": "Id_24cc506f5b6534b7"
+        },
+        {
+          "a": "Saves the triages",
+          "b": "Saves the triages",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_be8fff2e-b098-45e2-b716-8f162b0c4ced",
+          "b_id": "Id_953e551ba2358a5a"
+        },
+        {
+          "a": "Selects the condition button",
+          "b": "Selects the condition button",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_778fd50a-2f20-4db3-9a8b-ea705dc632c1",
+          "b_id": "Id_fe6dfa668ab83cbb"
+        },
+        {
+          "a": "Selects the save button",
+          "b": "Selects the save button",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_b2834f10-e7c5-4c97-92b1-ed0e4758ef8a",
+          "b_id": "Id_ea4b771b05f69dcb"
+        },
+        {
+          "a": "Sreads the Registration database",
+          "b": "Sreads the Registration database",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_082521f7-2373-493e-b116-ed46f8443646",
+          "b_id": "Id_5eb3e937ded6d785"
+        },
+        {
+          "a": "Triage response deadline reached",
+          "b": "Triage response deadline reached",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Mut_Triage_Deadline",
+          "b_id": "Id_3053599eae35db47"
+        },
+        {
+          "a": "Wants to create an Emergency room Triage",
+          "b": "Wants to create an Emergency room Triage",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+          "b_id": "Id_cc3911e8a95642ec"
+        },
+        {
+          "a": "<exclusive gateway (XOR)>",
+          "b": "<exclusive gateway (XOR)>",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "structural context 1.00, degree 1.00",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_0b5b77be-75b0-45a9-bd17-b1997420ce28",
+          "b_id": "Id_93cb901cb511b79b"
+        },
+        {
+          "a": "<exclusive gateway (XOR)>",
+          "b": "<exclusive gateway (XOR)>",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "structural context 1.00, degree 1.00",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_30480a4a-9208-4c99-a015-5b6c33e47dfd",
+          "b_id": "Id_7b53a9f8040a935b"
+        },
+        {
+          "a": "<exclusive gateway (XOR)>",
+          "b": "<exclusive gateway (XOR)>",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "structural context 1.00, degree 1.00",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_6fe753e9-ea2f-4694-a19f-d7585b540d01",
+          "b_id": "Id_fafdc53a25f38f48"
+        },
+        {
+          "a": "<exclusive gateway (XOR)>",
+          "b": "<exclusive gateway (XOR)>",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "structural context 1.00, degree 1.00",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_7bcfb632-b79c-4c0f-b3d7-4da10fd0b486",
+          "b_id": "Id_4b9d853b63b62d4b"
+        },
+        {
+          "a": "<start event>",
+          "b": "<start event>",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "structural context 1.00, degree 1.00",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+          "b_id": "Id_f54c6bbff9e24188"
+        },
+        {
+          "a": "<exclusive gateway (XOR)>",
+          "b": "<exclusive gateway (XOR)>",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "structural context 1.00, degree 0.91",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_c4d65e81-c03c-4448-b16e-30e66f1889ea",
+          "b_id": "Id_e21cb0fb5a88b9f5"
+        },
+        {
+          "a": "<exclusive gateway (XOR)>",
+          "b": "<exclusive gateway (XOR)>",
+          "label": "identical",
+          "score": 0.773,
+          "reason": "structural context 0.67, degree 0.80",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_8a71f31d-70b3-48c5-bc2c-eea96af4d56f",
+          "b_id": "Id_4c7e1d951531c901"
+        },
+        {
+          "a": "<end event>",
+          "b": "<end event>",
+          "label": "identical",
+          "score": 0.38,
+          "reason": "structural context 0.00, degree 1.00",
+          "confidence": "medium",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_b210868a-cf5c-4157-b86e-b21d426d3851",
+          "b_id": "Id_f367a1b3bee2b50b"
+        },
+        {
+          "a": "Invisible Task",
+          "b": "Invisible Task",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "structural context 1.00, degree 1.00",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_a61c944a-4e06-416c-8054-72710c5547db",
+          "b_id": "Id_192e79dbf6dd45aa"
+        }
+      ]
+    },
+    "change_schema_version": "change-v1",
+    "operations": [
+      {
+        "op": "BOUNDARY_CHANGE",
+        "legacy_op": "BOUNDARY_CHANGE",
+        "category": 1,
+        "category_name": "Steps (tasks and events)",
+        "element": "boundary_event",
+        "before": {
+          "id": "Mut_Triage_Deadline",
+          "name": "Triage response deadline reached",
+          "kind": "boundary_event",
+          "kind_label": "boundary event",
+          "task_type": "abstract",
+          "event_definition": "timer",
+          "marker": "none",
+          "attached_to": "Id_082521f7-2373-493e-b116-ed46f8443646",
+          "cancel_activity": true,
+          "lane": "System",
+          "pool": "Emergency room Triage"
+        },
+        "after": {
+          "id": "Id_3053599eae35db47",
+          "name": "Triage response deadline reached",
+          "kind": "boundary_event",
+          "kind_label": "boundary event",
+          "task_type": "abstract",
+          "event_definition": "timer",
+          "marker": "none",
+          "attached_to": "Id_5eb3e937ded6d785",
+          "cancel_activity": false,
+          "lane": "System",
+          "pool": "Emergency room Triage"
+        },
+        "detail": "attached: \"Id_082521f7-2373-493e-b116-ed46f8443646\" -> \"Id_5eb3e937ded6d785\", interrupting: True -> False",
+        "label": "identical",
+        "confidence": "high",
+        "needs_review": false,
+        "schema_version": "change-v1",
+        "change": {
+          "type": "BOUNDARY_CHANGE",
+          "legacy_type": "BOUNDARY_CHANGE",
+          "category": 1,
+          "category_name": "Steps (tasks and events)",
+          "element": "boundary_event",
+          "before": {
+            "id": "Mut_Triage_Deadline",
+            "name": "Triage response deadline reached",
+            "kind": "boundary_event",
+            "kind_label": "boundary event",
+            "task_type": "abstract",
+            "event_definition": "timer",
+            "marker": "none",
+            "attached_to": "Id_082521f7-2373-493e-b116-ed46f8443646",
+            "cancel_activity": true,
+            "lane": "System",
+            "pool": "Emergency room Triage"
+          },
+          "after": {
+            "id": "Id_3053599eae35db47",
+            "name": "Triage response deadline reached",
+            "kind": "boundary_event",
+            "kind_label": "boundary event",
+            "task_type": "abstract",
+            "event_definition": "timer",
+            "marker": "none",
+            "attached_to": "Id_5eb3e937ded6d785",
+            "cancel_activity": false,
+            "lane": "System",
+            "pool": "Emergency room Triage"
+          },
+          "detail": "attached: \"Id_082521f7-2373-493e-b116-ed46f8443646\" -> \"Id_5eb3e937ded6d785\", interrupting: True -> False",
+          "label": "identical",
+          "confidence": "high",
+          "needs_review": false
+        },
+        "evidence": {
+          "alignment": [
+            {
+              "reference_node_id": "Mut_Triage_Deadline",
+              "variant_node_id": "Id_3053599eae35db47",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "exact normalised label",
+              "confidence": "high",
+              "needs_review": false
+            }
+          ],
+          "structural_context": [
+            {
+              "reference": {
+                "node_id": "Mut_Triage_Deadline",
+                "predecessor_ids": [],
+                "successor_ids": [],
+                "in_degree": 0,
+                "out_degree": 0
+              },
+              "variant": {
+                "node_id": "Id_3053599eae35db47",
+                "predecessor_ids": [],
+                "successor_ids": [],
+                "in_degree": 0,
+                "out_degree": 0
+              },
+              "matched_neighbors": []
+            }
+          ],
+          "observations": [
+            {
+              "source": "alignment",
+              "description": "exact normalised label"
+            },
+            {
+              "source": "graph",
+              "description": "Direct predecessor and successor context for aligned nodes."
+            },
+            {
+              "source": "attribute",
+              "description": "attached: \"Id_082521f7-2373-493e-b116-ed46f8443646\" -> \"Id_5eb3e937ded6d785\", interrupting: True -> False",
+              "value": {
+                "before": {
+                  "id": "Mut_Triage_Deadline",
+                  "name": "Triage response deadline reached",
+                  "kind": "boundary_event",
+                  "kind_label": "boundary event",
+                  "task_type": "abstract",
+                  "event_definition": "timer",
+                  "marker": "none",
+                  "attached_to": "Id_082521f7-2373-493e-b116-ed46f8443646",
+                  "cancel_activity": true,
+                  "lane": "System",
+                  "pool": "Emergency room Triage"
+                },
+                "after": {
+                  "id": "Id_3053599eae35db47",
+                  "name": "Triage response deadline reached",
+                  "kind": "boundary_event",
+                  "kind_label": "boundary event",
+                  "task_type": "abstract",
+                  "event_definition": "timer",
+                  "marker": "none",
+                  "attached_to": "Id_5eb3e937ded6d785",
+                  "cancel_activity": false,
+                  "lane": "System",
+                  "pool": "Emergency room Triage"
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "op": "RENAME_LANE",
+        "legacy_op": "RENAME_SWIMLANE",
+        "category": 2,
+        "category_name": "Actors (lanes and pools)",
+        "element": "swimlane",
+        "before": {
+          "name": "ED"
+        },
+        "after": {
+          "name": "Emergency Desk"
+        },
+        "detail": "\"ED\" -> \"Emergency Desk\"",
+        "confidence": "high",
+        "needs_review": false,
+        "schema_version": "change-v1",
+        "change": {
+          "type": "RENAME_LANE",
+          "legacy_type": "RENAME_SWIMLANE",
+          "category": 2,
+          "category_name": "Actors (lanes and pools)",
+          "element": "swimlane",
+          "before": {
+            "name": "ED"
+          },
+          "after": {
+            "name": "Emergency Desk"
+          },
+          "detail": "\"ED\" -> \"Emergency Desk\"",
+          "confidence": "high",
+          "needs_review": false
+        },
+        "evidence": {
+          "alignment": [
+            {
+              "reference_node_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+              "variant_node_id": "Id_24cc506f5b6534b7",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "exact normalised label",
+              "confidence": "high",
+              "needs_review": false
+            },
+            {
+              "reference_node_id": "Id_778fd50a-2f20-4db3-9a8b-ea705dc632c1",
+              "variant_node_id": "Id_fe6dfa668ab83cbb",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "exact normalised label",
+              "confidence": "high",
+              "needs_review": false
+            },
+            {
+              "reference_node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+              "variant_node_id": "Id_cc3911e8a95642ec",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "exact normalised label",
+              "confidence": "high",
+              "needs_review": false
+            },
+            {
+              "reference_node_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+              "variant_node_id": "Id_f54c6bbff9e24188",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "structural context 1.00, degree 1.00",
+              "confidence": "high",
+              "needs_review": false
+            },
+            {
+              "reference_node_id": "Id_c4d65e81-c03c-4448-b16e-30e66f1889ea",
+              "variant_node_id": "Id_e21cb0fb5a88b9f5",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "structural context 1.00, degree 0.91",
+              "confidence": "high",
+              "needs_review": false
+            }
+          ],
+          "structural_context": [
+            {
+              "reference": {
+                "node_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+                "predecessor_ids": [
+                  "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+                ],
+                "successor_ids": [
+                  "Id_082521f7-2373-493e-b116-ed46f8443646"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_24cc506f5b6534b7",
+                "predecessor_ids": [
+                  "Id_0b0aacfdfb0eb6cb"
+                ],
+                "successor_ids": [
+                  "Id_5eb3e937ded6d785"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "matched_neighbors": [
+                {
+                  "direction": "predecessor",
+                  "reference_node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+                  "variant_node_id": "Id_0b0aacfdfb0eb6cb"
+                },
+                {
+                  "direction": "successor",
+                  "reference_node_id": "Id_082521f7-2373-493e-b116-ed46f8443646",
+                  "variant_node_id": "Id_5eb3e937ded6d785"
+                }
+              ]
+            },
+            {
+              "reference": {
+                "node_id": "Id_778fd50a-2f20-4db3-9a8b-ea705dc632c1",
+                "predecessor_ids": [
+                  "Id_7bcfb632-b79c-4c0f-b3d7-4da10fd0b486"
+                ],
+                "successor_ids": [
+                  "Id_c4d65e81-c03c-4448-b16e-30e66f1889ea"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_fe6dfa668ab83cbb",
+                "predecessor_ids": [
+                  "Id_4b9d853b63b62d4b"
+                ],
+                "successor_ids": [
+                  "Id_e21cb0fb5a88b9f5",
+                  "Id_e21cb0fb5a88b9f5"
+                ],
+                "in_degree": 1,
+                "out_degree": 2
+              },
+              "matched_neighbors": [
+                {
+                  "direction": "predecessor",
+                  "reference_node_id": "Id_7bcfb632-b79c-4c0f-b3d7-4da10fd0b486",
+                  "variant_node_id": "Id_4b9d853b63b62d4b"
+                },
+                {
+                  "direction": "successor",
+                  "reference_node_id": "Id_c4d65e81-c03c-4448-b16e-30e66f1889ea",
+                  "variant_node_id": "Id_e21cb0fb5a88b9f5"
+                }
+              ]
+            },
+            {
+              "reference": {
+                "node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+                "predecessor_ids": [
+                  "Id_92cb515c-ae81-4364-a587-772f1bcc50f5"
+                ],
+                "successor_ids": [
+                  "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_cc3911e8a95642ec",
+                "predecessor_ids": [
+                  "Id_f54c6bbff9e24188"
+                ],
+                "successor_ids": [
+                  "Id_0b0aacfdfb0eb6cb"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "matched_neighbors": [
+                {
+                  "direction": "predecessor",
+                  "reference_node_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+                  "variant_node_id": "Id_f54c6bbff9e24188"
+                },
+                {
+                  "direction": "successor",
+                  "reference_node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+                  "variant_node_id": "Id_0b0aacfdfb0eb6cb"
+                }
+              ]
+            },
+            {
+              "reference": {
+                "node_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+                "predecessor_ids": [],
+                "successor_ids": [
+                  "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+                ],
+                "in_degree": 0,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_f54c6bbff9e24188",
+                "predecessor_ids": [],
+                "successor_ids": [
+                  "Id_cc3911e8a95642ec"
+                ],
+                "in_degree": 0,
+                "out_degree": 1
+              },
+              "matched_neighbors": [
+                {
+                  "direction": "successor",
+                  "reference_node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+                  "variant_node_id": "Id_cc3911e8a95642ec"
+                }
+              ]
+            },
+            {
+              "reference": {
+                "node_id": "Id_c4d65e81-c03c-4448-b16e-30e66f1889ea",
+                "predecessor_ids": [
+                  "Id_778fd50a-2f20-4db3-9a8b-ea705dc632c1"
+                ],
+                "successor_ids": [
+                  "Id_69abd614-343f-4d22-a7e2-5d546051dc02",
+                  "Id_39e26069-902c-4ec6-84c8-f2431c97c4d8",
+                  "Id_febfcfab-7199-445f-ac65-16405d5968d7",
+                  "Id_00c1c0de-a945-4c67-8347-f9569d10f77f"
+                ],
+                "in_degree": 1,
+                "out_degree": 4
+              },
+              "variant": {
+                "node_id": "Id_e21cb0fb5a88b9f5",
+                "predecessor_ids": [
+                  "Id_fe6dfa668ab83cbb",
+                  "Id_fe6dfa668ab83cbb"
+                ],
+                "successor_ids": [
+                  "Id_bdddce074993a8e7",
+                  "Id_849ec2be6663d51f",
+                  "Id_5792e5c3c4587144",
+                  "Id_75944a15a2960eff"
+                ],
+                "in_degree": 2,
+                "out_degree": 4
+              },
+              "matched_neighbors": [
+                {
+                  "direction": "predecessor",
+                  "reference_node_id": "Id_778fd50a-2f20-4db3-9a8b-ea705dc632c1",
+                  "variant_node_id": "Id_fe6dfa668ab83cbb"
+                },
+                {
+                  "direction": "successor",
+                  "reference_node_id": "Id_69abd614-343f-4d22-a7e2-5d546051dc02",
+                  "variant_node_id": "Id_bdddce074993a8e7"
+                },
+                {
+                  "direction": "successor",
+                  "reference_node_id": "Id_39e26069-902c-4ec6-84c8-f2431c97c4d8",
+                  "variant_node_id": "Id_849ec2be6663d51f"
+                },
+                {
+                  "direction": "successor",
+                  "reference_node_id": "Id_febfcfab-7199-445f-ac65-16405d5968d7",
+                  "variant_node_id": "Id_5792e5c3c4587144"
+                },
+                {
+                  "direction": "successor",
+                  "reference_node_id": "Id_00c1c0de-a945-4c67-8347-f9569d10f77f",
+                  "variant_node_id": "Id_75944a15a2960eff"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            {
+              "source": "alignment",
+              "description": "exact normalised label"
+            },
+            {
+              "source": "alignment",
+              "description": "exact normalised label"
+            },
+            {
+              "source": "alignment",
+              "description": "exact normalised label"
+            },
+            {
+              "source": "alignment",
+              "description": "structural context 1.00, degree 1.00"
+            },
+            {
+              "source": "alignment",
+              "description": "structural context 1.00, degree 0.91"
+            },
+            {
+              "source": "graph",
+              "description": "Direct predecessor and successor context for aligned nodes."
+            },
+            {
+              "source": "lane",
+              "description": "\"ED\" -> \"Emergency Desk\"",
+              "value": {
+                "before": {
+                  "name": "ED"
+                },
+                "after": {
+                  "name": "Emergency Desk"
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "op": "DELETE_FLOW",
+        "legacy_op": "DELETE_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": {
+          "source": "<exclusive gateway (XOR)>",
+          "target": "Displays the message \"data not found\".",
+          "source_id": "Id_8a71f31d-70b3-48c5-bc2c-eea96af4d56f",
+          "target_id": "Id_d877f453-58b4-46a1-aa8c-b53c44b2a526"
+        },
+        "after": null,
+        "detail": "flow removed (1x)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false,
+        "schema_version": "change-v1",
+        "change": {
+          "type": "DELETE_FLOW",
+          "legacy_type": "DELETE_FLOW",
+          "category": 3,
+          "category_name": "Sequence, flow, and branching",
+          "element": "flow",
+          "before": {
+            "source": "<exclusive gateway (XOR)>",
+            "target": "Displays the message \"data not found\".",
+            "source_id": "Id_8a71f31d-70b3-48c5-bc2c-eea96af4d56f",
+            "target_id": "Id_d877f453-58b4-46a1-aa8c-b53c44b2a526"
+          },
+          "after": null,
+          "detail": "flow removed (1x)",
+          "label": "unmatched",
+          "confidence": "high",
+          "needs_review": false
+        },
+        "evidence": {
+          "alignment": [
+            {
+              "reference_node_id": "Id_8a71f31d-70b3-48c5-bc2c-eea96af4d56f",
+              "variant_node_id": "Id_4c7e1d951531c901",
+              "label": "identical",
+              "score": 0.773,
+              "reason": "structural context 0.67, degree 0.80",
+              "confidence": "high",
+              "needs_review": false
+            },
+            {
+              "reference_node_id": "Id_d877f453-58b4-46a1-aa8c-b53c44b2a526",
+              "variant_node_id": "Id_871ed5b3f61043db",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "exact normalised label",
+              "confidence": "high",
+              "needs_review": false
+            }
+          ],
+          "structural_context": [
+            {
+              "reference": {
+                "node_id": "Id_8a71f31d-70b3-48c5-bc2c-eea96af4d56f",
+                "predecessor_ids": [
+                  "Id_082521f7-2373-493e-b116-ed46f8443646"
+                ],
+                "successor_ids": [
+                  "Id_b95890b5-92e4-432a-b709-a96b40733427",
+                  "Id_d877f453-58b4-46a1-aa8c-b53c44b2a526"
+                ],
+                "in_degree": 1,
+                "out_degree": 2
+              },
+              "variant": {
+                "node_id": "Id_4c7e1d951531c901",
+                "predecessor_ids": [
+                  "Id_5eb3e937ded6d785"
+                ],
+                "successor_ids": [
+                  "Id_4613fbfb3ef07c98"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "matched_neighbors": [
+                {
+                  "direction": "predecessor",
+                  "reference_node_id": "Id_082521f7-2373-493e-b116-ed46f8443646",
+                  "variant_node_id": "Id_5eb3e937ded6d785"
+                },
+                {
+                  "direction": "successor",
+                  "reference_node_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+                  "variant_node_id": "Id_4613fbfb3ef07c98"
+                }
+              ]
+            },
+            {
+              "reference": {
+                "node_id": "Id_d877f453-58b4-46a1-aa8c-b53c44b2a526",
+                "predecessor_ids": [
+                  "Id_8a71f31d-70b3-48c5-bc2c-eea96af4d56f"
+                ],
+                "successor_ids": [
+                  "Id_7bcfb632-b79c-4c0f-b3d7-4da10fd0b486"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_871ed5b3f61043db",
+                "predecessor_ids": [],
+                "successor_ids": [
+                  "Id_4b9d853b63b62d4b"
+                ],
+                "in_degree": 0,
+                "out_degree": 1
+              },
+              "matched_neighbors": [
+                {
+                  "direction": "successor",
+                  "reference_node_id": "Id_7bcfb632-b79c-4c0f-b3d7-4da10fd0b486",
+                  "variant_node_id": "Id_4b9d853b63b62d4b"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            {
+              "source": "alignment",
+              "description": "structural context 0.67, degree 0.80"
+            },
+            {
+              "source": "alignment",
+              "description": "exact normalised label"
+            },
+            {
+              "source": "graph",
+              "description": "Direct predecessor and successor context for aligned nodes."
+            },
+            {
+              "source": "graph",
+              "description": "flow removed (1x)",
+              "value": {
+                "before": {
+                  "source": "<exclusive gateway (XOR)>",
+                  "target": "Displays the message \"data not found\".",
+                  "source_id": "Id_8a71f31d-70b3-48c5-bc2c-eea96af4d56f",
+                  "target_id": "Id_d877f453-58b4-46a1-aa8c-b53c44b2a526"
+                },
+                "after": null
+              }
+            }
+          ]
+        }
+      },
+      {
+        "op": "INSERT_FLOW",
+        "legacy_op": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Selects the condition button",
+          "target": "<exclusive gateway (XOR)>",
+          "source_id": "Id_fe6dfa668ab83cbb",
+          "target_id": "Id_e21cb0fb5a88b9f5"
+        },
+        "detail": "flow added (1x)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false,
+        "schema_version": "change-v1",
+        "change": {
+          "type": "INSERT_FLOW",
+          "legacy_type": "INSERT_FLOW",
+          "category": 3,
+          "category_name": "Sequence, flow, and branching",
+          "element": "flow",
+          "before": null,
+          "after": {
+            "source": "Selects the condition button",
+            "target": "<exclusive gateway (XOR)>",
+            "source_id": "Id_fe6dfa668ab83cbb",
+            "target_id": "Id_e21cb0fb5a88b9f5"
+          },
+          "detail": "flow added (1x)",
+          "label": "unmatched",
+          "confidence": "high",
+          "needs_review": false
+        },
+        "evidence": {
+          "alignment": [
+            {
+              "reference_node_id": "Id_778fd50a-2f20-4db3-9a8b-ea705dc632c1",
+              "variant_node_id": "Id_fe6dfa668ab83cbb",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "exact normalised label",
+              "confidence": "high",
+              "needs_review": false
+            },
+            {
+              "reference_node_id": "Id_c4d65e81-c03c-4448-b16e-30e66f1889ea",
+              "variant_node_id": "Id_e21cb0fb5a88b9f5",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "structural context 1.00, degree 0.91",
+              "confidence": "high",
+              "needs_review": false
+            }
+          ],
+          "structural_context": [
+            {
+              "reference": {
+                "node_id": "Id_778fd50a-2f20-4db3-9a8b-ea705dc632c1",
+                "predecessor_ids": [
+                  "Id_7bcfb632-b79c-4c0f-b3d7-4da10fd0b486"
+                ],
+                "successor_ids": [
+                  "Id_c4d65e81-c03c-4448-b16e-30e66f1889ea"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_fe6dfa668ab83cbb",
+                "predecessor_ids": [
+                  "Id_4b9d853b63b62d4b"
+                ],
+                "successor_ids": [
+                  "Id_e21cb0fb5a88b9f5",
+                  "Id_e21cb0fb5a88b9f5"
+                ],
+                "in_degree": 1,
+                "out_degree": 2
+              },
+              "matched_neighbors": [
+                {
+                  "direction": "predecessor",
+                  "reference_node_id": "Id_7bcfb632-b79c-4c0f-b3d7-4da10fd0b486",
+                  "variant_node_id": "Id_4b9d853b63b62d4b"
+                },
+                {
+                  "direction": "successor",
+                  "reference_node_id": "Id_c4d65e81-c03c-4448-b16e-30e66f1889ea",
+                  "variant_node_id": "Id_e21cb0fb5a88b9f5"
+                }
+              ]
+            },
+            {
+              "reference": {
+                "node_id": "Id_c4d65e81-c03c-4448-b16e-30e66f1889ea",
+                "predecessor_ids": [
+                  "Id_778fd50a-2f20-4db3-9a8b-ea705dc632c1"
+                ],
+                "successor_ids": [
+                  "Id_69abd614-343f-4d22-a7e2-5d546051dc02",
+                  "Id_39e26069-902c-4ec6-84c8-f2431c97c4d8",
+                  "Id_febfcfab-7199-445f-ac65-16405d5968d7",
+                  "Id_00c1c0de-a945-4c67-8347-f9569d10f77f"
+                ],
+                "in_degree": 1,
+                "out_degree": 4
+              },
+              "variant": {
+                "node_id": "Id_e21cb0fb5a88b9f5",
+                "predecessor_ids": [
+                  "Id_fe6dfa668ab83cbb",
+                  "Id_fe6dfa668ab83cbb"
+                ],
+                "successor_ids": [
+                  "Id_bdddce074993a8e7",
+                  "Id_849ec2be6663d51f",
+                  "Id_5792e5c3c4587144",
+                  "Id_75944a15a2960eff"
+                ],
+                "in_degree": 2,
+                "out_degree": 4
+              },
+              "matched_neighbors": [
+                {
+                  "direction": "predecessor",
+                  "reference_node_id": "Id_778fd50a-2f20-4db3-9a8b-ea705dc632c1",
+                  "variant_node_id": "Id_fe6dfa668ab83cbb"
+                },
+                {
+                  "direction": "successor",
+                  "reference_node_id": "Id_69abd614-343f-4d22-a7e2-5d546051dc02",
+                  "variant_node_id": "Id_bdddce074993a8e7"
+                },
+                {
+                  "direction": "successor",
+                  "reference_node_id": "Id_39e26069-902c-4ec6-84c8-f2431c97c4d8",
+                  "variant_node_id": "Id_849ec2be6663d51f"
+                },
+                {
+                  "direction": "successor",
+                  "reference_node_id": "Id_febfcfab-7199-445f-ac65-16405d5968d7",
+                  "variant_node_id": "Id_5792e5c3c4587144"
+                },
+                {
+                  "direction": "successor",
+                  "reference_node_id": "Id_00c1c0de-a945-4c67-8347-f9569d10f77f",
+                  "variant_node_id": "Id_75944a15a2960eff"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            {
+              "source": "alignment",
+              "description": "exact normalised label"
+            },
+            {
+              "source": "alignment",
+              "description": "structural context 1.00, degree 0.91"
+            },
+            {
+              "source": "graph",
+              "description": "Direct predecessor and successor context for aligned nodes."
+            },
+            {
+              "source": "graph",
+              "description": "flow added (1x)",
+              "value": {
+                "before": null,
+                "after": {
+                  "source": "Selects the condition button",
+                  "target": "<exclusive gateway (XOR)>",
+                  "source_id": "Id_fe6dfa668ab83cbb",
+                  "target_id": "Id_e21cb0fb5a88b9f5"
+                }
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "behavior": {
+      "equivalent": false,
+      "inconclusive": false,
+      "method": "trace_equivalence (tau-closure + subset construction)",
+      "counterexample": {
+        "direction": "reference_only",
+        "trace": [
+          "Wants to create an Emergency room Triage",
+          "Displays the Emergency room Triage form",
+          "Enters register number of a patient",
+          "Sreads the Registration database",
+          "Displays the message \"data not found\".",
+          "Selects the condition button",
+          "Bad",
+          "Selects the save button",
+          "Invisible Task"
+        ],
+        "detail": "only this model can execute the differing task and still complete"
+      },
+      "dfa_states": {
+        "reference": 10,
+        "variant": 10
+      },
+      "truncated": false,
+      "reference_lts": {
+        "states": 23,
+        "transitions": 27,
+        "final_states": 1,
+        "deadlock_states": 0,
+        "truncated": false
+      },
+      "variant_lts": {
+        "states": 22,
+        "transitions": 25,
+        "final_states": 1,
+        "deadlock_states": 0,
+        "truncated": false
+      },
+      "trace_samples": {
+        "reference": {
+          "count": 8,
+          "traces": [
+            [
+              "Wants to create an Emergency room Triage",
+              "Displays the Emergency room Triage form",
+              "Enters register number of a patient",
+              "Sreads the Registration database",
+              "Displays the message \"data not found\".",
+              "Selects the condition button",
+              "Bad",
+              "Selects the save button",
+              "Invisible Task"
+            ],
+            [
+              "Wants to create an Emergency room Triage",
+              "Displays the Emergency room Triage form",
+              "Enters register number of a patient",
+              "Sreads the Registration database",
+              "Displays the message \"data not found\".",
+              "Selects the condition button",
+              "Bad",
+              "Selects the save button",
+              "Saves the triages"
+            ],
+            [
+              "Wants to create an Emergency room Triage",
+              "Displays the Emergency room Triage form",
+              "Enters register number of a patient",
+              "Sreads the Registration database",
+              "Displays the message \"data not found\".",
+              "Selects the condition button",
+              "Bad not emerfency",
+              "Selects the save button",
+              "Invisible Task"
+            ],
+            [
+              "Wants to create an Emergency room Triage",
+              "Displays the Emergency room Triage form",
+              "Enters register number of a patient",
+              "Sreads the Registration database",
+              "Displays the message \"data not found\".",
+              "Selects the condition button",
+              "Bad not emerfency",
+              "Selects the save button",
+              "Saves the triages"
+            ],
+            [
+              "Wants to create an Emergency room Triage",
+              "Displays the Emergency room Triage form",
+              "Enters register number of a patient",
+              "Sreads the Registration database",
+              "Displays the message \"data not found\".",
+              "Selects the condition button",
+              "Deceased",
+              "Selects the save button",
+              "Invisible Task"
+            ],
+            [
+              "Wants to create an Emergency room Triage",
+              "Displays the Emergency room Triage form",
+              "Enters register number of a patient",
+              "Sreads the Registration database",
+              "Displays the message \"data not found\".",
+              "Selects the condition button",
+              "Deceased",
+              "Selects the save button",
+              "Saves the triages"
+            ],
+            [
+              "Wants to create an Emergency room Triage",
+              "Displays the Emergency room Triage form",
+              "Enters register number of a patient",
+              "Sreads the Registration database",
+              "Displays the message \"data not found\".",
+              "Selects the condition button",
+              "Emerfency",
+              "Selects the save button",
+              "Invisible Task"
+            ],
+            [
+              "Wants to create an Emergency room Triage",
+              "Displays the Emergency room Triage form",
+              "Enters register number of a patient",
+              "Sreads the Registration database",
+              "Displays the message \"data not found\".",
+              "Selects the condition button",
+              "Emerfency",
+              "Selects the save button",
+              "Saves the triages"
+            ]
+          ],
+          "truncated": false
+        },
+        "variant": {
+          "count": 8,
+          "traces": [
+            [
+              "Wants to create an Emergency room Triage",
+              "Displays the Emergency room Triage form",
+              "Enters register number of a patient",
+              "Sreads the Registration database",
+              "Displays patient information",
+              "Selects the condition button",
+              "Bad",
+              "Selects the save button",
+              "Invisible Task"
+            ],
+            [
+              "Wants to create an Emergency room Triage",
+              "Displays the Emergency room Triage form",
+              "Enters register number of a patient",
+              "Sreads the Registration database",
+              "Displays patient information",
+              "Selects the condition button",
+              "Bad",
+              "Selects the save button",
+              "Saves the triages"
+            ],
+            [
+              "Wants to create an Emergency room Triage",
+              "Displays the Emergency room Triage form",
+              "Enters register number of a patient",
+              "Sreads the Registration database",
+              "Displays patient information",
+              "Selects the condition button",
+              "Bad not emerfency",
+              "Selects the save button",
+              "Invisible Task"
+            ],
+            [
+              "Wants to create an Emergency room Triage",
+              "Displays the Emergency room Triage form",
+              "Enters register number of a patient",
+              "Sreads the Registration database",
+              "Displays patient information",
+              "Selects the condition button",
+              "Bad not emerfency",
+              "Selects the save button",
+              "Saves the triages"
+            ],
+            [
+              "Wants to create an Emergency room Triage",
+              "Displays the Emergency room Triage form",
+              "Enters register number of a patient",
+              "Sreads the Registration database",
+              "Displays patient information",
+              "Selects the condition button",
+              "Deceased",
+              "Selects the save button",
+              "Invisible Task"
+            ],
+            [
+              "Wants to create an Emergency room Triage",
+              "Displays the Emergency room Triage form",
+              "Enters register number of a patient",
+              "Sreads the Registration database",
+              "Displays patient information",
+              "Selects the condition button",
+              "Deceased",
+              "Selects the save button",
+              "Saves the triages"
+            ],
+            [
+              "Wants to create an Emergency room Triage",
+              "Displays the Emergency room Triage form",
+              "Enters register number of a patient",
+              "Sreads the Registration database",
+              "Displays patient information",
+              "Selects the condition button",
+              "Emerfency",
+              "Selects the save button",
+              "Invisible Task"
+            ],
+            [
+              "Wants to create an Emergency room Triage",
+              "Displays the Emergency room Triage form",
+              "Enters register number of a patient",
+              "Sreads the Registration database",
+              "Displays patient information",
+              "Selects the condition button",
+              "Emerfency",
+              "Selects the save button",
+              "Saves the triages"
+            ]
+          ],
+          "truncated": false
+        }
+      }
+    },
+    "fragments": {
+      "count": 49,
+      "affected": [
+        {
+          "id": "R-root",
+          "entry": "(start)",
+          "exit": "(end)",
+          "size": 23,
+          "nodes": [
+            "Deceased",
+            "Sreads the Registration database",
+            "Enters register number of a patient",
+            "<exclusive gateway (XOR)>",
+            "<exclusive gateway (XOR)>",
+            "Bad not emerfency",
+            "Bad",
+            "<exclusive gateway (XOR)>",
+            "Selects the condition button",
+            "<exclusive gateway (XOR)>",
+            "<exclusive gateway (XOR)>",
+            "Wants to create an Emergency room Triage",
+            "<start event>",
+            "Invisible Task",
+            "<end event>",
+            "Selects the save button",
+            "Displays patient information",
+            "Displays the Emergency room Triage form",
+            "Saves the triages",
+            "<exclusive gateway (XOR)>",
+            "Displays the message \"data not found\".",
+            "Emerfency",
+            "Triage response deadline reached"
+          ],
+          "node_ids": [
+            "Id_00c1c0de-a945-4c67-8347-f9569d10f77f",
+            "Id_082521f7-2373-493e-b116-ed46f8443646",
+            "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+            "Id_0b5b77be-75b0-45a9-bd17-b1997420ce28",
+            "Id_30480a4a-9208-4c99-a015-5b6c33e47dfd",
+            "Id_39e26069-902c-4ec6-84c8-f2431c97c4d8",
+            "Id_69abd614-343f-4d22-a7e2-5d546051dc02",
+            "Id_6fe753e9-ea2f-4694-a19f-d7585b540d01",
+            "Id_778fd50a-2f20-4db3-9a8b-ea705dc632c1",
+            "Id_7bcfb632-b79c-4c0f-b3d7-4da10fd0b486",
+            "Id_8a71f31d-70b3-48c5-bc2c-eea96af4d56f",
+            "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+            "Id_a61c944a-4e06-416c-8054-72710c5547db",
+            "Id_b210868a-cf5c-4157-b86e-b21d426d3851",
+            "Id_b2834f10-e7c5-4c97-92b1-ed0e4758ef8a",
+            "Id_b95890b5-92e4-432a-b709-a96b40733427",
+            "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+            "Id_be8fff2e-b098-45e2-b716-8f162b0c4ced",
+            "Id_c4d65e81-c03c-4448-b16e-30e66f1889ea",
+            "Id_d877f453-58b4-46a1-aa8c-b53c44b2a526",
+            "Id_febfcfab-7199-445f-ac65-16405d5968d7",
+            "Mut_Triage_Deadline"
+          ],
+          "status": "checked",
+          "equivalent": false,
+          "method": "trace_equivalence (tau-closure + subset construction)",
+          "counterexample": {
+            "direction": "reference_only",
+            "trace": [
+              "Wants to create an Emergency room Triage",
+              "Displays the Emergency room Triage form",
+              "Enters register number of a patient",
+              "Sreads the Registration database",
+              "Displays the message \"data not found\".",
+              "Selects the condition button",
+              "Bad",
+              "Selects the save button",
+              "Invisible Task"
+            ],
+            "detail": "only this model can execute the differing task and still complete"
+          },
+          "states": {
+            "reference": 23,
+            "variant": 22
+          }
+        }
+      ]
+    },
+    "fusion": {
+      "overall": "behavioral_change",
+      "needs_review": false,
+      "element_verdicts": [
+        {
+          "a": "Bad",
+          "b": "Bad",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Bad not emerfency",
+          "b": "Bad not emerfency",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Deceased",
+          "b": "Deceased",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Displays patient information",
+          "b": "Displays patient information",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Displays the Emergency room Triage form",
+          "b": "Displays the Emergency room Triage form",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Displays the message \"data not found\".",
+          "b": "Displays the message \"data not found\".",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Emerfency",
+          "b": "Emerfency",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Enters register number of a patient",
+          "b": "Enters register number of a patient",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Saves the triages",
+          "b": "Saves the triages",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Selects the condition button",
+          "b": "Selects the condition button",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Selects the save button",
+          "b": "Selects the save button",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Sreads the Registration database",
+          "b": "Sreads the Registration database",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Triage response deadline reached",
+          "b": "Triage response deadline reached",
+          "label": "identical",
+          "verdict": "behavioral_change",
+          "behaviour_scope": "R-root",
+          "equivalent": false,
+          "needs_review": false
+        },
+        {
+          "a": "Wants to create an Emergency room Triage",
+          "b": "Wants to create an Emergency room Triage",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "<exclusive gateway (XOR)>",
+          "b": "<exclusive gateway (XOR)>",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "<exclusive gateway (XOR)>",
+          "b": "<exclusive gateway (XOR)>",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "<exclusive gateway (XOR)>",
+          "b": "<exclusive gateway (XOR)>",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "<exclusive gateway (XOR)>",
+          "b": "<exclusive gateway (XOR)>",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "<start event>",
+          "b": "<start event>",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "<exclusive gateway (XOR)>",
+          "b": "<exclusive gateway (XOR)>",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "<exclusive gateway (XOR)>",
+          "b": "<exclusive gateway (XOR)>",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "<end event>",
+          "b": "<end event>",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Invisible Task",
+          "b": "Invisible Task",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        }
+      ],
+      "verdict_counts": {
+        "unchanged": 22,
+        "behavioral_change": 1
+      },
+      "operation_counts": {
+        "BOUNDARY_CHANGE": 1,
+        "RENAME_LANE": 1,
+        "DELETE_FLOW": 1,
+        "INSERT_FLOW": 1
+      },
+      "legacy_operation_counts": {
+        "BOUNDARY_CHANGE": 1,
+        "RENAME_SWIMLANE": 1,
+        "DELETE_FLOW": 1,
+        "INSERT_FLOW": 1
+      }
+    }
+  }
+}

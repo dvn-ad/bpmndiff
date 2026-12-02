@@ -1,0 +1,1263 @@
+{
+  "schema": "bpmndiff-pair-evaluation-v1",
+  "pair": {
+    "base_id": "63",
+    "variant": "k2_newids",
+    "k": 2,
+    "id_policy": "newids",
+    "scenario": "new_ids",
+    "mode": "hybrid",
+    "reference": "63/reference_k2.bpmn",
+    "variant_path": "63/k2_newids.bpmn",
+    "ground_truth": "63/k2_newids.groundtruth.json"
+  },
+  "metrics": {
+    "overall": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "support": 2,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "by_change_type": {
+      "INSERT_FLOW": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "DELETE_FLOW": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    }
+  },
+  "false_positives": [],
+  "false_negatives": [],
+  "normalized_keys": {
+    "predicted": [
+      {
+        "change_type": "DELETE_FLOW",
+        "identity": [
+          "Id_082521f7-2373-493e-b116-ed46f8443646",
+          "Id_b95890b5-92e4-432a-b709-a96b40733427"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "INSERT_FLOW",
+        "identity": [
+          "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+          "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+        ],
+        "count": 1
+      }
+    ],
+    "ground_truth": [
+      {
+        "change_type": "DELETE_FLOW",
+        "identity": [
+          "Id_082521f7-2373-493e-b116-ed46f8443646",
+          "Id_b95890b5-92e4-432a-b709-a96b40733427"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "INSERT_FLOW",
+        "identity": [
+          "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+          "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+        ],
+        "count": 1
+      }
+    ]
+  },
+  "predicted_operations": [
+    {
+      "op": "DELETE_FLOW",
+      "legacy_op": "DELETE_FLOW",
+      "category": 3,
+      "category_name": "Sequence, flow, and branching",
+      "element": "flow",
+      "before": {
+        "source": "Queries database",
+        "target": "Displays the query result",
+        "source_id": "Id_082521f7-2373-493e-b116-ed46f8443646",
+        "target_id": "Id_b95890b5-92e4-432a-b709-a96b40733427"
+      },
+      "after": null,
+      "detail": "flow removed (1x)",
+      "label": "unmatched",
+      "confidence": "high",
+      "needs_review": false,
+      "schema_version": "change-v1",
+      "change": {
+        "type": "DELETE_FLOW",
+        "legacy_type": "DELETE_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": {
+          "source": "Queries database",
+          "target": "Displays the query result",
+          "source_id": "Id_082521f7-2373-493e-b116-ed46f8443646",
+          "target_id": "Id_b95890b5-92e4-432a-b709-a96b40733427"
+        },
+        "after": null,
+        "detail": "flow removed (1x)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [
+          {
+            "reference_node_id": "Id_082521f7-2373-493e-b116-ed46f8443646",
+            "variant_node_id": "Id_a374d333166d4799",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "exact normalised label",
+            "confidence": "high",
+            "needs_review": false
+          },
+          {
+            "reference_node_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+            "variant_node_id": "Id_6e589c00f0ba2e79",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "exact normalised label",
+            "confidence": "high",
+            "needs_review": false
+          }
+        ],
+        "structural_context": [
+          {
+            "reference": {
+              "node_id": "Id_082521f7-2373-493e-b116-ed46f8443646",
+              "predecessor_ids": [
+                "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde"
+              ],
+              "successor_ids": [
+                "Id_b95890b5-92e4-432a-b709-a96b40733427"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_a374d333166d4799",
+              "predecessor_ids": [
+                "Id_b06fc16a394f4830"
+              ],
+              "successor_ids": [],
+              "in_degree": 1,
+              "out_degree": 0
+            },
+            "matched_neighbors": [
+              {
+                "direction": "predecessor",
+                "reference_node_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+                "variant_node_id": "Id_b06fc16a394f4830"
+              }
+            ]
+          },
+          {
+            "reference": {
+              "node_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+              "predecessor_ids": [
+                "Id_082521f7-2373-493e-b116-ed46f8443646"
+              ],
+              "successor_ids": [
+                "Id_d7a120da-02a8-4de0-b984-e63dd5cda792"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_6e589c00f0ba2e79",
+              "predecessor_ids": [],
+              "successor_ids": [
+                "Id_a6824e042e845ad7"
+              ],
+              "in_degree": 0,
+              "out_degree": 1
+            },
+            "matched_neighbors": [
+              {
+                "direction": "successor",
+                "reference_node_id": "Id_d7a120da-02a8-4de0-b984-e63dd5cda792",
+                "variant_node_id": "Id_a6824e042e845ad7"
+              }
+            ]
+          }
+        ],
+        "observations": [
+          {
+            "source": "alignment",
+            "description": "exact normalised label"
+          },
+          {
+            "source": "alignment",
+            "description": "exact normalised label"
+          },
+          {
+            "source": "graph",
+            "description": "Direct predecessor and successor context for aligned nodes."
+          },
+          {
+            "source": "graph",
+            "description": "flow removed (1x)",
+            "value": {
+              "before": {
+                "source": "Queries database",
+                "target": "Displays the query result",
+                "source_id": "Id_082521f7-2373-493e-b116-ed46f8443646",
+                "target_id": "Id_b95890b5-92e4-432a-b709-a96b40733427"
+              },
+              "after": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "op": "INSERT_FLOW",
+      "legacy_op": "INSERT_FLOW",
+      "category": 3,
+      "category_name": "Sequence, flow, and branching",
+      "element": "flow",
+      "before": null,
+      "after": {
+        "source": "Wants to Update Patient Information",
+        "target": "Displays form of Updates Patient Information",
+        "source_id": "Id_fc718f9143c23355",
+        "target_id": "Id_afcbdea43cd2060a"
+      },
+      "detail": "flow added (1x)",
+      "label": "unmatched",
+      "confidence": "high",
+      "needs_review": false,
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_FLOW",
+        "legacy_type": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Wants to Update Patient Information",
+          "target": "Displays form of Updates Patient Information",
+          "source_id": "Id_fc718f9143c23355",
+          "target_id": "Id_afcbdea43cd2060a"
+        },
+        "detail": "flow added (1x)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [
+          {
+            "reference_node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "variant_node_id": "Id_fc718f9143c23355",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "exact normalised label",
+            "confidence": "high",
+            "needs_review": false
+          },
+          {
+            "reference_node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+            "variant_node_id": "Id_afcbdea43cd2060a",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "exact normalised label",
+            "confidence": "high",
+            "needs_review": false
+          }
+        ],
+        "structural_context": [
+          {
+            "reference": {
+              "node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+              "predecessor_ids": [
+                "Id_92cb515c-ae81-4364-a587-772f1bcc50f5"
+              ],
+              "successor_ids": [
+                "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_fc718f9143c23355",
+              "predecessor_ids": [
+                "Id_2489b3b1b065c192"
+              ],
+              "successor_ids": [
+                "Id_afcbdea43cd2060a",
+                "Id_afcbdea43cd2060a"
+              ],
+              "in_degree": 1,
+              "out_degree": 2
+            },
+            "matched_neighbors": [
+              {
+                "direction": "predecessor",
+                "reference_node_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+                "variant_node_id": "Id_2489b3b1b065c192"
+              },
+              {
+                "direction": "successor",
+                "reference_node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+                "variant_node_id": "Id_afcbdea43cd2060a"
+              }
+            ]
+          },
+          {
+            "reference": {
+              "node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+              "predecessor_ids": [
+                "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+              ],
+              "successor_ids": [
+                "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_afcbdea43cd2060a",
+              "predecessor_ids": [
+                "Id_fc718f9143c23355",
+                "Id_fc718f9143c23355"
+              ],
+              "successor_ids": [
+                "Id_b06fc16a394f4830"
+              ],
+              "in_degree": 2,
+              "out_degree": 1
+            },
+            "matched_neighbors": [
+              {
+                "direction": "predecessor",
+                "reference_node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+                "variant_node_id": "Id_fc718f9143c23355"
+              },
+              {
+                "direction": "successor",
+                "reference_node_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+                "variant_node_id": "Id_b06fc16a394f4830"
+              }
+            ]
+          }
+        ],
+        "observations": [
+          {
+            "source": "alignment",
+            "description": "exact normalised label"
+          },
+          {
+            "source": "alignment",
+            "description": "exact normalised label"
+          },
+          {
+            "source": "graph",
+            "description": "Direct predecessor and successor context for aligned nodes."
+          },
+          {
+            "source": "graph",
+            "description": "flow added (1x)",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "Wants to Update Patient Information",
+                "target": "Displays form of Updates Patient Information",
+                "source_id": "Id_fc718f9143c23355",
+                "target_id": "Id_afcbdea43cd2060a"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "ground_truth_operations": [
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "DELETE_FLOW",
+        "legacy_type": "DELETE_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": {
+          "source": "Queries database",
+          "target": "Displays the query result",
+          "source_id": "Id_082521f7-2373-493e-b116-ed46f8443646",
+          "target_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+          "condition": "",
+          "is_default": false
+        },
+        "after": null,
+        "detail": "flow removed from \"Queries database\" to \"Displays the query result\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow removed from \"Queries database\" to \"Displays the query result\" (1x)",
+            "value": {
+              "before": {
+                "source": "Queries database",
+                "target": "Displays the query result",
+                "source_id": "Id_082521f7-2373-493e-b116-ed46f8443646",
+                "target_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+                "condition": "",
+                "is_default": false
+              },
+              "after": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_FLOW",
+        "legacy_type": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Wants to Update Patient Information",
+          "target": "Displays form of Updates Patient Information",
+          "source_id": "Id_fc718f9143c23355",
+          "target_id": "Id_afcbdea43cd2060a",
+          "condition": "",
+          "is_default": false
+        },
+        "detail": "flow added from \"Wants to Update Patient Information\" to \"Displays form of Updates Patient Information\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow added from \"Wants to Update Patient Information\" to \"Displays form of Updates Patient Information\" (1x)",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "Wants to Update Patient Information",
+                "target": "Displays form of Updates Patient Information",
+                "source_id": "Id_fc718f9143c23355",
+                "target_id": "Id_afcbdea43cd2060a",
+                "condition": "",
+                "is_default": false
+              }
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "comparison": {
+    "mode": "A",
+    "alignment_strategy": "hybrid",
+    "reference": {
+      "id": "Id_936a3d55-24cf-4edf-b0f2-e8dab5e9be29",
+      "name": "reference_k2.bpmn",
+      "source": "C:\\Users\\User\\Documents\\Kuliah\\Semester 5\\Sistem Enterprise\\bpmndiff\\dataset\\synthetic_taxonomy\\63\\reference_k2.bpmn",
+      "format": "bpmn",
+      "pool": "Updates Patient Information",
+      "stats": {
+        "nodes": 13,
+        "edges": 13,
+        "tasks": 9,
+        "gateways": 2,
+        "events": 2,
+        "lanes": 2,
+        "message_flows": 0,
+        "data_elements": 23
+      }
+    },
+    "variant": {
+      "id": "Id_19a55e8e4243726a",
+      "name": "k2_newids.bpmn",
+      "source": "C:\\Users\\User\\Documents\\Kuliah\\Semester 5\\Sistem Enterprise\\bpmndiff\\dataset\\synthetic_taxonomy\\63\\k2_newids.bpmn",
+      "format": "bpmn",
+      "pool": "Updates Patient Information",
+      "stats": {
+        "nodes": 13,
+        "edges": 13,
+        "tasks": 9,
+        "gateways": 2,
+        "events": 2,
+        "lanes": 2,
+        "message_flows": 0,
+        "data_elements": 23
+      }
+    },
+    "alignment": {
+      "counts": {
+        "identical": 13,
+        "synonym": 0,
+        "meaning_changed": 0,
+        "unmatched": 0,
+        "matched": 13,
+        "needs_review": 0
+      },
+      "pairs": [
+        {
+          "a": "Displays form of Updates Patient Information",
+          "b": "Displays form of Updates Patient Information",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+          "b_id": "Id_afcbdea43cd2060a"
+        },
+        {
+          "a": "Displays the query result",
+          "b": "Displays the query result",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+          "b_id": "Id_6e589c00f0ba2e79"
+        },
+        {
+          "a": "Enter an update information",
+          "b": "Enter an update information",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_d7a120da-02a8-4de0-b984-e63dd5cda792",
+          "b_id": "Id_a6824e042e845ad7"
+        },
+        {
+          "a": "Enters the medical record ID number",
+          "b": "Enters the medical record ID number",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+          "b_id": "Id_b06fc16a394f4830"
+        },
+        {
+          "a": "Queries database",
+          "b": "Queries database",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_082521f7-2373-493e-b116-ed46f8443646",
+          "b_id": "Id_a374d333166d4799"
+        },
+        {
+          "a": "Saves the Patient information",
+          "b": "Saves the Patient information",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_259b95ad-426d-4d16-8f7b-6371212aaf57",
+          "b_id": "Id_2ff538c62843d414"
+        },
+        {
+          "a": "Select an update button",
+          "b": "Select an update button",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_e024b86e-10e6-46f3-891a-4cf17601323b",
+          "b_id": "Id_38ba32621d6f3967"
+        },
+        {
+          "a": "Wants to Update Patient Information",
+          "b": "Wants to Update Patient Information",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+          "b_id": "Id_fc718f9143c23355"
+        },
+        {
+          "a": "<exclusive gateway (XOR)>",
+          "b": "<exclusive gateway (XOR)>",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "structural context 1.00, degree 1.00",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_7a3f28d2-8c48-4551-9672-ee6753bda510",
+          "b_id": "Id_fcf9e171ba1c6f18"
+        },
+        {
+          "a": "<start event>",
+          "b": "<start event>",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "structural context 1.00, degree 1.00",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+          "b_id": "Id_2489b3b1b065c192"
+        },
+        {
+          "a": "<exclusive gateway (XOR)>",
+          "b": "<exclusive gateway (XOR)>",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "structural context 1.00, degree 1.00",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_ccb484c1-0a50-4c27-be4e-ac809400520e",
+          "b_id": "Id_69aee2bffb63caa5"
+        },
+        {
+          "a": "<end event>",
+          "b": "<end event>",
+          "label": "identical",
+          "score": 0.38,
+          "reason": "structural context 0.00, degree 1.00",
+          "confidence": "medium",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_b210868a-cf5c-4157-b86e-b21d426d3851",
+          "b_id": "Id_f2270d9ccf72b9d3"
+        },
+        {
+          "a": "Invisible Task",
+          "b": "Invisible Task",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "structural context 1.00, degree 1.00",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_e5fb9f12-f98a-4a68-8087-c5d428355b13",
+          "b_id": "Id_87b8b10cf99fff92"
+        }
+      ]
+    },
+    "change_schema_version": "change-v1",
+    "operations": [
+      {
+        "op": "DELETE_FLOW",
+        "legacy_op": "DELETE_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": {
+          "source": "Queries database",
+          "target": "Displays the query result",
+          "source_id": "Id_082521f7-2373-493e-b116-ed46f8443646",
+          "target_id": "Id_b95890b5-92e4-432a-b709-a96b40733427"
+        },
+        "after": null,
+        "detail": "flow removed (1x)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false,
+        "schema_version": "change-v1",
+        "change": {
+          "type": "DELETE_FLOW",
+          "legacy_type": "DELETE_FLOW",
+          "category": 3,
+          "category_name": "Sequence, flow, and branching",
+          "element": "flow",
+          "before": {
+            "source": "Queries database",
+            "target": "Displays the query result",
+            "source_id": "Id_082521f7-2373-493e-b116-ed46f8443646",
+            "target_id": "Id_b95890b5-92e4-432a-b709-a96b40733427"
+          },
+          "after": null,
+          "detail": "flow removed (1x)",
+          "label": "unmatched",
+          "confidence": "high",
+          "needs_review": false
+        },
+        "evidence": {
+          "alignment": [
+            {
+              "reference_node_id": "Id_082521f7-2373-493e-b116-ed46f8443646",
+              "variant_node_id": "Id_a374d333166d4799",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "exact normalised label",
+              "confidence": "high",
+              "needs_review": false
+            },
+            {
+              "reference_node_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+              "variant_node_id": "Id_6e589c00f0ba2e79",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "exact normalised label",
+              "confidence": "high",
+              "needs_review": false
+            }
+          ],
+          "structural_context": [
+            {
+              "reference": {
+                "node_id": "Id_082521f7-2373-493e-b116-ed46f8443646",
+                "predecessor_ids": [
+                  "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde"
+                ],
+                "successor_ids": [
+                  "Id_b95890b5-92e4-432a-b709-a96b40733427"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_a374d333166d4799",
+                "predecessor_ids": [
+                  "Id_b06fc16a394f4830"
+                ],
+                "successor_ids": [],
+                "in_degree": 1,
+                "out_degree": 0
+              },
+              "matched_neighbors": [
+                {
+                  "direction": "predecessor",
+                  "reference_node_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+                  "variant_node_id": "Id_b06fc16a394f4830"
+                }
+              ]
+            },
+            {
+              "reference": {
+                "node_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+                "predecessor_ids": [
+                  "Id_082521f7-2373-493e-b116-ed46f8443646"
+                ],
+                "successor_ids": [
+                  "Id_d7a120da-02a8-4de0-b984-e63dd5cda792"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_6e589c00f0ba2e79",
+                "predecessor_ids": [],
+                "successor_ids": [
+                  "Id_a6824e042e845ad7"
+                ],
+                "in_degree": 0,
+                "out_degree": 1
+              },
+              "matched_neighbors": [
+                {
+                  "direction": "successor",
+                  "reference_node_id": "Id_d7a120da-02a8-4de0-b984-e63dd5cda792",
+                  "variant_node_id": "Id_a6824e042e845ad7"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            {
+              "source": "alignment",
+              "description": "exact normalised label"
+            },
+            {
+              "source": "alignment",
+              "description": "exact normalised label"
+            },
+            {
+              "source": "graph",
+              "description": "Direct predecessor and successor context for aligned nodes."
+            },
+            {
+              "source": "graph",
+              "description": "flow removed (1x)",
+              "value": {
+                "before": {
+                  "source": "Queries database",
+                  "target": "Displays the query result",
+                  "source_id": "Id_082521f7-2373-493e-b116-ed46f8443646",
+                  "target_id": "Id_b95890b5-92e4-432a-b709-a96b40733427"
+                },
+                "after": null
+              }
+            }
+          ]
+        }
+      },
+      {
+        "op": "INSERT_FLOW",
+        "legacy_op": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Wants to Update Patient Information",
+          "target": "Displays form of Updates Patient Information",
+          "source_id": "Id_fc718f9143c23355",
+          "target_id": "Id_afcbdea43cd2060a"
+        },
+        "detail": "flow added (1x)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false,
+        "schema_version": "change-v1",
+        "change": {
+          "type": "INSERT_FLOW",
+          "legacy_type": "INSERT_FLOW",
+          "category": 3,
+          "category_name": "Sequence, flow, and branching",
+          "element": "flow",
+          "before": null,
+          "after": {
+            "source": "Wants to Update Patient Information",
+            "target": "Displays form of Updates Patient Information",
+            "source_id": "Id_fc718f9143c23355",
+            "target_id": "Id_afcbdea43cd2060a"
+          },
+          "detail": "flow added (1x)",
+          "label": "unmatched",
+          "confidence": "high",
+          "needs_review": false
+        },
+        "evidence": {
+          "alignment": [
+            {
+              "reference_node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+              "variant_node_id": "Id_fc718f9143c23355",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "exact normalised label",
+              "confidence": "high",
+              "needs_review": false
+            },
+            {
+              "reference_node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+              "variant_node_id": "Id_afcbdea43cd2060a",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "exact normalised label",
+              "confidence": "high",
+              "needs_review": false
+            }
+          ],
+          "structural_context": [
+            {
+              "reference": {
+                "node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+                "predecessor_ids": [
+                  "Id_92cb515c-ae81-4364-a587-772f1bcc50f5"
+                ],
+                "successor_ids": [
+                  "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_fc718f9143c23355",
+                "predecessor_ids": [
+                  "Id_2489b3b1b065c192"
+                ],
+                "successor_ids": [
+                  "Id_afcbdea43cd2060a",
+                  "Id_afcbdea43cd2060a"
+                ],
+                "in_degree": 1,
+                "out_degree": 2
+              },
+              "matched_neighbors": [
+                {
+                  "direction": "predecessor",
+                  "reference_node_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+                  "variant_node_id": "Id_2489b3b1b065c192"
+                },
+                {
+                  "direction": "successor",
+                  "reference_node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+                  "variant_node_id": "Id_afcbdea43cd2060a"
+                }
+              ]
+            },
+            {
+              "reference": {
+                "node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+                "predecessor_ids": [
+                  "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+                ],
+                "successor_ids": [
+                  "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_afcbdea43cd2060a",
+                "predecessor_ids": [
+                  "Id_fc718f9143c23355",
+                  "Id_fc718f9143c23355"
+                ],
+                "successor_ids": [
+                  "Id_b06fc16a394f4830"
+                ],
+                "in_degree": 2,
+                "out_degree": 1
+              },
+              "matched_neighbors": [
+                {
+                  "direction": "predecessor",
+                  "reference_node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+                  "variant_node_id": "Id_fc718f9143c23355"
+                },
+                {
+                  "direction": "successor",
+                  "reference_node_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+                  "variant_node_id": "Id_b06fc16a394f4830"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            {
+              "source": "alignment",
+              "description": "exact normalised label"
+            },
+            {
+              "source": "alignment",
+              "description": "exact normalised label"
+            },
+            {
+              "source": "graph",
+              "description": "Direct predecessor and successor context for aligned nodes."
+            },
+            {
+              "source": "graph",
+              "description": "flow added (1x)",
+              "value": {
+                "before": null,
+                "after": {
+                  "source": "Wants to Update Patient Information",
+                  "target": "Displays form of Updates Patient Information",
+                  "source_id": "Id_fc718f9143c23355",
+                  "target_id": "Id_afcbdea43cd2060a"
+                }
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "behavior": {
+      "equivalent": false,
+      "inconclusive": false,
+      "method": "trace_equivalence (tau-closure + subset construction)",
+      "counterexample": {
+        "direction": "reference_only",
+        "trace": [
+          "Wants to Update Patient Information",
+          "Displays form of Updates Patient Information",
+          "Enters the medical record ID number",
+          "Queries database",
+          "Displays the query result",
+          "Enter an update information",
+          "Select an update button",
+          "Invisible Task"
+        ],
+        "detail": "only this model can complete the trace"
+      },
+      "dfa_states": {
+        "reference": 9,
+        "variant": 5
+      },
+      "truncated": false,
+      "reference_lts": {
+        "states": 14,
+        "transitions": 14,
+        "final_states": 1,
+        "deadlock_states": 0,
+        "truncated": false
+      },
+      "variant_lts": {
+        "states": 6,
+        "transitions": 5,
+        "final_states": 0,
+        "deadlock_states": 1,
+        "truncated": false
+      },
+      "trace_samples": {
+        "reference": {
+          "count": 2,
+          "traces": [
+            [
+              "Wants to Update Patient Information",
+              "Displays form of Updates Patient Information",
+              "Enters the medical record ID number",
+              "Queries database",
+              "Displays the query result",
+              "Enter an update information",
+              "Select an update button",
+              "Invisible Task"
+            ],
+            [
+              "Wants to Update Patient Information",
+              "Displays form of Updates Patient Information",
+              "Enters the medical record ID number",
+              "Queries database",
+              "Displays the query result",
+              "Enter an update information",
+              "Select an update button",
+              "Saves the Patient information"
+            ]
+          ],
+          "truncated": false
+        },
+        "variant": {
+          "count": 0,
+          "traces": [],
+          "truncated": false
+        }
+      }
+    },
+    "fragments": {
+      "count": 46,
+      "affected": [
+        {
+          "id": "R01",
+          "entry": "Queries database",
+          "exit": "Displays the query result",
+          "size": 2,
+          "nodes": [
+            "Queries database",
+            "Displays the query result"
+          ],
+          "node_ids": [
+            "Id_082521f7-2373-493e-b116-ed46f8443646",
+            "Id_b95890b5-92e4-432a-b709-a96b40733427"
+          ],
+          "status": "checked",
+          "equivalent": false,
+          "method": "trace_equivalence (tau-closure + subset construction)",
+          "counterexample": {
+            "direction": "variant_only",
+            "trace": [
+              "Displays the query result",
+              "Queries database"
+            ],
+            "detail": "only this model can execute the differing task and still complete"
+          },
+          "states": {
+            "reference": 3,
+            "variant": 4
+          }
+        },
+        {
+          "id": "R04",
+          "entry": "Wants to Update Patient Information",
+          "exit": "Displays form of Updates Patient Information",
+          "size": 2,
+          "nodes": [
+            "Wants to Update Patient Information",
+            "Displays form of Updates Patient Information"
+          ],
+          "node_ids": [
+            "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+          ],
+          "status": "checked",
+          "equivalent": true,
+          "method": "trace_equivalence (tau-closure + subset construction)",
+          "counterexample": null,
+          "states": {
+            "reference": 3,
+            "variant": 3
+          }
+        }
+      ]
+    },
+    "fusion": {
+      "overall": "behavioral_change",
+      "needs_review": false,
+      "element_verdicts": [
+        {
+          "a": "Displays form of Updates Patient Information",
+          "b": "Displays form of Updates Patient Information",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Displays the query result",
+          "b": "Displays the query result",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Enter an update information",
+          "b": "Enter an update information",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Enters the medical record ID number",
+          "b": "Enters the medical record ID number",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Queries database",
+          "b": "Queries database",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Saves the Patient information",
+          "b": "Saves the Patient information",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Select an update button",
+          "b": "Select an update button",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Wants to Update Patient Information",
+          "b": "Wants to Update Patient Information",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "<exclusive gateway (XOR)>",
+          "b": "<exclusive gateway (XOR)>",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "<start event>",
+          "b": "<start event>",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "<exclusive gateway (XOR)>",
+          "b": "<exclusive gateway (XOR)>",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "<end event>",
+          "b": "<end event>",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Invisible Task",
+          "b": "Invisible Task",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        }
+      ],
+      "verdict_counts": {
+        "unchanged": 13
+      },
+      "operation_counts": {
+        "DELETE_FLOW": 1,
+        "INSERT_FLOW": 1
+      },
+      "legacy_operation_counts": {
+        "DELETE_FLOW": 1,
+        "INSERT_FLOW": 1
+      }
+    }
+  }
+}

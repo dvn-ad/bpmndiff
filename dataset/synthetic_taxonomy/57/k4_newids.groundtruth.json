@@ -1,0 +1,656 @@
+{
+  "schema_version": "change-v1",
+  "dataset": "bpmndiff-taxonomy-synthetic-v1",
+  "base_id": "57",
+  "variant": "k4_newids",
+  "k": 4,
+  "id_policy": "newids",
+  "fixtures": [
+    "parallel_scaffold",
+    "subprocess_scaffold"
+  ],
+  "mutations": [
+    {
+      "kind": "sequentialize",
+      "split_id": "Mut_Parallel_Split",
+      "join_id": "Mut_Parallel_Join",
+      "first_id": "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+      "second_id": "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598"
+    },
+    {
+      "kind": "inline_subprocess",
+      "subprocess_id": "Mut_Subprocess",
+      "task_ids": [
+        "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+        "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+      ]
+    },
+    {
+      "kind": "insert_node",
+      "node_id": "Mut_Room_Search_Verification",
+      "name": "Capture room requirements",
+      "after_node": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+      "edge_id": "Id_941b5dd8-22eb-4537-aede-cfd6861ae915"
+    },
+    {
+      "kind": "data_change",
+      "data_id": "Mut_Room_Search_Request",
+      "name": "Room Search Request"
+    }
+  ],
+  "operations": [
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "DELETE_NODE",
+        "legacy_type": "DELETE",
+        "category": 1,
+        "category_name": "Steps (tasks and events)",
+        "element": "node",
+        "before": {
+          "id": "Mut_Parallel_Join",
+          "name": "Room search complete",
+          "kind": "and",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "lane": "System",
+          "pool": "Looking for room data"
+        },
+        "after": null,
+        "detail": "removed and: Room search complete",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "removed and: Room search complete",
+            "value": {
+              "before": {
+                "id": "Mut_Parallel_Join",
+                "name": "Room search complete",
+                "kind": "and",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "none",
+                "lane": "System",
+                "pool": "Looking for room data"
+              },
+              "after": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "DELETE_NODE",
+        "legacy_type": "DELETE",
+        "category": 1,
+        "category_name": "Steps (tasks and events)",
+        "element": "node",
+        "before": {
+          "id": "Mut_Parallel_Split",
+          "name": "Start room search",
+          "kind": "and",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "lane": "System",
+          "pool": "Looking for room data"
+        },
+        "after": null,
+        "detail": "removed and: Start room search",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "removed and: Start room search",
+            "value": {
+              "before": {
+                "id": "Mut_Parallel_Split",
+                "name": "Start room search",
+                "kind": "and",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "none",
+                "lane": "System",
+                "pool": "Looking for room data"
+              },
+              "after": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "DELETE_NODE",
+        "legacy_type": "DELETE",
+        "category": 1,
+        "category_name": "Steps (tasks and events)",
+        "element": "node",
+        "before": {
+          "id": "Mut_Subprocess",
+          "name": "Retrieve room availability",
+          "kind": "subprocess",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "lane": "System",
+          "pool": "Looking for room data"
+        },
+        "after": null,
+        "detail": "removed subprocess: Retrieve room availability",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "removed subprocess: Retrieve room availability",
+            "value": {
+              "before": {
+                "id": "Mut_Subprocess",
+                "name": "Retrieve room availability",
+                "kind": "subprocess",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "none",
+                "lane": "System",
+                "pool": "Looking for room data"
+              },
+              "after": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_NODE",
+        "legacy_type": "INSERT",
+        "category": 1,
+        "category_name": "Steps (tasks and events)",
+        "element": "node",
+        "before": null,
+        "after": {
+          "id": "Id_2eb58390b19ea443",
+          "name": "Capture room requirements",
+          "kind": "task",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "lane": "FO",
+          "pool": "Looking for room data"
+        },
+        "detail": "added task: Capture room requirements",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "added task: Capture room requirements",
+            "value": {
+              "before": null,
+              "after": {
+                "id": "Id_2eb58390b19ea443",
+                "name": "Capture room requirements",
+                "kind": "task",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "none",
+                "lane": "FO",
+                "pool": "Looking for room data"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "DELETE_FLOW",
+        "legacy_type": "DELETE_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": {
+          "source": "Displays the Looking for room data form",
+          "target": "Selects the room category",
+          "source_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+          "target_id": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+          "condition": "",
+          "is_default": false
+        },
+        "after": null,
+        "detail": "flow removed from \"Displays the Looking for room data form\" to \"Selects the room category\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow removed from \"Displays the Looking for room data form\" to \"Selects the room category\" (1x)",
+            "value": {
+              "before": {
+                "source": "Displays the Looking for room data form",
+                "target": "Selects the room category",
+                "source_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+                "target_id": "Id_1164e919-3f27-4d09-9a69-2a33a2e98847",
+                "condition": "",
+                "is_default": false
+              },
+              "after": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_FLOW",
+        "legacy_type": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Capture room requirements",
+          "target": "Selects the room category",
+          "source_id": "Id_2eb58390b19ea443",
+          "target_id": "Id_92c975f141bb2fd4",
+          "condition": "",
+          "is_default": false
+        },
+        "detail": "flow added from \"Capture room requirements\" to \"Selects the room category\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow added from \"Capture room requirements\" to \"Selects the room category\" (1x)",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "Capture room requirements",
+                "target": "Selects the room category",
+                "source_id": "Id_2eb58390b19ea443",
+                "target_id": "Id_92c975f141bb2fd4",
+                "condition": "",
+                "is_default": false
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_FLOW",
+        "legacy_type": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Displays the Looking for room data form",
+          "target": "Capture room requirements",
+          "source_id": "Id_d7d13da0d3e0d7d6",
+          "target_id": "Id_2eb58390b19ea443",
+          "condition": "",
+          "is_default": false
+        },
+        "detail": "flow added from \"Displays the Looking for room data form\" to \"Capture room requirements\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow added from \"Displays the Looking for room data form\" to \"Capture room requirements\" (1x)",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "Displays the Looking for room data form",
+                "target": "Capture room requirements",
+                "source_id": "Id_d7d13da0d3e0d7d6",
+                "target_id": "Id_2eb58390b19ea443",
+                "condition": "",
+                "is_default": false
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_FLOW",
+        "legacy_type": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Displays the query results to a table",
+          "target": "<end event>",
+          "source_id": "Id_3b061f12594c41f6",
+          "target_id": "Id_76691dd46b99d8f7",
+          "condition": "",
+          "is_default": false
+        },
+        "detail": "flow added from \"Displays the query results to a table\" to \"<end event>\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow added from \"Displays the query results to a table\" to \"<end event>\" (1x)",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "Displays the query results to a table",
+                "target": "<end event>",
+                "source_id": "Id_3b061f12594c41f6",
+                "target_id": "Id_76691dd46b99d8f7",
+                "condition": "",
+                "is_default": false
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_FLOW",
+        "legacy_type": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Queries to the Rooms database",
+          "target": "Displays the query results to a table",
+          "source_id": "Id_fb277e08fd503aef",
+          "target_id": "Id_3b061f12594c41f6",
+          "condition": "",
+          "is_default": false
+        },
+        "detail": "flow added from \"Queries to the Rooms database\" to \"Displays the query results to a table\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow added from \"Queries to the Rooms database\" to \"Displays the query results to a table\" (1x)",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "Queries to the Rooms database",
+                "target": "Displays the query results to a table",
+                "source_id": "Id_fb277e08fd503aef",
+                "target_id": "Id_3b061f12594c41f6",
+                "condition": "",
+                "is_default": false
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_FLOW",
+        "legacy_type": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Selects the room category",
+          "target": "Queries to the Rooms database",
+          "source_id": "Id_92c975f141bb2fd4",
+          "target_id": "Id_fb277e08fd503aef",
+          "condition": "",
+          "is_default": false
+        },
+        "detail": "flow added from \"Selects the room category\" to \"Queries to the Rooms database\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow added from \"Selects the room category\" to \"Queries to the Rooms database\" (1x)",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "Selects the room category",
+                "target": "Queries to the Rooms database",
+                "source_id": "Id_92c975f141bb2fd4",
+                "target_id": "Id_fb277e08fd503aef",
+                "condition": "",
+                "is_default": false
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "SEQUENTIALIZE",
+        "legacy_type": "SEQUENTIALIZE",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "node",
+        "before": {
+          "nodes": [
+            "Queries to the Rooms database",
+            "Displays the query results to a table"
+          ],
+          "node_ids": [
+            "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+            "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598"
+          ]
+        },
+        "after": {
+          "nodes": [
+            "Queries to the Rooms database",
+            "Displays the query results to a table"
+          ],
+          "node_ids": [
+            "Id_fb277e08fd503aef",
+            "Id_3b061f12594c41f6"
+          ]
+        },
+        "detail": "\"Queries to the Rooms database\" and \"Displays the query results to a table\" sequentialized",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "\"Queries to the Rooms database\" and \"Displays the query results to a table\" sequentialized",
+            "value": {
+              "before": {
+                "nodes": [
+                  "Queries to the Rooms database",
+                  "Displays the query results to a table"
+                ],
+                "node_ids": [
+                  "Id_61ffd82b-3da4-4f55-b5ea-a01fc381ca49",
+                  "Id_7fe42d3b-450f-4fbf-bbc1-02243994a598"
+                ]
+              },
+              "after": {
+                "nodes": [
+                  "Queries to the Rooms database",
+                  "Displays the query results to a table"
+                ],
+                "node_ids": [
+                  "Id_fb277e08fd503aef",
+                  "Id_3b061f12594c41f6"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INLINE_SUBPROCESS",
+        "legacy_type": "INLINE_SUBPROCESS",
+        "category": 4,
+        "category_name": "Sub-process structure",
+        "element": "subprocess",
+        "before": {
+          "subprocess": "Retrieve room availability",
+          "subprocess_id": "Mut_Subprocess"
+        },
+        "after": {
+          "tasks": [
+            "Wants Looking for room data",
+            "Reads the Room database"
+          ],
+          "task_ids": [
+            "Id_6091b7f1f603c290",
+            "Id_2f01bfe3e2587d4d"
+          ]
+        },
+        "detail": "sub-process \"Retrieve room availability\" inlined",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "sub-process \"Retrieve room availability\" inlined",
+            "value": {
+              "before": {
+                "subprocess": "Retrieve room availability",
+                "subprocess_id": "Mut_Subprocess"
+              },
+              "after": {
+                "tasks": [
+                  "Wants Looking for room data",
+                  "Reads the Room database"
+                ],
+                "task_ids": [
+                  "Id_6091b7f1f603c290",
+                  "Id_2f01bfe3e2587d4d"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "DATA_CHANGE",
+        "legacy_type": "DATA_CHANGE",
+        "category": 5,
+        "category_name": "Data and cross-pool communication",
+        "element": "data",
+        "before": null,
+        "after": {
+          "id": "Id_6e81b73e94fc0c70",
+          "name": "Room Search Request",
+          "kind": "data_object",
+          "connected_nodes": []
+        },
+        "detail": "data object added: \"Room Search Request\"",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "data object added: \"Room Search Request\"",
+            "value": {
+              "before": null,
+              "after": {
+                "id": "Id_6e81b73e94fc0c70",
+                "name": "Room Search Request",
+                "kind": "data_object",
+                "connected_nodes": []
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

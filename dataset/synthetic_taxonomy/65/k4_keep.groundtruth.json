@@ -1,0 +1,234 @@
+{
+  "schema_version": "change-v1",
+  "dataset": "bpmndiff-taxonomy-synthetic-v1",
+  "base_id": "65",
+  "variant": "k4_keep",
+  "k": 4,
+  "id_policy": "keep",
+  "fixtures": [
+    "boundary_event_scaffold"
+  ],
+  "mutations": [
+    {
+      "kind": "boundary_change",
+      "node_id": "Mut_Triage_Deadline",
+      "before": {
+        "attached_to": "Id_082521f7-2373-493e-b116-ed46f8443646",
+        "cancel_activity": true
+      },
+      "after": {
+        "attached_to": "Id_082521f7-2373-493e-b116-ed46f8443646",
+        "cancel_activity": false
+      }
+    },
+    {
+      "kind": "rename_lane",
+      "before": "ED",
+      "after": "Emergency Desk"
+    },
+    {
+      "kind": "insert_flow",
+      "flow_id": "Mut_Duplicate_Sequence_Flow",
+      "source": "Id_778fd50a-2f20-4db3-9a8b-ea705dc632c1",
+      "target": "Id_c4d65e81-c03c-4448-b16e-30e66f1889ea"
+    },
+    {
+      "kind": "delete_flow",
+      "flow_id": "Id_08bfb140-c392-4734-b2eb-3f9c113bdead",
+      "source": "Id_8a71f31d-70b3-48c5-bc2c-eea96af4d56f",
+      "target": "Id_d877f453-58b4-46a1-aa8c-b53c44b2a526"
+    }
+  ],
+  "operations": [
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "BOUNDARY_CHANGE",
+        "legacy_type": "BOUNDARY_CHANGE",
+        "category": 1,
+        "category_name": "Steps (tasks and events)",
+        "element": "boundary_event",
+        "before": {
+          "id": "Mut_Triage_Deadline",
+          "name": "Triage response deadline reached",
+          "kind": "boundary_event",
+          "task_type": "abstract",
+          "event_definition": "timer",
+          "marker": "none",
+          "lane": "System",
+          "pool": "Emergency room Triage"
+        },
+        "after": {
+          "id": "Mut_Triage_Deadline",
+          "name": "Triage response deadline reached",
+          "kind": "boundary_event",
+          "task_type": "abstract",
+          "event_definition": "timer",
+          "marker": "none",
+          "lane": "System",
+          "pool": "Emergency room Triage"
+        },
+        "detail": "attached: \"Id_082521f7-2373-493e-b116-ed46f8443646\" -> \"Id_082521f7-2373-493e-b116-ed46f8443646\", interrupting: True -> False",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "attached: \"Id_082521f7-2373-493e-b116-ed46f8443646\" -> \"Id_082521f7-2373-493e-b116-ed46f8443646\", interrupting: True -> False",
+            "value": {
+              "before": {
+                "id": "Mut_Triage_Deadline",
+                "name": "Triage response deadline reached",
+                "kind": "boundary_event",
+                "task_type": "abstract",
+                "event_definition": "timer",
+                "marker": "none",
+                "lane": "System",
+                "pool": "Emergency room Triage"
+              },
+              "after": {
+                "id": "Mut_Triage_Deadline",
+                "name": "Triage response deadline reached",
+                "kind": "boundary_event",
+                "task_type": "abstract",
+                "event_definition": "timer",
+                "marker": "none",
+                "lane": "System",
+                "pool": "Emergency room Triage"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "RENAME_LANE",
+        "legacy_type": "RENAME_SWIMLANE",
+        "category": 2,
+        "category_name": "Actors (lanes and pools)",
+        "element": "swimlane",
+        "before": {
+          "name": "ED"
+        },
+        "after": {
+          "name": "Emergency Desk"
+        },
+        "detail": "\"ED\" -> \"Emergency Desk\"",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "\"ED\" -> \"Emergency Desk\"",
+            "value": {
+              "before": {
+                "name": "ED"
+              },
+              "after": {
+                "name": "Emergency Desk"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "DELETE_FLOW",
+        "legacy_type": "DELETE_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": {
+          "source": "<exclusive gateway (XOR)>",
+          "target": "Displays the message \"data not found\".",
+          "source_id": "Id_8a71f31d-70b3-48c5-bc2c-eea96af4d56f",
+          "target_id": "Id_d877f453-58b4-46a1-aa8c-b53c44b2a526",
+          "condition": "",
+          "is_default": false
+        },
+        "after": null,
+        "detail": "flow removed from \"<exclusive gateway (XOR)>\" to \"Displays the message \"data not found\".\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow removed from \"<exclusive gateway (XOR)>\" to \"Displays the message \"data not found\".\" (1x)",
+            "value": {
+              "before": {
+                "source": "<exclusive gateway (XOR)>",
+                "target": "Displays the message \"data not found\".",
+                "source_id": "Id_8a71f31d-70b3-48c5-bc2c-eea96af4d56f",
+                "target_id": "Id_d877f453-58b4-46a1-aa8c-b53c44b2a526",
+                "condition": "",
+                "is_default": false
+              },
+              "after": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_FLOW",
+        "legacy_type": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Selects the condition button",
+          "target": "<exclusive gateway (XOR)>",
+          "source_id": "Id_778fd50a-2f20-4db3-9a8b-ea705dc632c1",
+          "target_id": "Id_c4d65e81-c03c-4448-b16e-30e66f1889ea",
+          "condition": "",
+          "is_default": false
+        },
+        "detail": "flow added from \"Selects the condition button\" to \"<exclusive gateway (XOR)>\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow added from \"Selects the condition button\" to \"<exclusive gateway (XOR)>\" (1x)",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "Selects the condition button",
+                "target": "<exclusive gateway (XOR)>",
+                "source_id": "Id_778fd50a-2f20-4db3-9a8b-ea705dc632c1",
+                "target_id": "Id_c4d65e81-c03c-4448-b16e-30e66f1889ea",
+                "condition": "",
+                "is_default": false
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

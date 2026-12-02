@@ -1,0 +1,293 @@
+{
+  "schema_version": "change-v1",
+  "dataset": "bpmndiff-taxonomy-synthetic-v1",
+  "base_id": "63",
+  "variant": "k4_newids",
+  "k": 4,
+  "id_policy": "newids",
+  "fixtures": [],
+  "mutations": [
+    {
+      "kind": "insert_lane",
+      "lane_id": "Mut_Medical_Records_Clerk_Lane",
+      "name": "Medical Records Clerk"
+    },
+    {
+      "kind": "delete_node",
+      "node_id": "Id_082521f7-2373-493e-b116-ed46f8443646",
+      "name": "Queries database",
+      "reconnect": {
+        "source": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+        "target": "Id_b95890b5-92e4-432a-b709-a96b40733427"
+      }
+    },
+    {
+      "kind": "marker_change",
+      "node_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+      "marker": "loop"
+    },
+    {
+      "kind": "gateway_type_change",
+      "node_id": "Id_7a3f28d2-8c48-4551-9672-ee6753bda510",
+      "before": "exclusiveGateway",
+      "after": "parallelGateway"
+    }
+  ],
+  "operations": [
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "DELETE_NODE",
+        "legacy_type": "DELETE",
+        "category": 1,
+        "category_name": "Steps (tasks and events)",
+        "element": "node",
+        "before": {
+          "id": "Id_082521f7-2373-493e-b116-ed46f8443646",
+          "name": "Queries database",
+          "kind": "task",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "lane": "System",
+          "pool": "Updates Patient Information"
+        },
+        "after": null,
+        "detail": "removed task: Queries database",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "removed task: Queries database",
+            "value": {
+              "before": {
+                "id": "Id_082521f7-2373-493e-b116-ed46f8443646",
+                "name": "Queries database",
+                "kind": "task",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "none",
+                "lane": "System",
+                "pool": "Updates Patient Information"
+              },
+              "after": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "MARKER_CHANGE",
+        "legacy_type": "MARKER_CHANGE",
+        "category": 1,
+        "category_name": "Steps (tasks and events)",
+        "element": "node",
+        "before": {
+          "id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+          "name": "Enters the medical record ID number",
+          "kind": "task",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "lane": "ED",
+          "pool": "Updates Patient Information"
+        },
+        "after": {
+          "id": "Id_66140d03cfe2c045",
+          "name": "Enters the medical record ID number",
+          "kind": "task",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "loop",
+          "lane": "ED",
+          "pool": "Updates Patient Information"
+        },
+        "detail": "marker: \"none\" -> \"loop\"",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "marker: \"none\" -> \"loop\"",
+            "value": {
+              "before": {
+                "id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+                "name": "Enters the medical record ID number",
+                "kind": "task",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "none",
+                "lane": "ED",
+                "pool": "Updates Patient Information"
+              },
+              "after": {
+                "id": "Id_66140d03cfe2c045",
+                "name": "Enters the medical record ID number",
+                "kind": "task",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "loop",
+                "lane": "ED",
+                "pool": "Updates Patient Information"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_LANE",
+        "legacy_type": "INSERT_LANE",
+        "category": 2,
+        "category_name": "Actors (lanes and pools)",
+        "element": "swimlane",
+        "before": null,
+        "after": {
+          "name": "Medical Records Clerk"
+        },
+        "detail": "lane added: \"Medical Records Clerk\"",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "lane added: \"Medical Records Clerk\"",
+            "value": {
+              "before": null,
+              "after": {
+                "name": "Medical Records Clerk"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "GATEWAY_TYPE_CHANGE",
+        "legacy_type": "CHANGE_GATEWAY_TYPE",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "gateway",
+        "before": {
+          "id": "Id_7a3f28d2-8c48-4551-9672-ee6753bda510",
+          "name": "<exclusive gateway (XOR)>",
+          "kind": "xor",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "lane": "System",
+          "pool": "Updates Patient Information"
+        },
+        "after": {
+          "id": "Id_67385ec8b86d8ab9",
+          "name": "<parallel gateway (AND)>",
+          "kind": "and",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "lane": "System",
+          "pool": "Updates Patient Information"
+        },
+        "detail": "XOR -> AND",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "XOR -> AND",
+            "value": {
+              "before": {
+                "id": "Id_7a3f28d2-8c48-4551-9672-ee6753bda510",
+                "name": "<exclusive gateway (XOR)>",
+                "kind": "xor",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "none",
+                "lane": "System",
+                "pool": "Updates Patient Information"
+              },
+              "after": {
+                "id": "Id_67385ec8b86d8ab9",
+                "name": "<parallel gateway (AND)>",
+                "kind": "and",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "none",
+                "lane": "System",
+                "pool": "Updates Patient Information"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_FLOW",
+        "legacy_type": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Enters the medical record ID number",
+          "target": "Displays the query result",
+          "source_id": "Id_66140d03cfe2c045",
+          "target_id": "Id_ecd807f27a789b68",
+          "condition": "",
+          "is_default": false
+        },
+        "detail": "flow added from \"Enters the medical record ID number\" to \"Displays the query result\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow added from \"Enters the medical record ID number\" to \"Displays the query result\" (1x)",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "Enters the medical record ID number",
+                "target": "Displays the query result",
+                "source_id": "Id_66140d03cfe2c045",
+                "target_id": "Id_ecd807f27a789b68",
+                "condition": "",
+                "is_default": false
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

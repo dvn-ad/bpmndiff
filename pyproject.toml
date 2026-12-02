@@ -12,11 +12,19 @@ license = "MIT"
 authors = [{ name = "ES Final Project" }]
 dependencies = []
 
+[project.optional-dependencies]
+viz = ["pandas>=2.0", "matplotlib>=3.7"]
+embedding = ["sentence-transformers>=2.2.0"]
+all = ["pandas>=2.0", "matplotlib>=3.7", "sentence-transformers>=2.2.0"]
+
 [project.scripts]
 bpmndiff = "bpmndiff.cli:main"
 
 [tool.setuptools.packages.find]
 include = ["bpmndiff*"]
+
+[tool.setuptools.data-files]
+"share/bpmndiff/schema" = ["schema/change-v1.json"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

@@ -1,0 +1,3460 @@
+{
+  "schema": "bpmndiff-pair-evaluation-v1",
+  "pair": {
+    "base_id": "65",
+    "variant": "k2_keep",
+    "k": 2,
+    "id_policy": "keep",
+    "scenario": "keep_ids",
+    "mode": "hybrid",
+    "reference": "65/reference_k2.bpmn",
+    "variant_path": "65/k2_keep.bpmn",
+    "ground_truth": "65/k2_keep.groundtruth.json"
+  },
+  "metrics": {
+    "overall": {
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "support": 8,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "by_change_type": {
+      "INSERT_FLOW": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "support": 3,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "DELETE_FLOW": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "support": 3,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "REORDER": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "DATA_CHANGE": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    }
+  },
+  "false_positives": [],
+  "false_negatives": [],
+  "normalized_keys": {
+    "predicted": [
+      {
+        "change_type": "DATA_CHANGE",
+        "identity": [
+          "Triage Assessment"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "DELETE_FLOW",
+        "identity": [
+          "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+          "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "DELETE_FLOW",
+        "identity": [
+          "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+          "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "DELETE_FLOW",
+        "identity": [
+          "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+          "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "INSERT_FLOW",
+        "identity": [
+          "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+          "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "INSERT_FLOW",
+        "identity": [
+          "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+          "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "INSERT_FLOW",
+        "identity": [
+          "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+          "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "REORDER",
+        "identity": [
+          "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+          "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+        ],
+        "count": 1
+      }
+    ],
+    "ground_truth": [
+      {
+        "change_type": "DATA_CHANGE",
+        "identity": [
+          "Triage Assessment"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "DELETE_FLOW",
+        "identity": [
+          "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+          "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "DELETE_FLOW",
+        "identity": [
+          "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+          "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "DELETE_FLOW",
+        "identity": [
+          "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+          "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "INSERT_FLOW",
+        "identity": [
+          "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+          "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "INSERT_FLOW",
+        "identity": [
+          "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+          "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "INSERT_FLOW",
+        "identity": [
+          "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+          "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "REORDER",
+        "identity": [
+          "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+          "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+        ],
+        "count": 1
+      }
+    ]
+  },
+  "predicted_operations": [
+    {
+      "op": "DELETE_FLOW",
+      "legacy_op": "DELETE_FLOW",
+      "category": 3,
+      "category_name": "Sequence, flow, and branching",
+      "element": "flow",
+      "before": {
+        "source": "<start event>",
+        "target": "Wants to create an Emergency room Triage",
+        "source_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+        "target_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+      },
+      "after": null,
+      "detail": "flow removed (1x)",
+      "label": "unmatched",
+      "confidence": "high",
+      "needs_review": false,
+      "schema_version": "change-v1",
+      "change": {
+        "type": "DELETE_FLOW",
+        "legacy_type": "DELETE_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": {
+          "source": "<start event>",
+          "target": "Wants to create an Emergency room Triage",
+          "source_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+          "target_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+        },
+        "after": null,
+        "detail": "flow removed (1x)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [
+          {
+            "reference_node_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+            "variant_node_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "same element ID; empty label",
+            "confidence": "high",
+            "needs_review": false
+          },
+          {
+            "reference_node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "variant_node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "same element ID; exact normalised label",
+            "confidence": "high",
+            "needs_review": false
+          }
+        ],
+        "structural_context": [
+          {
+            "reference": {
+              "node_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+              "predecessor_ids": [],
+              "successor_ids": [
+                "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+              ],
+              "in_degree": 0,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+              "predecessor_ids": [],
+              "successor_ids": [
+                "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+              ],
+              "in_degree": 0,
+              "out_degree": 1
+            },
+            "matched_neighbors": []
+          },
+          {
+            "reference": {
+              "node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+              "predecessor_ids": [
+                "Id_92cb515c-ae81-4364-a587-772f1bcc50f5"
+              ],
+              "successor_ids": [
+                "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+              "predecessor_ids": [
+                "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+              ],
+              "successor_ids": [
+                "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "matched_neighbors": []
+          }
+        ],
+        "observations": [
+          {
+            "source": "alignment",
+            "description": "same element ID; empty label"
+          },
+          {
+            "source": "alignment",
+            "description": "same element ID; exact normalised label"
+          },
+          {
+            "source": "graph",
+            "description": "Direct predecessor and successor context for aligned nodes."
+          },
+          {
+            "source": "graph",
+            "description": "flow removed (1x)",
+            "value": {
+              "before": {
+                "source": "<start event>",
+                "target": "Wants to create an Emergency room Triage",
+                "source_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+                "target_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+              },
+              "after": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "op": "DELETE_FLOW",
+      "legacy_op": "DELETE_FLOW",
+      "category": 3,
+      "category_name": "Sequence, flow, and branching",
+      "element": "flow",
+      "before": {
+        "source": "Displays the Emergency room Triage form",
+        "target": "Enters register number of a patient",
+        "source_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+        "target_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde"
+      },
+      "after": null,
+      "detail": "flow removed (1x)",
+      "label": "unmatched",
+      "confidence": "high",
+      "needs_review": false,
+      "schema_version": "change-v1",
+      "change": {
+        "type": "DELETE_FLOW",
+        "legacy_type": "DELETE_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": {
+          "source": "Displays the Emergency room Triage form",
+          "target": "Enters register number of a patient",
+          "source_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+          "target_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde"
+        },
+        "after": null,
+        "detail": "flow removed (1x)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [
+          {
+            "reference_node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+            "variant_node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "same element ID; exact normalised label",
+            "confidence": "high",
+            "needs_review": false
+          },
+          {
+            "reference_node_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+            "variant_node_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "same element ID; exact normalised label",
+            "confidence": "high",
+            "needs_review": false
+          }
+        ],
+        "structural_context": [
+          {
+            "reference": {
+              "node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+              "predecessor_ids": [
+                "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+              ],
+              "successor_ids": [
+                "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+              "predecessor_ids": [
+                "Id_92cb515c-ae81-4364-a587-772f1bcc50f5"
+              ],
+              "successor_ids": [
+                "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "matched_neighbors": []
+          },
+          {
+            "reference": {
+              "node_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+              "predecessor_ids": [
+                "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+              ],
+              "successor_ids": [
+                "Id_082521f7-2373-493e-b116-ed46f8443646"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+              "predecessor_ids": [
+                "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+              ],
+              "successor_ids": [
+                "Id_082521f7-2373-493e-b116-ed46f8443646"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "matched_neighbors": [
+              {
+                "direction": "successor",
+                "reference_node_id": "Id_082521f7-2373-493e-b116-ed46f8443646",
+                "variant_node_id": "Id_082521f7-2373-493e-b116-ed46f8443646"
+              }
+            ]
+          }
+        ],
+        "observations": [
+          {
+            "source": "alignment",
+            "description": "same element ID; exact normalised label"
+          },
+          {
+            "source": "alignment",
+            "description": "same element ID; exact normalised label"
+          },
+          {
+            "source": "graph",
+            "description": "Direct predecessor and successor context for aligned nodes."
+          },
+          {
+            "source": "graph",
+            "description": "flow removed (1x)",
+            "value": {
+              "before": {
+                "source": "Displays the Emergency room Triage form",
+                "target": "Enters register number of a patient",
+                "source_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+                "target_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde"
+              },
+              "after": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "op": "DELETE_FLOW",
+      "legacy_op": "DELETE_FLOW",
+      "category": 3,
+      "category_name": "Sequence, flow, and branching",
+      "element": "flow",
+      "before": {
+        "source": "Wants to create an Emergency room Triage",
+        "target": "Displays the Emergency room Triage form",
+        "source_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+        "target_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+      },
+      "after": null,
+      "detail": "flow removed (1x)",
+      "label": "unmatched",
+      "confidence": "high",
+      "needs_review": false,
+      "schema_version": "change-v1",
+      "change": {
+        "type": "DELETE_FLOW",
+        "legacy_type": "DELETE_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": {
+          "source": "Wants to create an Emergency room Triage",
+          "target": "Displays the Emergency room Triage form",
+          "source_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+          "target_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+        },
+        "after": null,
+        "detail": "flow removed (1x)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [
+          {
+            "reference_node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "variant_node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "same element ID; exact normalised label",
+            "confidence": "high",
+            "needs_review": false
+          },
+          {
+            "reference_node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+            "variant_node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "same element ID; exact normalised label",
+            "confidence": "high",
+            "needs_review": false
+          }
+        ],
+        "structural_context": [
+          {
+            "reference": {
+              "node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+              "predecessor_ids": [
+                "Id_92cb515c-ae81-4364-a587-772f1bcc50f5"
+              ],
+              "successor_ids": [
+                "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+              "predecessor_ids": [
+                "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+              ],
+              "successor_ids": [
+                "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "matched_neighbors": []
+          },
+          {
+            "reference": {
+              "node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+              "predecessor_ids": [
+                "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+              ],
+              "successor_ids": [
+                "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+              "predecessor_ids": [
+                "Id_92cb515c-ae81-4364-a587-772f1bcc50f5"
+              ],
+              "successor_ids": [
+                "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "matched_neighbors": []
+          }
+        ],
+        "observations": [
+          {
+            "source": "alignment",
+            "description": "same element ID; exact normalised label"
+          },
+          {
+            "source": "alignment",
+            "description": "same element ID; exact normalised label"
+          },
+          {
+            "source": "graph",
+            "description": "Direct predecessor and successor context for aligned nodes."
+          },
+          {
+            "source": "graph",
+            "description": "flow removed (1x)",
+            "value": {
+              "before": {
+                "source": "Wants to create an Emergency room Triage",
+                "target": "Displays the Emergency room Triage form",
+                "source_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+                "target_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+              },
+              "after": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "op": "INSERT_FLOW",
+      "legacy_op": "INSERT_FLOW",
+      "category": 3,
+      "category_name": "Sequence, flow, and branching",
+      "element": "flow",
+      "before": null,
+      "after": {
+        "source": "<start event>",
+        "target": "Displays the Emergency room Triage form",
+        "source_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+        "target_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+      },
+      "detail": "flow added (1x)",
+      "label": "unmatched",
+      "confidence": "high",
+      "needs_review": false,
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_FLOW",
+        "legacy_type": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "<start event>",
+          "target": "Displays the Emergency room Triage form",
+          "source_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+          "target_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+        },
+        "detail": "flow added (1x)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [
+          {
+            "reference_node_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+            "variant_node_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "same element ID; empty label",
+            "confidence": "high",
+            "needs_review": false
+          },
+          {
+            "reference_node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+            "variant_node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "same element ID; exact normalised label",
+            "confidence": "high",
+            "needs_review": false
+          }
+        ],
+        "structural_context": [
+          {
+            "reference": {
+              "node_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+              "predecessor_ids": [],
+              "successor_ids": [
+                "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+              ],
+              "in_degree": 0,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+              "predecessor_ids": [],
+              "successor_ids": [
+                "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+              ],
+              "in_degree": 0,
+              "out_degree": 1
+            },
+            "matched_neighbors": []
+          },
+          {
+            "reference": {
+              "node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+              "predecessor_ids": [
+                "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+              ],
+              "successor_ids": [
+                "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+              "predecessor_ids": [
+                "Id_92cb515c-ae81-4364-a587-772f1bcc50f5"
+              ],
+              "successor_ids": [
+                "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "matched_neighbors": []
+          }
+        ],
+        "observations": [
+          {
+            "source": "alignment",
+            "description": "same element ID; empty label"
+          },
+          {
+            "source": "alignment",
+            "description": "same element ID; exact normalised label"
+          },
+          {
+            "source": "graph",
+            "description": "Direct predecessor and successor context for aligned nodes."
+          },
+          {
+            "source": "graph",
+            "description": "flow added (1x)",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "<start event>",
+                "target": "Displays the Emergency room Triage form",
+                "source_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+                "target_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "op": "INSERT_FLOW",
+      "legacy_op": "INSERT_FLOW",
+      "category": 3,
+      "category_name": "Sequence, flow, and branching",
+      "element": "flow",
+      "before": null,
+      "after": {
+        "source": "Displays the Emergency room Triage form",
+        "target": "Wants to create an Emergency room Triage",
+        "source_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+        "target_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+      },
+      "detail": "flow added (1x)",
+      "label": "unmatched",
+      "confidence": "high",
+      "needs_review": false,
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_FLOW",
+        "legacy_type": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Displays the Emergency room Triage form",
+          "target": "Wants to create an Emergency room Triage",
+          "source_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+          "target_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+        },
+        "detail": "flow added (1x)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [
+          {
+            "reference_node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+            "variant_node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "same element ID; exact normalised label",
+            "confidence": "high",
+            "needs_review": false
+          },
+          {
+            "reference_node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "variant_node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "same element ID; exact normalised label",
+            "confidence": "high",
+            "needs_review": false
+          }
+        ],
+        "structural_context": [
+          {
+            "reference": {
+              "node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+              "predecessor_ids": [
+                "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+              ],
+              "successor_ids": [
+                "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+              "predecessor_ids": [
+                "Id_92cb515c-ae81-4364-a587-772f1bcc50f5"
+              ],
+              "successor_ids": [
+                "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "matched_neighbors": []
+          },
+          {
+            "reference": {
+              "node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+              "predecessor_ids": [
+                "Id_92cb515c-ae81-4364-a587-772f1bcc50f5"
+              ],
+              "successor_ids": [
+                "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+              "predecessor_ids": [
+                "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+              ],
+              "successor_ids": [
+                "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "matched_neighbors": []
+          }
+        ],
+        "observations": [
+          {
+            "source": "alignment",
+            "description": "same element ID; exact normalised label"
+          },
+          {
+            "source": "alignment",
+            "description": "same element ID; exact normalised label"
+          },
+          {
+            "source": "graph",
+            "description": "Direct predecessor and successor context for aligned nodes."
+          },
+          {
+            "source": "graph",
+            "description": "flow added (1x)",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "Displays the Emergency room Triage form",
+                "target": "Wants to create an Emergency room Triage",
+                "source_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+                "target_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "op": "INSERT_FLOW",
+      "legacy_op": "INSERT_FLOW",
+      "category": 3,
+      "category_name": "Sequence, flow, and branching",
+      "element": "flow",
+      "before": null,
+      "after": {
+        "source": "Wants to create an Emergency room Triage",
+        "target": "Enters register number of a patient",
+        "source_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+        "target_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde"
+      },
+      "detail": "flow added (1x)",
+      "label": "unmatched",
+      "confidence": "high",
+      "needs_review": false,
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_FLOW",
+        "legacy_type": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Wants to create an Emergency room Triage",
+          "target": "Enters register number of a patient",
+          "source_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+          "target_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde"
+        },
+        "detail": "flow added (1x)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [
+          {
+            "reference_node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "variant_node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "same element ID; exact normalised label",
+            "confidence": "high",
+            "needs_review": false
+          },
+          {
+            "reference_node_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+            "variant_node_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "same element ID; exact normalised label",
+            "confidence": "high",
+            "needs_review": false
+          }
+        ],
+        "structural_context": [
+          {
+            "reference": {
+              "node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+              "predecessor_ids": [
+                "Id_92cb515c-ae81-4364-a587-772f1bcc50f5"
+              ],
+              "successor_ids": [
+                "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+              "predecessor_ids": [
+                "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+              ],
+              "successor_ids": [
+                "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "matched_neighbors": []
+          },
+          {
+            "reference": {
+              "node_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+              "predecessor_ids": [
+                "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+              ],
+              "successor_ids": [
+                "Id_082521f7-2373-493e-b116-ed46f8443646"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+              "predecessor_ids": [
+                "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+              ],
+              "successor_ids": [
+                "Id_082521f7-2373-493e-b116-ed46f8443646"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "matched_neighbors": [
+              {
+                "direction": "successor",
+                "reference_node_id": "Id_082521f7-2373-493e-b116-ed46f8443646",
+                "variant_node_id": "Id_082521f7-2373-493e-b116-ed46f8443646"
+              }
+            ]
+          }
+        ],
+        "observations": [
+          {
+            "source": "alignment",
+            "description": "same element ID; exact normalised label"
+          },
+          {
+            "source": "alignment",
+            "description": "same element ID; exact normalised label"
+          },
+          {
+            "source": "graph",
+            "description": "Direct predecessor and successor context for aligned nodes."
+          },
+          {
+            "source": "graph",
+            "description": "flow added (1x)",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "Wants to create an Emergency room Triage",
+                "target": "Enters register number of a patient",
+                "source_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+                "target_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "op": "REORDER",
+      "legacy_op": "REORDER",
+      "category": 3,
+      "category_name": "Sequence, flow, and branching",
+      "element": "node",
+      "before": {
+        "first": "Wants to create an Emergency room Triage",
+        "second": "Displays the Emergency room Triage form",
+        "first_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+        "second_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+      },
+      "after": {
+        "first": "Displays the Emergency room Triage form",
+        "second": "Wants to create an Emergency room Triage",
+        "first_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+        "second_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+      },
+      "detail": "execution order swapped between \"Wants to create an Emergency room Triage\" and \"Displays the Emergency room Triage form\"",
+      "confidence": "high",
+      "needs_review": false,
+      "schema_version": "change-v1",
+      "change": {
+        "type": "REORDER",
+        "legacy_type": "REORDER",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "node",
+        "before": {
+          "first": "Wants to create an Emergency room Triage",
+          "second": "Displays the Emergency room Triage form",
+          "first_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+          "second_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+        },
+        "after": {
+          "first": "Displays the Emergency room Triage form",
+          "second": "Wants to create an Emergency room Triage",
+          "first_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+          "second_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+        },
+        "detail": "execution order swapped between \"Wants to create an Emergency room Triage\" and \"Displays the Emergency room Triage form\"",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [
+          {
+            "reference_node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "variant_node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "same element ID; exact normalised label",
+            "confidence": "high",
+            "needs_review": false
+          },
+          {
+            "reference_node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+            "variant_node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "same element ID; exact normalised label",
+            "confidence": "high",
+            "needs_review": false
+          }
+        ],
+        "structural_context": [
+          {
+            "reference": {
+              "node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+              "predecessor_ids": [
+                "Id_92cb515c-ae81-4364-a587-772f1bcc50f5"
+              ],
+              "successor_ids": [
+                "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+              "predecessor_ids": [
+                "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+              ],
+              "successor_ids": [
+                "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "matched_neighbors": []
+          },
+          {
+            "reference": {
+              "node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+              "predecessor_ids": [
+                "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+              ],
+              "successor_ids": [
+                "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+              "predecessor_ids": [
+                "Id_92cb515c-ae81-4364-a587-772f1bcc50f5"
+              ],
+              "successor_ids": [
+                "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "matched_neighbors": []
+          }
+        ],
+        "observations": [
+          {
+            "source": "alignment",
+            "description": "same element ID; exact normalised label"
+          },
+          {
+            "source": "alignment",
+            "description": "same element ID; exact normalised label"
+          },
+          {
+            "source": "graph",
+            "description": "Direct predecessor and successor context for aligned nodes."
+          },
+          {
+            "source": "graph",
+            "description": "execution order swapped between \"Wants to create an Emergency room Triage\" and \"Displays the Emergency room Triage form\"",
+            "value": {
+              "before": {
+                "first": "Wants to create an Emergency room Triage",
+                "second": "Displays the Emergency room Triage form",
+                "first_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+                "second_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+              },
+              "after": {
+                "first": "Displays the Emergency room Triage form",
+                "second": "Wants to create an Emergency room Triage",
+                "first_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+                "second_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "op": "DATA_CHANGE",
+      "legacy_op": "DATA_CHANGE",
+      "category": 5,
+      "category_name": "Data and cross-pool communication",
+      "element": "data",
+      "before": null,
+      "after": {
+        "id": "Mut_Triage_Assessment",
+        "name": "Triage Assessment",
+        "kind": "data_object",
+        "connected_nodes": []
+      },
+      "detail": "data object added: \"Triage Assessment\"",
+      "confidence": "high",
+      "needs_review": false,
+      "schema_version": "change-v1",
+      "change": {
+        "type": "DATA_CHANGE",
+        "legacy_type": "DATA_CHANGE",
+        "category": 5,
+        "category_name": "Data and cross-pool communication",
+        "element": "data",
+        "before": null,
+        "after": {
+          "id": "Mut_Triage_Assessment",
+          "name": "Triage Assessment",
+          "kind": "data_object",
+          "connected_nodes": []
+        },
+        "detail": "data object added: \"Triage Assessment\"",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "data",
+            "description": "data object added: \"Triage Assessment\"",
+            "value": {
+              "before": null,
+              "after": {
+                "id": "Mut_Triage_Assessment",
+                "name": "Triage Assessment",
+                "kind": "data_object",
+                "connected_nodes": []
+              }
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "ground_truth_operations": [
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "DELETE_FLOW",
+        "legacy_type": "DELETE_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": {
+          "source": "<start event>",
+          "target": "Wants to create an Emergency room Triage",
+          "source_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+          "target_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+          "condition": "",
+          "is_default": false
+        },
+        "after": null,
+        "detail": "flow removed from \"<start event>\" to \"Wants to create an Emergency room Triage\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow removed from \"<start event>\" to \"Wants to create an Emergency room Triage\" (1x)",
+            "value": {
+              "before": {
+                "source": "<start event>",
+                "target": "Wants to create an Emergency room Triage",
+                "source_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+                "target_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+                "condition": "",
+                "is_default": false
+              },
+              "after": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "DELETE_FLOW",
+        "legacy_type": "DELETE_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": {
+          "source": "Displays the Emergency room Triage form",
+          "target": "Enters register number of a patient",
+          "source_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+          "target_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+          "condition": "",
+          "is_default": false
+        },
+        "after": null,
+        "detail": "flow removed from \"Displays the Emergency room Triage form\" to \"Enters register number of a patient\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow removed from \"Displays the Emergency room Triage form\" to \"Enters register number of a patient\" (1x)",
+            "value": {
+              "before": {
+                "source": "Displays the Emergency room Triage form",
+                "target": "Enters register number of a patient",
+                "source_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+                "target_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+                "condition": "",
+                "is_default": false
+              },
+              "after": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "DELETE_FLOW",
+        "legacy_type": "DELETE_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": {
+          "source": "Wants to create an Emergency room Triage",
+          "target": "Displays the Emergency room Triage form",
+          "source_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+          "target_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+          "condition": "",
+          "is_default": false
+        },
+        "after": null,
+        "detail": "flow removed from \"Wants to create an Emergency room Triage\" to \"Displays the Emergency room Triage form\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow removed from \"Wants to create an Emergency room Triage\" to \"Displays the Emergency room Triage form\" (1x)",
+            "value": {
+              "before": {
+                "source": "Wants to create an Emergency room Triage",
+                "target": "Displays the Emergency room Triage form",
+                "source_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+                "target_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+                "condition": "",
+                "is_default": false
+              },
+              "after": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_FLOW",
+        "legacy_type": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "<start event>",
+          "target": "Displays the Emergency room Triage form",
+          "source_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+          "target_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+          "condition": "",
+          "is_default": false
+        },
+        "detail": "flow added from \"<start event>\" to \"Displays the Emergency room Triage form\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow added from \"<start event>\" to \"Displays the Emergency room Triage form\" (1x)",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "<start event>",
+                "target": "Displays the Emergency room Triage form",
+                "source_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+                "target_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+                "condition": "",
+                "is_default": false
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_FLOW",
+        "legacy_type": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Displays the Emergency room Triage form",
+          "target": "Wants to create an Emergency room Triage",
+          "source_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+          "target_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+          "condition": "",
+          "is_default": false
+        },
+        "detail": "flow added from \"Displays the Emergency room Triage form\" to \"Wants to create an Emergency room Triage\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow added from \"Displays the Emergency room Triage form\" to \"Wants to create an Emergency room Triage\" (1x)",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "Displays the Emergency room Triage form",
+                "target": "Wants to create an Emergency room Triage",
+                "source_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+                "target_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+                "condition": "",
+                "is_default": false
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_FLOW",
+        "legacy_type": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Wants to create an Emergency room Triage",
+          "target": "Enters register number of a patient",
+          "source_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+          "target_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+          "condition": "",
+          "is_default": false
+        },
+        "detail": "flow added from \"Wants to create an Emergency room Triage\" to \"Enters register number of a patient\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow added from \"Wants to create an Emergency room Triage\" to \"Enters register number of a patient\" (1x)",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "Wants to create an Emergency room Triage",
+                "target": "Enters register number of a patient",
+                "source_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+                "target_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+                "condition": "",
+                "is_default": false
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "REORDER",
+        "legacy_type": "REORDER",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "node",
+        "before": {
+          "first": "Wants to create an Emergency room Triage",
+          "second": "Displays the Emergency room Triage form",
+          "first_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+          "second_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+        },
+        "after": {
+          "first": "Displays the Emergency room Triage form",
+          "second": "Wants to create an Emergency room Triage",
+          "first_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+          "second_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+        },
+        "detail": "execution order swapped between \"Wants to create an Emergency room Triage\" and \"Displays the Emergency room Triage form\"",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "execution order swapped between \"Wants to create an Emergency room Triage\" and \"Displays the Emergency room Triage form\"",
+            "value": {
+              "before": {
+                "first": "Wants to create an Emergency room Triage",
+                "second": "Displays the Emergency room Triage form",
+                "first_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+                "second_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+              },
+              "after": {
+                "first": "Displays the Emergency room Triage form",
+                "second": "Wants to create an Emergency room Triage",
+                "first_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+                "second_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "DATA_CHANGE",
+        "legacy_type": "DATA_CHANGE",
+        "category": 5,
+        "category_name": "Data and cross-pool communication",
+        "element": "data",
+        "before": null,
+        "after": {
+          "id": "Mut_Triage_Assessment",
+          "name": "Triage Assessment",
+          "kind": "data_object",
+          "connected_nodes": []
+        },
+        "detail": "data object added: \"Triage Assessment\"",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "data object added: \"Triage Assessment\"",
+            "value": {
+              "before": null,
+              "after": {
+                "id": "Mut_Triage_Assessment",
+                "name": "Triage Assessment",
+                "kind": "data_object",
+                "connected_nodes": []
+              }
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "comparison": {
+    "mode": "A",
+    "alignment_strategy": "hybrid",
+    "reference": {
+      "id": "Id_57f4bdef-6ebc-41f5-83af-34608fc9b60c",
+      "name": "reference_k2.bpmn",
+      "source": "C:\\Users\\User\\Documents\\Kuliah\\Semester 5\\Sistem Enterprise\\bpmndiff\\dataset\\synthetic_taxonomy\\65\\reference_k2.bpmn",
+      "format": "bpmn",
+      "pool": "Emergency room Triage",
+      "stats": {
+        "nodes": 22,
+        "edges": 26,
+        "tasks": 10,
+        "gateways": 6,
+        "events": 6,
+        "lanes": 2,
+        "message_flows": 0,
+        "data_elements": 12
+      }
+    },
+    "variant": {
+      "id": "Id_57f4bdef-6ebc-41f5-83af-34608fc9b60c",
+      "name": "k2_keep.bpmn",
+      "source": "C:\\Users\\User\\Documents\\Kuliah\\Semester 5\\Sistem Enterprise\\bpmndiff\\dataset\\synthetic_taxonomy\\65\\k2_keep.bpmn",
+      "format": "bpmn",
+      "pool": "Emergency room Triage",
+      "stats": {
+        "nodes": 22,
+        "edges": 26,
+        "tasks": 10,
+        "gateways": 6,
+        "events": 6,
+        "lanes": 2,
+        "message_flows": 0,
+        "data_elements": 13
+      }
+    },
+    "alignment": {
+      "counts": {
+        "identical": 22,
+        "synonym": 0,
+        "meaning_changed": 0,
+        "unmatched": 0,
+        "matched": 22,
+        "needs_review": 0
+      },
+      "pairs": [
+        {
+          "a": "Deceased",
+          "b": "Deceased",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "same element ID; exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_00c1c0de-a945-4c67-8347-f9569d10f77f",
+          "b_id": "Id_00c1c0de-a945-4c67-8347-f9569d10f77f"
+        },
+        {
+          "a": "Sreads the Registration database",
+          "b": "Sreads the Registration database",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "same element ID; exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_082521f7-2373-493e-b116-ed46f8443646",
+          "b_id": "Id_082521f7-2373-493e-b116-ed46f8443646"
+        },
+        {
+          "a": "Enters register number of a patient",
+          "b": "Enters register number of a patient",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "same element ID; exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+          "b_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde"
+        },
+        {
+          "a": "<exclusive gateway (XOR)>",
+          "b": "<exclusive gateway (XOR)>",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "same element ID; empty label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_0b5b77be-75b0-45a9-bd17-b1997420ce28",
+          "b_id": "Id_0b5b77be-75b0-45a9-bd17-b1997420ce28"
+        },
+        {
+          "a": "<exclusive gateway (XOR)>",
+          "b": "<exclusive gateway (XOR)>",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "same element ID; empty label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_30480a4a-9208-4c99-a015-5b6c33e47dfd",
+          "b_id": "Id_30480a4a-9208-4c99-a015-5b6c33e47dfd"
+        },
+        {
+          "a": "Bad not emerfency",
+          "b": "Bad not emerfency",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "same element ID; exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_39e26069-902c-4ec6-84c8-f2431c97c4d8",
+          "b_id": "Id_39e26069-902c-4ec6-84c8-f2431c97c4d8"
+        },
+        {
+          "a": "Bad",
+          "b": "Bad",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "same element ID; exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_69abd614-343f-4d22-a7e2-5d546051dc02",
+          "b_id": "Id_69abd614-343f-4d22-a7e2-5d546051dc02"
+        },
+        {
+          "a": "<exclusive gateway (XOR)>",
+          "b": "<exclusive gateway (XOR)>",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "same element ID; empty label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_6fe753e9-ea2f-4694-a19f-d7585b540d01",
+          "b_id": "Id_6fe753e9-ea2f-4694-a19f-d7585b540d01"
+        },
+        {
+          "a": "Selects the condition button",
+          "b": "Selects the condition button",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "same element ID; exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_778fd50a-2f20-4db3-9a8b-ea705dc632c1",
+          "b_id": "Id_778fd50a-2f20-4db3-9a8b-ea705dc632c1"
+        },
+        {
+          "a": "<exclusive gateway (XOR)>",
+          "b": "<exclusive gateway (XOR)>",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "same element ID; empty label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_7bcfb632-b79c-4c0f-b3d7-4da10fd0b486",
+          "b_id": "Id_7bcfb632-b79c-4c0f-b3d7-4da10fd0b486"
+        },
+        {
+          "a": "<exclusive gateway (XOR)>",
+          "b": "<exclusive gateway (XOR)>",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "same element ID; empty label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_8a71f31d-70b3-48c5-bc2c-eea96af4d56f",
+          "b_id": "Id_8a71f31d-70b3-48c5-bc2c-eea96af4d56f"
+        },
+        {
+          "a": "Wants to create an Emergency room Triage",
+          "b": "Wants to create an Emergency room Triage",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "same element ID; exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+          "b_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+        },
+        {
+          "a": "<start event>",
+          "b": "<start event>",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "same element ID; empty label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+          "b_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5"
+        },
+        {
+          "a": "Invisible Task",
+          "b": "Invisible Task",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "same element ID; exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_a61c944a-4e06-416c-8054-72710c5547db",
+          "b_id": "Id_a61c944a-4e06-416c-8054-72710c5547db"
+        },
+        {
+          "a": "<end event>",
+          "b": "<end event>",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "same element ID; empty label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_b210868a-cf5c-4157-b86e-b21d426d3851",
+          "b_id": "Id_b210868a-cf5c-4157-b86e-b21d426d3851"
+        },
+        {
+          "a": "Selects the save button",
+          "b": "Selects the save button",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "same element ID; exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_b2834f10-e7c5-4c97-92b1-ed0e4758ef8a",
+          "b_id": "Id_b2834f10-e7c5-4c97-92b1-ed0e4758ef8a"
+        },
+        {
+          "a": "Displays patient information",
+          "b": "Displays patient information",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "same element ID; exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_b95890b5-92e4-432a-b709-a96b40733427",
+          "b_id": "Id_b95890b5-92e4-432a-b709-a96b40733427"
+        },
+        {
+          "a": "Displays the Emergency room Triage form",
+          "b": "Displays the Emergency room Triage form",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "same element ID; exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+          "b_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+        },
+        {
+          "a": "Saves the triages",
+          "b": "Saves the triages",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "same element ID; exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_be8fff2e-b098-45e2-b716-8f162b0c4ced",
+          "b_id": "Id_be8fff2e-b098-45e2-b716-8f162b0c4ced"
+        },
+        {
+          "a": "<exclusive gateway (XOR)>",
+          "b": "<exclusive gateway (XOR)>",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "same element ID; empty label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_c4d65e81-c03c-4448-b16e-30e66f1889ea",
+          "b_id": "Id_c4d65e81-c03c-4448-b16e-30e66f1889ea"
+        },
+        {
+          "a": "Displays the message \"data not found\".",
+          "b": "Displays the message \"data not found\".",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "same element ID; exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_d877f453-58b4-46a1-aa8c-b53c44b2a526",
+          "b_id": "Id_d877f453-58b4-46a1-aa8c-b53c44b2a526"
+        },
+        {
+          "a": "Emerfency",
+          "b": "Emerfency",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "same element ID; exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_febfcfab-7199-445f-ac65-16405d5968d7",
+          "b_id": "Id_febfcfab-7199-445f-ac65-16405d5968d7"
+        }
+      ]
+    },
+    "change_schema_version": "change-v1",
+    "operations": [
+      {
+        "op": "DELETE_FLOW",
+        "legacy_op": "DELETE_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": {
+          "source": "<start event>",
+          "target": "Wants to create an Emergency room Triage",
+          "source_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+          "target_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+        },
+        "after": null,
+        "detail": "flow removed (1x)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false,
+        "schema_version": "change-v1",
+        "change": {
+          "type": "DELETE_FLOW",
+          "legacy_type": "DELETE_FLOW",
+          "category": 3,
+          "category_name": "Sequence, flow, and branching",
+          "element": "flow",
+          "before": {
+            "source": "<start event>",
+            "target": "Wants to create an Emergency room Triage",
+            "source_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+            "target_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+          },
+          "after": null,
+          "detail": "flow removed (1x)",
+          "label": "unmatched",
+          "confidence": "high",
+          "needs_review": false
+        },
+        "evidence": {
+          "alignment": [
+            {
+              "reference_node_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+              "variant_node_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "same element ID; empty label",
+              "confidence": "high",
+              "needs_review": false
+            },
+            {
+              "reference_node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+              "variant_node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "same element ID; exact normalised label",
+              "confidence": "high",
+              "needs_review": false
+            }
+          ],
+          "structural_context": [
+            {
+              "reference": {
+                "node_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+                "predecessor_ids": [],
+                "successor_ids": [
+                  "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+                ],
+                "in_degree": 0,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+                "predecessor_ids": [],
+                "successor_ids": [
+                  "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+                ],
+                "in_degree": 0,
+                "out_degree": 1
+              },
+              "matched_neighbors": []
+            },
+            {
+              "reference": {
+                "node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+                "predecessor_ids": [
+                  "Id_92cb515c-ae81-4364-a587-772f1bcc50f5"
+                ],
+                "successor_ids": [
+                  "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+                "predecessor_ids": [
+                  "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+                ],
+                "successor_ids": [
+                  "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "matched_neighbors": []
+            }
+          ],
+          "observations": [
+            {
+              "source": "alignment",
+              "description": "same element ID; empty label"
+            },
+            {
+              "source": "alignment",
+              "description": "same element ID; exact normalised label"
+            },
+            {
+              "source": "graph",
+              "description": "Direct predecessor and successor context for aligned nodes."
+            },
+            {
+              "source": "graph",
+              "description": "flow removed (1x)",
+              "value": {
+                "before": {
+                  "source": "<start event>",
+                  "target": "Wants to create an Emergency room Triage",
+                  "source_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+                  "target_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+                },
+                "after": null
+              }
+            }
+          ]
+        }
+      },
+      {
+        "op": "DELETE_FLOW",
+        "legacy_op": "DELETE_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": {
+          "source": "Displays the Emergency room Triage form",
+          "target": "Enters register number of a patient",
+          "source_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+          "target_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde"
+        },
+        "after": null,
+        "detail": "flow removed (1x)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false,
+        "schema_version": "change-v1",
+        "change": {
+          "type": "DELETE_FLOW",
+          "legacy_type": "DELETE_FLOW",
+          "category": 3,
+          "category_name": "Sequence, flow, and branching",
+          "element": "flow",
+          "before": {
+            "source": "Displays the Emergency room Triage form",
+            "target": "Enters register number of a patient",
+            "source_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+            "target_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde"
+          },
+          "after": null,
+          "detail": "flow removed (1x)",
+          "label": "unmatched",
+          "confidence": "high",
+          "needs_review": false
+        },
+        "evidence": {
+          "alignment": [
+            {
+              "reference_node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+              "variant_node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "same element ID; exact normalised label",
+              "confidence": "high",
+              "needs_review": false
+            },
+            {
+              "reference_node_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+              "variant_node_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "same element ID; exact normalised label",
+              "confidence": "high",
+              "needs_review": false
+            }
+          ],
+          "structural_context": [
+            {
+              "reference": {
+                "node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+                "predecessor_ids": [
+                  "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+                ],
+                "successor_ids": [
+                  "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+                "predecessor_ids": [
+                  "Id_92cb515c-ae81-4364-a587-772f1bcc50f5"
+                ],
+                "successor_ids": [
+                  "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "matched_neighbors": []
+            },
+            {
+              "reference": {
+                "node_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+                "predecessor_ids": [
+                  "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+                ],
+                "successor_ids": [
+                  "Id_082521f7-2373-493e-b116-ed46f8443646"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+                "predecessor_ids": [
+                  "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+                ],
+                "successor_ids": [
+                  "Id_082521f7-2373-493e-b116-ed46f8443646"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "matched_neighbors": [
+                {
+                  "direction": "successor",
+                  "reference_node_id": "Id_082521f7-2373-493e-b116-ed46f8443646",
+                  "variant_node_id": "Id_082521f7-2373-493e-b116-ed46f8443646"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            {
+              "source": "alignment",
+              "description": "same element ID; exact normalised label"
+            },
+            {
+              "source": "alignment",
+              "description": "same element ID; exact normalised label"
+            },
+            {
+              "source": "graph",
+              "description": "Direct predecessor and successor context for aligned nodes."
+            },
+            {
+              "source": "graph",
+              "description": "flow removed (1x)",
+              "value": {
+                "before": {
+                  "source": "Displays the Emergency room Triage form",
+                  "target": "Enters register number of a patient",
+                  "source_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+                  "target_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde"
+                },
+                "after": null
+              }
+            }
+          ]
+        }
+      },
+      {
+        "op": "DELETE_FLOW",
+        "legacy_op": "DELETE_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": {
+          "source": "Wants to create an Emergency room Triage",
+          "target": "Displays the Emergency room Triage form",
+          "source_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+          "target_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+        },
+        "after": null,
+        "detail": "flow removed (1x)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false,
+        "schema_version": "change-v1",
+        "change": {
+          "type": "DELETE_FLOW",
+          "legacy_type": "DELETE_FLOW",
+          "category": 3,
+          "category_name": "Sequence, flow, and branching",
+          "element": "flow",
+          "before": {
+            "source": "Wants to create an Emergency room Triage",
+            "target": "Displays the Emergency room Triage form",
+            "source_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "target_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+          },
+          "after": null,
+          "detail": "flow removed (1x)",
+          "label": "unmatched",
+          "confidence": "high",
+          "needs_review": false
+        },
+        "evidence": {
+          "alignment": [
+            {
+              "reference_node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+              "variant_node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "same element ID; exact normalised label",
+              "confidence": "high",
+              "needs_review": false
+            },
+            {
+              "reference_node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+              "variant_node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "same element ID; exact normalised label",
+              "confidence": "high",
+              "needs_review": false
+            }
+          ],
+          "structural_context": [
+            {
+              "reference": {
+                "node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+                "predecessor_ids": [
+                  "Id_92cb515c-ae81-4364-a587-772f1bcc50f5"
+                ],
+                "successor_ids": [
+                  "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+                "predecessor_ids": [
+                  "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+                ],
+                "successor_ids": [
+                  "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "matched_neighbors": []
+            },
+            {
+              "reference": {
+                "node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+                "predecessor_ids": [
+                  "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+                ],
+                "successor_ids": [
+                  "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+                "predecessor_ids": [
+                  "Id_92cb515c-ae81-4364-a587-772f1bcc50f5"
+                ],
+                "successor_ids": [
+                  "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "matched_neighbors": []
+            }
+          ],
+          "observations": [
+            {
+              "source": "alignment",
+              "description": "same element ID; exact normalised label"
+            },
+            {
+              "source": "alignment",
+              "description": "same element ID; exact normalised label"
+            },
+            {
+              "source": "graph",
+              "description": "Direct predecessor and successor context for aligned nodes."
+            },
+            {
+              "source": "graph",
+              "description": "flow removed (1x)",
+              "value": {
+                "before": {
+                  "source": "Wants to create an Emergency room Triage",
+                  "target": "Displays the Emergency room Triage form",
+                  "source_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+                  "target_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+                },
+                "after": null
+              }
+            }
+          ]
+        }
+      },
+      {
+        "op": "INSERT_FLOW",
+        "legacy_op": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "<start event>",
+          "target": "Displays the Emergency room Triage form",
+          "source_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+          "target_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+        },
+        "detail": "flow added (1x)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false,
+        "schema_version": "change-v1",
+        "change": {
+          "type": "INSERT_FLOW",
+          "legacy_type": "INSERT_FLOW",
+          "category": 3,
+          "category_name": "Sequence, flow, and branching",
+          "element": "flow",
+          "before": null,
+          "after": {
+            "source": "<start event>",
+            "target": "Displays the Emergency room Triage form",
+            "source_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+            "target_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+          },
+          "detail": "flow added (1x)",
+          "label": "unmatched",
+          "confidence": "high",
+          "needs_review": false
+        },
+        "evidence": {
+          "alignment": [
+            {
+              "reference_node_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+              "variant_node_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "same element ID; empty label",
+              "confidence": "high",
+              "needs_review": false
+            },
+            {
+              "reference_node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+              "variant_node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "same element ID; exact normalised label",
+              "confidence": "high",
+              "needs_review": false
+            }
+          ],
+          "structural_context": [
+            {
+              "reference": {
+                "node_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+                "predecessor_ids": [],
+                "successor_ids": [
+                  "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+                ],
+                "in_degree": 0,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+                "predecessor_ids": [],
+                "successor_ids": [
+                  "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+                ],
+                "in_degree": 0,
+                "out_degree": 1
+              },
+              "matched_neighbors": []
+            },
+            {
+              "reference": {
+                "node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+                "predecessor_ids": [
+                  "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+                ],
+                "successor_ids": [
+                  "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+                "predecessor_ids": [
+                  "Id_92cb515c-ae81-4364-a587-772f1bcc50f5"
+                ],
+                "successor_ids": [
+                  "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "matched_neighbors": []
+            }
+          ],
+          "observations": [
+            {
+              "source": "alignment",
+              "description": "same element ID; empty label"
+            },
+            {
+              "source": "alignment",
+              "description": "same element ID; exact normalised label"
+            },
+            {
+              "source": "graph",
+              "description": "Direct predecessor and successor context for aligned nodes."
+            },
+            {
+              "source": "graph",
+              "description": "flow added (1x)",
+              "value": {
+                "before": null,
+                "after": {
+                  "source": "<start event>",
+                  "target": "Displays the Emergency room Triage form",
+                  "source_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+                  "target_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "op": "INSERT_FLOW",
+        "legacy_op": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Displays the Emergency room Triage form",
+          "target": "Wants to create an Emergency room Triage",
+          "source_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+          "target_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+        },
+        "detail": "flow added (1x)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false,
+        "schema_version": "change-v1",
+        "change": {
+          "type": "INSERT_FLOW",
+          "legacy_type": "INSERT_FLOW",
+          "category": 3,
+          "category_name": "Sequence, flow, and branching",
+          "element": "flow",
+          "before": null,
+          "after": {
+            "source": "Displays the Emergency room Triage form",
+            "target": "Wants to create an Emergency room Triage",
+            "source_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+            "target_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+          },
+          "detail": "flow added (1x)",
+          "label": "unmatched",
+          "confidence": "high",
+          "needs_review": false
+        },
+        "evidence": {
+          "alignment": [
+            {
+              "reference_node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+              "variant_node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "same element ID; exact normalised label",
+              "confidence": "high",
+              "needs_review": false
+            },
+            {
+              "reference_node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+              "variant_node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "same element ID; exact normalised label",
+              "confidence": "high",
+              "needs_review": false
+            }
+          ],
+          "structural_context": [
+            {
+              "reference": {
+                "node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+                "predecessor_ids": [
+                  "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+                ],
+                "successor_ids": [
+                  "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+                "predecessor_ids": [
+                  "Id_92cb515c-ae81-4364-a587-772f1bcc50f5"
+                ],
+                "successor_ids": [
+                  "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "matched_neighbors": []
+            },
+            {
+              "reference": {
+                "node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+                "predecessor_ids": [
+                  "Id_92cb515c-ae81-4364-a587-772f1bcc50f5"
+                ],
+                "successor_ids": [
+                  "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+                "predecessor_ids": [
+                  "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+                ],
+                "successor_ids": [
+                  "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "matched_neighbors": []
+            }
+          ],
+          "observations": [
+            {
+              "source": "alignment",
+              "description": "same element ID; exact normalised label"
+            },
+            {
+              "source": "alignment",
+              "description": "same element ID; exact normalised label"
+            },
+            {
+              "source": "graph",
+              "description": "Direct predecessor and successor context for aligned nodes."
+            },
+            {
+              "source": "graph",
+              "description": "flow added (1x)",
+              "value": {
+                "before": null,
+                "after": {
+                  "source": "Displays the Emergency room Triage form",
+                  "target": "Wants to create an Emergency room Triage",
+                  "source_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+                  "target_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "op": "INSERT_FLOW",
+        "legacy_op": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Wants to create an Emergency room Triage",
+          "target": "Enters register number of a patient",
+          "source_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+          "target_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde"
+        },
+        "detail": "flow added (1x)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false,
+        "schema_version": "change-v1",
+        "change": {
+          "type": "INSERT_FLOW",
+          "legacy_type": "INSERT_FLOW",
+          "category": 3,
+          "category_name": "Sequence, flow, and branching",
+          "element": "flow",
+          "before": null,
+          "after": {
+            "source": "Wants to create an Emergency room Triage",
+            "target": "Enters register number of a patient",
+            "source_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "target_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde"
+          },
+          "detail": "flow added (1x)",
+          "label": "unmatched",
+          "confidence": "high",
+          "needs_review": false
+        },
+        "evidence": {
+          "alignment": [
+            {
+              "reference_node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+              "variant_node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "same element ID; exact normalised label",
+              "confidence": "high",
+              "needs_review": false
+            },
+            {
+              "reference_node_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+              "variant_node_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "same element ID; exact normalised label",
+              "confidence": "high",
+              "needs_review": false
+            }
+          ],
+          "structural_context": [
+            {
+              "reference": {
+                "node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+                "predecessor_ids": [
+                  "Id_92cb515c-ae81-4364-a587-772f1bcc50f5"
+                ],
+                "successor_ids": [
+                  "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+                "predecessor_ids": [
+                  "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+                ],
+                "successor_ids": [
+                  "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "matched_neighbors": []
+            },
+            {
+              "reference": {
+                "node_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+                "predecessor_ids": [
+                  "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+                ],
+                "successor_ids": [
+                  "Id_082521f7-2373-493e-b116-ed46f8443646"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+                "predecessor_ids": [
+                  "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+                ],
+                "successor_ids": [
+                  "Id_082521f7-2373-493e-b116-ed46f8443646"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "matched_neighbors": [
+                {
+                  "direction": "successor",
+                  "reference_node_id": "Id_082521f7-2373-493e-b116-ed46f8443646",
+                  "variant_node_id": "Id_082521f7-2373-493e-b116-ed46f8443646"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            {
+              "source": "alignment",
+              "description": "same element ID; exact normalised label"
+            },
+            {
+              "source": "alignment",
+              "description": "same element ID; exact normalised label"
+            },
+            {
+              "source": "graph",
+              "description": "Direct predecessor and successor context for aligned nodes."
+            },
+            {
+              "source": "graph",
+              "description": "flow added (1x)",
+              "value": {
+                "before": null,
+                "after": {
+                  "source": "Wants to create an Emergency room Triage",
+                  "target": "Enters register number of a patient",
+                  "source_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+                  "target_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde"
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "op": "REORDER",
+        "legacy_op": "REORDER",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "node",
+        "before": {
+          "first": "Wants to create an Emergency room Triage",
+          "second": "Displays the Emergency room Triage form",
+          "first_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+          "second_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+        },
+        "after": {
+          "first": "Displays the Emergency room Triage form",
+          "second": "Wants to create an Emergency room Triage",
+          "first_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+          "second_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+        },
+        "detail": "execution order swapped between \"Wants to create an Emergency room Triage\" and \"Displays the Emergency room Triage form\"",
+        "confidence": "high",
+        "needs_review": false,
+        "schema_version": "change-v1",
+        "change": {
+          "type": "REORDER",
+          "legacy_type": "REORDER",
+          "category": 3,
+          "category_name": "Sequence, flow, and branching",
+          "element": "node",
+          "before": {
+            "first": "Wants to create an Emergency room Triage",
+            "second": "Displays the Emergency room Triage form",
+            "first_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "second_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+          },
+          "after": {
+            "first": "Displays the Emergency room Triage form",
+            "second": "Wants to create an Emergency room Triage",
+            "first_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+            "second_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+          },
+          "detail": "execution order swapped between \"Wants to create an Emergency room Triage\" and \"Displays the Emergency room Triage form\"",
+          "confidence": "high",
+          "needs_review": false
+        },
+        "evidence": {
+          "alignment": [
+            {
+              "reference_node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+              "variant_node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "same element ID; exact normalised label",
+              "confidence": "high",
+              "needs_review": false
+            },
+            {
+              "reference_node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+              "variant_node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "same element ID; exact normalised label",
+              "confidence": "high",
+              "needs_review": false
+            }
+          ],
+          "structural_context": [
+            {
+              "reference": {
+                "node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+                "predecessor_ids": [
+                  "Id_92cb515c-ae81-4364-a587-772f1bcc50f5"
+                ],
+                "successor_ids": [
+                  "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+                "predecessor_ids": [
+                  "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+                ],
+                "successor_ids": [
+                  "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "matched_neighbors": []
+            },
+            {
+              "reference": {
+                "node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+                "predecessor_ids": [
+                  "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+                ],
+                "successor_ids": [
+                  "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+                "predecessor_ids": [
+                  "Id_92cb515c-ae81-4364-a587-772f1bcc50f5"
+                ],
+                "successor_ids": [
+                  "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "matched_neighbors": []
+            }
+          ],
+          "observations": [
+            {
+              "source": "alignment",
+              "description": "same element ID; exact normalised label"
+            },
+            {
+              "source": "alignment",
+              "description": "same element ID; exact normalised label"
+            },
+            {
+              "source": "graph",
+              "description": "Direct predecessor and successor context for aligned nodes."
+            },
+            {
+              "source": "graph",
+              "description": "execution order swapped between \"Wants to create an Emergency room Triage\" and \"Displays the Emergency room Triage form\"",
+              "value": {
+                "before": {
+                  "first": "Wants to create an Emergency room Triage",
+                  "second": "Displays the Emergency room Triage form",
+                  "first_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+                  "second_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+                },
+                "after": {
+                  "first": "Displays the Emergency room Triage form",
+                  "second": "Wants to create an Emergency room Triage",
+                  "first_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+                  "second_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7"
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "op": "DATA_CHANGE",
+        "legacy_op": "DATA_CHANGE",
+        "category": 5,
+        "category_name": "Data and cross-pool communication",
+        "element": "data",
+        "before": null,
+        "after": {
+          "id": "Mut_Triage_Assessment",
+          "name": "Triage Assessment",
+          "kind": "data_object",
+          "connected_nodes": []
+        },
+        "detail": "data object added: \"Triage Assessment\"",
+        "confidence": "high",
+        "needs_review": false,
+        "schema_version": "change-v1",
+        "change": {
+          "type": "DATA_CHANGE",
+          "legacy_type": "DATA_CHANGE",
+          "category": 5,
+          "category_name": "Data and cross-pool communication",
+          "element": "data",
+          "before": null,
+          "after": {
+            "id": "Mut_Triage_Assessment",
+            "name": "Triage Assessment",
+            "kind": "data_object",
+            "connected_nodes": []
+          },
+          "detail": "data object added: \"Triage Assessment\"",
+          "confidence": "high",
+          "needs_review": false
+        },
+        "evidence": {
+          "alignment": [],
+          "structural_context": [],
+          "observations": [
+            {
+              "source": "data",
+              "description": "data object added: \"Triage Assessment\"",
+              "value": {
+                "before": null,
+                "after": {
+                  "id": "Mut_Triage_Assessment",
+                  "name": "Triage Assessment",
+                  "kind": "data_object",
+                  "connected_nodes": []
+                }
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "behavior": {
+      "equivalent": false,
+      "inconclusive": false,
+      "method": "trace_equivalence (tau-closure + subset construction)",
+      "counterexample": {
+        "direction": "variant_only",
+        "trace": [
+          "Displays the Emergency room Triage form",
+          "Wants to create an Emergency room Triage",
+          "Enters register number of a patient",
+          "Sreads the Registration database",
+          "Displays patient information",
+          "Selects the condition button",
+          "Bad",
+          "Selects the save button",
+          "Invisible Task"
+        ],
+        "detail": "only this model can execute the differing task and still complete"
+      },
+      "dfa_states": {
+        "reference": 10,
+        "variant": 10
+      },
+      "truncated": false,
+      "reference_lts": {
+        "states": 23,
+        "transitions": 27,
+        "final_states": 1,
+        "deadlock_states": 0,
+        "truncated": false
+      },
+      "variant_lts": {
+        "states": 23,
+        "transitions": 27,
+        "final_states": 1,
+        "deadlock_states": 0,
+        "truncated": false
+      },
+      "trace_samples": {
+        "reference": {
+          "count": 8,
+          "traces": [
+            [
+              "Wants to create an Emergency room Triage",
+              "Displays the Emergency room Triage form",
+              "Enters register number of a patient",
+              "Sreads the Registration database",
+              "Displays the message \"data not found\".",
+              "Selects the condition button",
+              "Bad",
+              "Selects the save button",
+              "Invisible Task"
+            ],
+            [
+              "Wants to create an Emergency room Triage",
+              "Displays the Emergency room Triage form",
+              "Enters register number of a patient",
+              "Sreads the Registration database",
+              "Displays the message \"data not found\".",
+              "Selects the condition button",
+              "Bad",
+              "Selects the save button",
+              "Saves the triages"
+            ],
+            [
+              "Wants to create an Emergency room Triage",
+              "Displays the Emergency room Triage form",
+              "Enters register number of a patient",
+              "Sreads the Registration database",
+              "Displays the message \"data not found\".",
+              "Selects the condition button",
+              "Bad not emerfency",
+              "Selects the save button",
+              "Invisible Task"
+            ],
+            [
+              "Wants to create an Emergency room Triage",
+              "Displays the Emergency room Triage form",
+              "Enters register number of a patient",
+              "Sreads the Registration database",
+              "Displays the message \"data not found\".",
+              "Selects the condition button",
+              "Bad not emerfency",
+              "Selects the save button",
+              "Saves the triages"
+            ],
+            [
+              "Wants to create an Emergency room Triage",
+              "Displays the Emergency room Triage form",
+              "Enters register number of a patient",
+              "Sreads the Registration database",
+              "Displays the message \"data not found\".",
+              "Selects the condition button",
+              "Deceased",
+              "Selects the save button",
+              "Invisible Task"
+            ],
+            [
+              "Wants to create an Emergency room Triage",
+              "Displays the Emergency room Triage form",
+              "Enters register number of a patient",
+              "Sreads the Registration database",
+              "Displays the message \"data not found\".",
+              "Selects the condition button",
+              "Deceased",
+              "Selects the save button",
+              "Saves the triages"
+            ],
+            [
+              "Wants to create an Emergency room Triage",
+              "Displays the Emergency room Triage form",
+              "Enters register number of a patient",
+              "Sreads the Registration database",
+              "Displays the message \"data not found\".",
+              "Selects the condition button",
+              "Emerfency",
+              "Selects the save button",
+              "Invisible Task"
+            ],
+            [
+              "Wants to create an Emergency room Triage",
+              "Displays the Emergency room Triage form",
+              "Enters register number of a patient",
+              "Sreads the Registration database",
+              "Displays the message \"data not found\".",
+              "Selects the condition button",
+              "Emerfency",
+              "Selects the save button",
+              "Saves the triages"
+            ]
+          ],
+          "truncated": false
+        },
+        "variant": {
+          "count": 8,
+          "traces": [
+            [
+              "Displays the Emergency room Triage form",
+              "Wants to create an Emergency room Triage",
+              "Enters register number of a patient",
+              "Sreads the Registration database",
+              "Displays the message \"data not found\".",
+              "Selects the condition button",
+              "Bad",
+              "Selects the save button",
+              "Invisible Task"
+            ],
+            [
+              "Displays the Emergency room Triage form",
+              "Wants to create an Emergency room Triage",
+              "Enters register number of a patient",
+              "Sreads the Registration database",
+              "Displays the message \"data not found\".",
+              "Selects the condition button",
+              "Bad",
+              "Selects the save button",
+              "Saves the triages"
+            ],
+            [
+              "Displays the Emergency room Triage form",
+              "Wants to create an Emergency room Triage",
+              "Enters register number of a patient",
+              "Sreads the Registration database",
+              "Displays the message \"data not found\".",
+              "Selects the condition button",
+              "Bad not emerfency",
+              "Selects the save button",
+              "Invisible Task"
+            ],
+            [
+              "Displays the Emergency room Triage form",
+              "Wants to create an Emergency room Triage",
+              "Enters register number of a patient",
+              "Sreads the Registration database",
+              "Displays the message \"data not found\".",
+              "Selects the condition button",
+              "Bad not emerfency",
+              "Selects the save button",
+              "Saves the triages"
+            ],
+            [
+              "Displays the Emergency room Triage form",
+              "Wants to create an Emergency room Triage",
+              "Enters register number of a patient",
+              "Sreads the Registration database",
+              "Displays the message \"data not found\".",
+              "Selects the condition button",
+              "Deceased",
+              "Selects the save button",
+              "Invisible Task"
+            ],
+            [
+              "Displays the Emergency room Triage form",
+              "Wants to create an Emergency room Triage",
+              "Enters register number of a patient",
+              "Sreads the Registration database",
+              "Displays the message \"data not found\".",
+              "Selects the condition button",
+              "Deceased",
+              "Selects the save button",
+              "Saves the triages"
+            ],
+            [
+              "Displays the Emergency room Triage form",
+              "Wants to create an Emergency room Triage",
+              "Enters register number of a patient",
+              "Sreads the Registration database",
+              "Displays the message \"data not found\".",
+              "Selects the condition button",
+              "Emerfency",
+              "Selects the save button",
+              "Invisible Task"
+            ],
+            [
+              "Displays the Emergency room Triage form",
+              "Wants to create an Emergency room Triage",
+              "Enters register number of a patient",
+              "Sreads the Registration database",
+              "Displays the message \"data not found\".",
+              "Selects the condition button",
+              "Emerfency",
+              "Selects the save button",
+              "Saves the triages"
+            ]
+          ],
+          "truncated": false
+        }
+      }
+    },
+    "fragments": {
+      "count": 58,
+      "affected": [
+        {
+          "id": "R05",
+          "entry": "Wants to create an Emergency room Triage",
+          "exit": "Enters register number of a patient",
+          "size": 3,
+          "nodes": [
+            "Enters register number of a patient",
+            "Wants to create an Emergency room Triage",
+            "Displays the Emergency room Triage form"
+          ],
+          "node_ids": [
+            "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+            "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+          ],
+          "status": "checked",
+          "equivalent": false,
+          "method": "trace_equivalence (tau-closure + subset construction)",
+          "counterexample": {
+            "direction": "variant_only",
+            "trace": [
+              "Displays the Emergency room Triage form",
+              "Wants to create an Emergency room Triage",
+              "Enters register number of a patient"
+            ],
+            "detail": "only this model can execute the differing task and still complete"
+          },
+          "states": {
+            "reference": 4,
+            "variant": 4
+          }
+        },
+        {
+          "id": "R06",
+          "entry": "(start)",
+          "exit": "Displays the Emergency room Triage form",
+          "size": 3,
+          "nodes": [
+            "Wants to create an Emergency room Triage",
+            "<start event>",
+            "Displays the Emergency room Triage form"
+          ],
+          "node_ids": [
+            "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+            "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+            "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+          ],
+          "status": "checked",
+          "equivalent": false,
+          "method": "trace_equivalence (tau-closure + subset construction)",
+          "counterexample": {
+            "direction": "variant_only",
+            "trace": [
+              "Displays the Emergency room Triage form",
+              "Wants to create an Emergency room Triage"
+            ],
+            "detail": "only this model can execute the differing task and still complete"
+          },
+          "states": {
+            "reference": 4,
+            "variant": 4
+          }
+        }
+      ]
+    },
+    "fusion": {
+      "overall": "behavioral_change",
+      "needs_review": false,
+      "element_verdicts": [
+        {
+          "a": "Deceased",
+          "b": "Deceased",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Sreads the Registration database",
+          "b": "Sreads the Registration database",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Enters register number of a patient",
+          "b": "Enters register number of a patient",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "<exclusive gateway (XOR)>",
+          "b": "<exclusive gateway (XOR)>",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "<exclusive gateway (XOR)>",
+          "b": "<exclusive gateway (XOR)>",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Bad not emerfency",
+          "b": "Bad not emerfency",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Bad",
+          "b": "Bad",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "<exclusive gateway (XOR)>",
+          "b": "<exclusive gateway (XOR)>",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Selects the condition button",
+          "b": "Selects the condition button",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "<exclusive gateway (XOR)>",
+          "b": "<exclusive gateway (XOR)>",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "<exclusive gateway (XOR)>",
+          "b": "<exclusive gateway (XOR)>",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Wants to create an Emergency room Triage",
+          "b": "Wants to create an Emergency room Triage",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "<start event>",
+          "b": "<start event>",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Invisible Task",
+          "b": "Invisible Task",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "<end event>",
+          "b": "<end event>",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Selects the save button",
+          "b": "Selects the save button",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Displays patient information",
+          "b": "Displays patient information",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Displays the Emergency room Triage form",
+          "b": "Displays the Emergency room Triage form",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Saves the triages",
+          "b": "Saves the triages",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "<exclusive gateway (XOR)>",
+          "b": "<exclusive gateway (XOR)>",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Displays the message \"data not found\".",
+          "b": "Displays the message \"data not found\".",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Emerfency",
+          "b": "Emerfency",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        }
+      ],
+      "verdict_counts": {
+        "unchanged": 22
+      },
+      "operation_counts": {
+        "DELETE_FLOW": 3,
+        "INSERT_FLOW": 3,
+        "REORDER": 1,
+        "DATA_CHANGE": 1
+      },
+      "legacy_operation_counts": {
+        "DELETE_FLOW": 3,
+        "INSERT_FLOW": 3,
+        "REORDER": 1,
+        "DATA_CHANGE": 1
+      }
+    }
+  }
+}

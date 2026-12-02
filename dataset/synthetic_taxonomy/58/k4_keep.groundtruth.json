@@ -1,0 +1,322 @@
+{
+  "schema_version": "change-v1",
+  "dataset": "bpmndiff-taxonomy-synthetic-v1",
+  "base_id": "58",
+  "variant": "k4_keep",
+  "k": 4,
+  "id_policy": "keep",
+  "fixtures": [],
+  "mutations": [
+    {
+      "kind": "move_lane",
+      "node_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+      "before": "Cashier",
+      "after": "System"
+    },
+    {
+      "kind": "rename_node",
+      "node_id": "Id_2235724b-6ca2-46d2-95a0-ab88837d316f",
+      "before": "Displays it to the table",
+      "after": "Displays it to the table after verification"
+    },
+    {
+      "kind": "flow_condition_change",
+      "flow_id": "Id_455a0b5b-9385-4948-b0af-806815603a5e",
+      "condition": "paymentStatus = 'Approved'"
+    },
+    {
+      "kind": "delete_node",
+      "node_id": "Id_259b95ad-426d-4d16-8f7b-6371212aaf57",
+      "name": "Displays the query results ",
+      "reconnect": {
+        "source": "Id_c9ee3cd8-78da-417a-9cf9-0edac7cbbf33",
+        "target": "Id_467aec19-4802-4dfb-959a-96d262adf979"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "DELETE_NODE",
+        "legacy_type": "DELETE",
+        "category": 1,
+        "category_name": "Steps (tasks and events)",
+        "element": "node",
+        "before": {
+          "id": "Id_259b95ad-426d-4d16-8f7b-6371212aaf57",
+          "name": "Displays the query results",
+          "kind": "task",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "lane": "System",
+          "pool": "General patient cashier"
+        },
+        "after": null,
+        "detail": "removed task: Displays the query results",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "removed task: Displays the query results",
+            "value": {
+              "before": {
+                "id": "Id_259b95ad-426d-4d16-8f7b-6371212aaf57",
+                "name": "Displays the query results",
+                "kind": "task",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "none",
+                "lane": "System",
+                "pool": "General patient cashier"
+              },
+              "after": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "RENAME_NODE",
+        "legacy_type": "RENAME",
+        "category": 1,
+        "category_name": "Steps (tasks and events)",
+        "element": "node",
+        "before": {
+          "id": "Id_2235724b-6ca2-46d2-95a0-ab88837d316f",
+          "name": "Displays it to the table",
+          "kind": "task",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "lane": "System",
+          "pool": "General patient cashier"
+        },
+        "after": {
+          "id": "Id_2235724b-6ca2-46d2-95a0-ab88837d316f",
+          "name": "Displays it to the table after verification",
+          "kind": "task",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "lane": "System",
+          "pool": "General patient cashier"
+        },
+        "detail": "\"Displays it to the table\" -> \"Displays it to the table after verification\" (synonym)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "synonym",
+        "subtype": "synonym",
+        "is_synonym": true,
+        "score": 0.88
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "\"Displays it to the table\" -> \"Displays it to the table after verification\" (synonym)",
+            "value": {
+              "before": {
+                "id": "Id_2235724b-6ca2-46d2-95a0-ab88837d316f",
+                "name": "Displays it to the table",
+                "kind": "task",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "none",
+                "lane": "System",
+                "pool": "General patient cashier"
+              },
+              "after": {
+                "id": "Id_2235724b-6ca2-46d2-95a0-ab88837d316f",
+                "name": "Displays it to the table after verification",
+                "kind": "task",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "none",
+                "lane": "System",
+                "pool": "General patient cashier"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "MOVE_LANE",
+        "legacy_type": "CHANGE_SWIMLANE",
+        "category": 2,
+        "category_name": "Actors (lanes and pools)",
+        "element": "swimlane",
+        "before": {
+          "id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+          "name": "Enter the medical record ID",
+          "kind": "task",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "lane": "Cashier",
+          "pool": "General patient cashier"
+        },
+        "after": {
+          "id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+          "name": "Enter the medical record ID",
+          "kind": "task",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "lane": "System",
+          "pool": "General patient cashier"
+        },
+        "detail": "Enter the medical record ID: \"Cashier\" -> \"System\"",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "Enter the medical record ID: \"Cashier\" -> \"System\"",
+            "value": {
+              "before": {
+                "id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+                "name": "Enter the medical record ID",
+                "kind": "task",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "none",
+                "lane": "Cashier",
+                "pool": "General patient cashier"
+              },
+              "after": {
+                "id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+                "name": "Enter the medical record ID",
+                "kind": "task",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "none",
+                "lane": "System",
+                "pool": "General patient cashier"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "FLOW_CONDITION_CHANGE",
+        "legacy_type": "FLOW_CONDITION_CHANGE",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": {
+          "source": "<exclusive gateway (XOR)>",
+          "target": "Saves the Transaction",
+          "source_id": "Id_9cecd4c0-b94d-457c-99d3-52cc97ee020f",
+          "target_id": "Id_89298069-ad05-4a3d-983b-b4c085ac8852",
+          "condition": "",
+          "is_default": false
+        },
+        "after": {
+          "source": "<exclusive gateway (XOR)>",
+          "target": "Saves the Transaction",
+          "source_id": "Id_9cecd4c0-b94d-457c-99d3-52cc97ee020f",
+          "target_id": "Id_89298069-ad05-4a3d-983b-b4c085ac8852",
+          "condition": "paymentStatus = 'Approved'",
+          "is_default": false
+        },
+        "detail": "condition: \"\" -> \"paymentStatus = 'Approved'\"",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "condition: \"\" -> \"paymentStatus = 'Approved'\"",
+            "value": {
+              "before": {
+                "source": "<exclusive gateway (XOR)>",
+                "target": "Saves the Transaction",
+                "source_id": "Id_9cecd4c0-b94d-457c-99d3-52cc97ee020f",
+                "target_id": "Id_89298069-ad05-4a3d-983b-b4c085ac8852",
+                "condition": "",
+                "is_default": false
+              },
+              "after": {
+                "source": "<exclusive gateway (XOR)>",
+                "target": "Saves the Transaction",
+                "source_id": "Id_9cecd4c0-b94d-457c-99d3-52cc97ee020f",
+                "target_id": "Id_89298069-ad05-4a3d-983b-b4c085ac8852",
+                "condition": "paymentStatus = 'Approved'",
+                "is_default": false
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_FLOW",
+        "legacy_type": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Reads the Patient and Registration Database",
+          "target": "Chooses the type of payment",
+          "source_id": "Id_c9ee3cd8-78da-417a-9cf9-0edac7cbbf33",
+          "target_id": "Id_467aec19-4802-4dfb-959a-96d262adf979",
+          "condition": "",
+          "is_default": false
+        },
+        "detail": "flow added from \"Reads the Patient and Registration Database\" to \"Chooses the type of payment\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow added from \"Reads the Patient and Registration Database\" to \"Chooses the type of payment\" (1x)",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "Reads the Patient and Registration Database",
+                "target": "Chooses the type of payment",
+                "source_id": "Id_c9ee3cd8-78da-417a-9cf9-0edac7cbbf33",
+                "target_id": "Id_467aec19-4802-4dfb-959a-96d262adf979",
+                "condition": "",
+                "is_default": false
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

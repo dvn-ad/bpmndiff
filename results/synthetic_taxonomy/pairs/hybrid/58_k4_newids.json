@@ -1,0 +1,2734 @@
+{
+  "schema": "bpmndiff-pair-evaluation-v1",
+  "pair": {
+    "base_id": "58",
+    "variant": "k4_newids",
+    "k": 4,
+    "id_policy": "newids",
+    "scenario": "new_ids",
+    "mode": "hybrid",
+    "reference": "58/reference_k4.bpmn",
+    "variant_path": "58/k4_newids.bpmn",
+    "ground_truth": "58/k4_newids.groundtruth.json"
+  },
+  "metrics": {
+    "overall": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "support": 5,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "by_change_type": {
+      "DELETE_NODE": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "RENAME_NODE": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "MOVE_LANE": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "INSERT_FLOW": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "FLOW_CONDITION_CHANGE": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    }
+  },
+  "false_positives": [],
+  "false_negatives": [],
+  "normalized_keys": {
+    "predicted": [
+      {
+        "change_type": "DELETE_NODE",
+        "identity": [
+          "Id_259b95ad-426d-4d16-8f7b-6371212aaf57"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "FLOW_CONDITION_CHANGE",
+        "identity": [
+          "Id_9cecd4c0-b94d-457c-99d3-52cc97ee020f",
+          "Id_89298069-ad05-4a3d-983b-b4c085ac8852"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "INSERT_FLOW",
+        "identity": [
+          "Id_c9ee3cd8-78da-417a-9cf9-0edac7cbbf33",
+          "Id_467aec19-4802-4dfb-959a-96d262adf979"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "MOVE_LANE",
+        "identity": [
+          "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "RENAME_NODE",
+        "identity": [
+          "Id_2235724b-6ca2-46d2-95a0-ab88837d316f"
+        ],
+        "count": 1
+      }
+    ],
+    "ground_truth": [
+      {
+        "change_type": "DELETE_NODE",
+        "identity": [
+          "Id_259b95ad-426d-4d16-8f7b-6371212aaf57"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "FLOW_CONDITION_CHANGE",
+        "identity": [
+          "Id_9cecd4c0-b94d-457c-99d3-52cc97ee020f",
+          "Id_89298069-ad05-4a3d-983b-b4c085ac8852"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "INSERT_FLOW",
+        "identity": [
+          "Id_c9ee3cd8-78da-417a-9cf9-0edac7cbbf33",
+          "Id_467aec19-4802-4dfb-959a-96d262adf979"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "MOVE_LANE",
+        "identity": [
+          "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde"
+        ],
+        "count": 1
+      },
+      {
+        "change_type": "RENAME_NODE",
+        "identity": [
+          "Id_2235724b-6ca2-46d2-95a0-ab88837d316f"
+        ],
+        "count": 1
+      }
+    ]
+  },
+  "predicted_operations": [
+    {
+      "op": "DELETE_NODE",
+      "legacy_op": "DELETE",
+      "category": 1,
+      "category_name": "Steps (tasks and events)",
+      "element": "node",
+      "before": {
+        "id": "Id_259b95ad-426d-4d16-8f7b-6371212aaf57",
+        "name": "Displays the query results",
+        "kind": "task",
+        "kind_label": "task",
+        "task_type": "abstract",
+        "event_definition": "none",
+        "marker": "none",
+        "attached_to": null,
+        "cancel_activity": true,
+        "lane": "System",
+        "pool": "General patient cashier"
+      },
+      "after": null,
+      "detail": "removed task",
+      "label": "unmatched",
+      "confidence": "high",
+      "needs_review": false,
+      "schema_version": "change-v1",
+      "change": {
+        "type": "DELETE_NODE",
+        "legacy_type": "DELETE",
+        "category": 1,
+        "category_name": "Steps (tasks and events)",
+        "element": "node",
+        "before": {
+          "id": "Id_259b95ad-426d-4d16-8f7b-6371212aaf57",
+          "name": "Displays the query results",
+          "kind": "task",
+          "kind_label": "task",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "attached_to": null,
+          "cancel_activity": true,
+          "lane": "System",
+          "pool": "General patient cashier"
+        },
+        "after": null,
+        "detail": "removed task",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [
+          {
+            "reference_node_id": "Id_259b95ad-426d-4d16-8f7b-6371212aaf57",
+            "variant_node_id": null,
+            "label": "unmatched",
+            "score": 0.0,
+            "reason": "",
+            "confidence": "high",
+            "needs_review": false
+          }
+        ],
+        "structural_context": [
+          {
+            "reference": {
+              "node_id": "Id_259b95ad-426d-4d16-8f7b-6371212aaf57",
+              "predecessor_ids": [
+                "Id_c9ee3cd8-78da-417a-9cf9-0edac7cbbf33"
+              ],
+              "successor_ids": [
+                "Id_467aec19-4802-4dfb-959a-96d262adf979"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": null,
+            "matched_neighbors": []
+          }
+        ],
+        "observations": [
+          {
+            "source": "alignment",
+            "description": "Alignment label: unmatched."
+          },
+          {
+            "source": "graph",
+            "description": "Direct predecessor and successor context for aligned nodes."
+          },
+          {
+            "source": "operation",
+            "description": "removed task",
+            "value": {
+              "before": {
+                "id": "Id_259b95ad-426d-4d16-8f7b-6371212aaf57",
+                "name": "Displays the query results",
+                "kind": "task",
+                "kind_label": "task",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "none",
+                "attached_to": null,
+                "cancel_activity": true,
+                "lane": "System",
+                "pool": "General patient cashier"
+              },
+              "after": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "op": "RENAME_NODE",
+      "legacy_op": "RENAME",
+      "category": 1,
+      "category_name": "Steps (tasks and events)",
+      "element": "node",
+      "before": {
+        "id": "Id_2235724b-6ca2-46d2-95a0-ab88837d316f",
+        "name": "Displays it to the table",
+        "kind": "task",
+        "kind_label": "task",
+        "task_type": "abstract",
+        "event_definition": "none",
+        "marker": "none",
+        "attached_to": null,
+        "cancel_activity": true,
+        "lane": "System",
+        "pool": "General patient cashier"
+      },
+      "after": {
+        "id": "Id_f7499dbcc9931994",
+        "name": "Displays it to the table after verification",
+        "kind": "task",
+        "kind_label": "task",
+        "task_type": "abstract",
+        "event_definition": "none",
+        "marker": "none",
+        "attached_to": null,
+        "cancel_activity": true,
+        "lane": "System",
+        "pool": "General patient cashier"
+      },
+      "detail": "\"Displays it to the table\" -> \"Displays it to the table after verification\" (synonym)",
+      "label": "synonym",
+      "is_synonym": true,
+      "subtype": "synonym",
+      "score": 0.88,
+      "confidence": "high",
+      "needs_review": false,
+      "schema_version": "change-v1",
+      "change": {
+        "type": "RENAME_NODE",
+        "legacy_type": "RENAME",
+        "category": 1,
+        "category_name": "Steps (tasks and events)",
+        "element": "node",
+        "before": {
+          "id": "Id_2235724b-6ca2-46d2-95a0-ab88837d316f",
+          "name": "Displays it to the table",
+          "kind": "task",
+          "kind_label": "task",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "attached_to": null,
+          "cancel_activity": true,
+          "lane": "System",
+          "pool": "General patient cashier"
+        },
+        "after": {
+          "id": "Id_f7499dbcc9931994",
+          "name": "Displays it to the table after verification",
+          "kind": "task",
+          "kind_label": "task",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "attached_to": null,
+          "cancel_activity": true,
+          "lane": "System",
+          "pool": "General patient cashier"
+        },
+        "detail": "\"Displays it to the table\" -> \"Displays it to the table after verification\" (synonym)",
+        "label": "synonym",
+        "subtype": "synonym",
+        "is_synonym": true,
+        "score": 0.88,
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [
+          {
+            "reference_node_id": "Id_2235724b-6ca2-46d2-95a0-ab88837d316f",
+            "variant_node_id": "Id_f7499dbcc9931994",
+            "label": "synonym",
+            "score": 0.88,
+            "reason": "token overlap 0.67, string 0.91, sequence 0.72",
+            "confidence": "high",
+            "needs_review": false
+          }
+        ],
+        "structural_context": [
+          {
+            "reference": {
+              "node_id": "Id_2235724b-6ca2-46d2-95a0-ab88837d316f",
+              "predecessor_ids": [
+                "Id_b8597b55-b0fd-4a78-8049-693d8d2203c7"
+              ],
+              "successor_ids": [
+                "Id_65aaccf1-8026-4183-bb2c-7a5746f87b67"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_f7499dbcc9931994",
+              "predecessor_ids": [
+                "Id_5a1dce55d965d934"
+              ],
+              "successor_ids": [
+                "Id_c233fcf941423aef"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "matched_neighbors": [
+              {
+                "direction": "predecessor",
+                "reference_node_id": "Id_b8597b55-b0fd-4a78-8049-693d8d2203c7",
+                "variant_node_id": "Id_5a1dce55d965d934"
+              },
+              {
+                "direction": "successor",
+                "reference_node_id": "Id_65aaccf1-8026-4183-bb2c-7a5746f87b67",
+                "variant_node_id": "Id_c233fcf941423aef"
+              }
+            ]
+          }
+        ],
+        "observations": [
+          {
+            "source": "alignment",
+            "description": "token overlap 0.67, string 0.91, sequence 0.72"
+          },
+          {
+            "source": "graph",
+            "description": "Direct predecessor and successor context for aligned nodes."
+          },
+          {
+            "source": "attribute",
+            "description": "\"Displays it to the table\" -> \"Displays it to the table after verification\" (synonym)",
+            "value": {
+              "before": {
+                "id": "Id_2235724b-6ca2-46d2-95a0-ab88837d316f",
+                "name": "Displays it to the table",
+                "kind": "task",
+                "kind_label": "task",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "none",
+                "attached_to": null,
+                "cancel_activity": true,
+                "lane": "System",
+                "pool": "General patient cashier"
+              },
+              "after": {
+                "id": "Id_f7499dbcc9931994",
+                "name": "Displays it to the table after verification",
+                "kind": "task",
+                "kind_label": "task",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "none",
+                "attached_to": null,
+                "cancel_activity": true,
+                "lane": "System",
+                "pool": "General patient cashier"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "op": "MOVE_LANE",
+      "legacy_op": "CHANGE_SWIMLANE",
+      "category": 2,
+      "category_name": "Actors (lanes and pools)",
+      "element": "swimlane",
+      "before": {
+        "id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+        "name": "Enter the medical record ID",
+        "kind": "task",
+        "kind_label": "task",
+        "task_type": "abstract",
+        "event_definition": "none",
+        "marker": "none",
+        "attached_to": null,
+        "cancel_activity": true,
+        "lane": "Cashier",
+        "pool": "General patient cashier"
+      },
+      "after": {
+        "id": "Id_cf86ec4e2b47929d",
+        "name": "Enter the medical record ID",
+        "kind": "task",
+        "kind_label": "task",
+        "task_type": "abstract",
+        "event_definition": "none",
+        "marker": "none",
+        "attached_to": null,
+        "cancel_activity": true,
+        "lane": "System",
+        "pool": "General patient cashier"
+      },
+      "detail": "Enter the medical record ID: \"Cashier\" -> \"System\"",
+      "confidence": "high",
+      "needs_review": false,
+      "schema_version": "change-v1",
+      "change": {
+        "type": "MOVE_LANE",
+        "legacy_type": "CHANGE_SWIMLANE",
+        "category": 2,
+        "category_name": "Actors (lanes and pools)",
+        "element": "swimlane",
+        "before": {
+          "id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+          "name": "Enter the medical record ID",
+          "kind": "task",
+          "kind_label": "task",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "attached_to": null,
+          "cancel_activity": true,
+          "lane": "Cashier",
+          "pool": "General patient cashier"
+        },
+        "after": {
+          "id": "Id_cf86ec4e2b47929d",
+          "name": "Enter the medical record ID",
+          "kind": "task",
+          "kind_label": "task",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "attached_to": null,
+          "cancel_activity": true,
+          "lane": "System",
+          "pool": "General patient cashier"
+        },
+        "detail": "Enter the medical record ID: \"Cashier\" -> \"System\"",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [
+          {
+            "reference_node_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+            "variant_node_id": "Id_cf86ec4e2b47929d",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "exact normalised label",
+            "confidence": "high",
+            "needs_review": false
+          }
+        ],
+        "structural_context": [
+          {
+            "reference": {
+              "node_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+              "predecessor_ids": [
+                "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+              ],
+              "successor_ids": [
+                "Id_c9ee3cd8-78da-417a-9cf9-0edac7cbbf33"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_cf86ec4e2b47929d",
+              "predecessor_ids": [
+                "Id_afb8a55ab5d1d570"
+              ],
+              "successor_ids": [
+                "Id_9208b6617ddc01b4"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "matched_neighbors": [
+              {
+                "direction": "predecessor",
+                "reference_node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+                "variant_node_id": "Id_afb8a55ab5d1d570"
+              },
+              {
+                "direction": "successor",
+                "reference_node_id": "Id_c9ee3cd8-78da-417a-9cf9-0edac7cbbf33",
+                "variant_node_id": "Id_9208b6617ddc01b4"
+              }
+            ]
+          }
+        ],
+        "observations": [
+          {
+            "source": "alignment",
+            "description": "exact normalised label"
+          },
+          {
+            "source": "graph",
+            "description": "Direct predecessor and successor context for aligned nodes."
+          },
+          {
+            "source": "lane",
+            "description": "Enter the medical record ID: \"Cashier\" -> \"System\"",
+            "value": {
+              "before": {
+                "id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+                "name": "Enter the medical record ID",
+                "kind": "task",
+                "kind_label": "task",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "none",
+                "attached_to": null,
+                "cancel_activity": true,
+                "lane": "Cashier",
+                "pool": "General patient cashier"
+              },
+              "after": {
+                "id": "Id_cf86ec4e2b47929d",
+                "name": "Enter the medical record ID",
+                "kind": "task",
+                "kind_label": "task",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "none",
+                "attached_to": null,
+                "cancel_activity": true,
+                "lane": "System",
+                "pool": "General patient cashier"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "op": "FLOW_CONDITION_CHANGE",
+      "legacy_op": "FLOW_CONDITION_CHANGE",
+      "category": 3,
+      "category_name": "Sequence, flow, and branching",
+      "element": "flow",
+      "before": {
+        "condition": "",
+        "is_default": false,
+        "source": "<exclusive gateway (XOR)>",
+        "target": "Saves the Transaction",
+        "source_id": "Id_9cecd4c0-b94d-457c-99d3-52cc97ee020f",
+        "target_id": "Id_89298069-ad05-4a3d-983b-b4c085ac8852"
+      },
+      "after": {
+        "condition": "paymentStatus = 'Approved'",
+        "is_default": false,
+        "source": "<exclusive gateway (XOR)>",
+        "target": "Saves the Transaction",
+        "source_id": "Id_814874a8fe2330df",
+        "target_id": "Id_0e2c1001ae0d62a8"
+      },
+      "detail": "condition: \"\" -> \"paymentStatus = 'Approved'\"",
+      "confidence": "high",
+      "needs_review": false,
+      "schema_version": "change-v1",
+      "change": {
+        "type": "FLOW_CONDITION_CHANGE",
+        "legacy_type": "FLOW_CONDITION_CHANGE",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": {
+          "condition": "",
+          "is_default": false,
+          "source": "<exclusive gateway (XOR)>",
+          "target": "Saves the Transaction",
+          "source_id": "Id_9cecd4c0-b94d-457c-99d3-52cc97ee020f",
+          "target_id": "Id_89298069-ad05-4a3d-983b-b4c085ac8852"
+        },
+        "after": {
+          "condition": "paymentStatus = 'Approved'",
+          "is_default": false,
+          "source": "<exclusive gateway (XOR)>",
+          "target": "Saves the Transaction",
+          "source_id": "Id_814874a8fe2330df",
+          "target_id": "Id_0e2c1001ae0d62a8"
+        },
+        "detail": "condition: \"\" -> \"paymentStatus = 'Approved'\"",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [
+          {
+            "reference_node_id": "Id_9cecd4c0-b94d-457c-99d3-52cc97ee020f",
+            "variant_node_id": "Id_814874a8fe2330df",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "structural context 1.00, degree 1.00",
+            "confidence": "high",
+            "needs_review": false
+          },
+          {
+            "reference_node_id": "Id_89298069-ad05-4a3d-983b-b4c085ac8852",
+            "variant_node_id": "Id_0e2c1001ae0d62a8",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "exact normalised label",
+            "confidence": "high",
+            "needs_review": false
+          }
+        ],
+        "structural_context": [
+          {
+            "reference": {
+              "node_id": "Id_9cecd4c0-b94d-457c-99d3-52cc97ee020f",
+              "predecessor_ids": [
+                "Id_5a51b47a-2646-4727-bfe8-11cb6cf8135a"
+              ],
+              "successor_ids": [
+                "Id_89298069-ad05-4a3d-983b-b4c085ac8852",
+                "Id_5347b8df-2a52-44ed-9503-4f9b9d6a5243"
+              ],
+              "in_degree": 1,
+              "out_degree": 2
+            },
+            "variant": {
+              "node_id": "Id_814874a8fe2330df",
+              "predecessor_ids": [
+                "Id_b533d3152840770a"
+              ],
+              "successor_ids": [
+                "Id_0e2c1001ae0d62a8",
+                "Id_4beae3b7697601da"
+              ],
+              "in_degree": 1,
+              "out_degree": 2
+            },
+            "matched_neighbors": [
+              {
+                "direction": "predecessor",
+                "reference_node_id": "Id_5a51b47a-2646-4727-bfe8-11cb6cf8135a",
+                "variant_node_id": "Id_b533d3152840770a"
+              },
+              {
+                "direction": "successor",
+                "reference_node_id": "Id_89298069-ad05-4a3d-983b-b4c085ac8852",
+                "variant_node_id": "Id_0e2c1001ae0d62a8"
+              },
+              {
+                "direction": "successor",
+                "reference_node_id": "Id_5347b8df-2a52-44ed-9503-4f9b9d6a5243",
+                "variant_node_id": "Id_4beae3b7697601da"
+              }
+            ]
+          },
+          {
+            "reference": {
+              "node_id": "Id_89298069-ad05-4a3d-983b-b4c085ac8852",
+              "predecessor_ids": [
+                "Id_9cecd4c0-b94d-457c-99d3-52cc97ee020f"
+              ],
+              "successor_ids": [
+                "Id_691d30ec-9bd8-420f-afc5-26b933f76c01"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_0e2c1001ae0d62a8",
+              "predecessor_ids": [
+                "Id_814874a8fe2330df"
+              ],
+              "successor_ids": [
+                "Id_e471b64c315be574"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "matched_neighbors": [
+              {
+                "direction": "predecessor",
+                "reference_node_id": "Id_9cecd4c0-b94d-457c-99d3-52cc97ee020f",
+                "variant_node_id": "Id_814874a8fe2330df"
+              },
+              {
+                "direction": "successor",
+                "reference_node_id": "Id_691d30ec-9bd8-420f-afc5-26b933f76c01",
+                "variant_node_id": "Id_e471b64c315be574"
+              }
+            ]
+          }
+        ],
+        "observations": [
+          {
+            "source": "alignment",
+            "description": "structural context 1.00, degree 1.00"
+          },
+          {
+            "source": "alignment",
+            "description": "exact normalised label"
+          },
+          {
+            "source": "graph",
+            "description": "Direct predecessor and successor context for aligned nodes."
+          },
+          {
+            "source": "graph",
+            "description": "condition: \"\" -> \"paymentStatus = 'Approved'\"",
+            "value": {
+              "before": {
+                "condition": "",
+                "is_default": false,
+                "source": "<exclusive gateway (XOR)>",
+                "target": "Saves the Transaction",
+                "source_id": "Id_9cecd4c0-b94d-457c-99d3-52cc97ee020f",
+                "target_id": "Id_89298069-ad05-4a3d-983b-b4c085ac8852"
+              },
+              "after": {
+                "condition": "paymentStatus = 'Approved'",
+                "is_default": false,
+                "source": "<exclusive gateway (XOR)>",
+                "target": "Saves the Transaction",
+                "source_id": "Id_814874a8fe2330df",
+                "target_id": "Id_0e2c1001ae0d62a8"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "op": "INSERT_FLOW",
+      "legacy_op": "INSERT_FLOW",
+      "category": 3,
+      "category_name": "Sequence, flow, and branching",
+      "element": "flow",
+      "before": null,
+      "after": {
+        "source": "Reads the Patient and Registration Database",
+        "target": "Chooses the type of payment",
+        "source_id": "Id_9208b6617ddc01b4",
+        "target_id": "Id_8eafa80be592dd67"
+      },
+      "detail": "flow added (1x)",
+      "label": "unmatched",
+      "confidence": "high",
+      "needs_review": false,
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_FLOW",
+        "legacy_type": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Reads the Patient and Registration Database",
+          "target": "Chooses the type of payment",
+          "source_id": "Id_9208b6617ddc01b4",
+          "target_id": "Id_8eafa80be592dd67"
+        },
+        "detail": "flow added (1x)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [
+          {
+            "reference_node_id": "Id_c9ee3cd8-78da-417a-9cf9-0edac7cbbf33",
+            "variant_node_id": "Id_9208b6617ddc01b4",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "exact normalised label",
+            "confidence": "high",
+            "needs_review": false
+          },
+          {
+            "reference_node_id": "Id_467aec19-4802-4dfb-959a-96d262adf979",
+            "variant_node_id": "Id_8eafa80be592dd67",
+            "label": "identical",
+            "score": 1.0,
+            "reason": "exact normalised label",
+            "confidence": "high",
+            "needs_review": false
+          }
+        ],
+        "structural_context": [
+          {
+            "reference": {
+              "node_id": "Id_c9ee3cd8-78da-417a-9cf9-0edac7cbbf33",
+              "predecessor_ids": [
+                "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde"
+              ],
+              "successor_ids": [
+                "Id_259b95ad-426d-4d16-8f7b-6371212aaf57"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_9208b6617ddc01b4",
+              "predecessor_ids": [
+                "Id_cf86ec4e2b47929d"
+              ],
+              "successor_ids": [
+                "Id_8eafa80be592dd67"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "matched_neighbors": [
+              {
+                "direction": "predecessor",
+                "reference_node_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+                "variant_node_id": "Id_cf86ec4e2b47929d"
+              }
+            ]
+          },
+          {
+            "reference": {
+              "node_id": "Id_467aec19-4802-4dfb-959a-96d262adf979",
+              "predecessor_ids": [
+                "Id_259b95ad-426d-4d16-8f7b-6371212aaf57"
+              ],
+              "successor_ids": [
+                "Id_883fd3b8-cdea-4fa5-bf5a-c8924b712021"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "variant": {
+              "node_id": "Id_8eafa80be592dd67",
+              "predecessor_ids": [
+                "Id_9208b6617ddc01b4"
+              ],
+              "successor_ids": [
+                "Id_ba27afb758bb4650"
+              ],
+              "in_degree": 1,
+              "out_degree": 1
+            },
+            "matched_neighbors": [
+              {
+                "direction": "successor",
+                "reference_node_id": "Id_883fd3b8-cdea-4fa5-bf5a-c8924b712021",
+                "variant_node_id": "Id_ba27afb758bb4650"
+              }
+            ]
+          }
+        ],
+        "observations": [
+          {
+            "source": "alignment",
+            "description": "exact normalised label"
+          },
+          {
+            "source": "alignment",
+            "description": "exact normalised label"
+          },
+          {
+            "source": "graph",
+            "description": "Direct predecessor and successor context for aligned nodes."
+          },
+          {
+            "source": "graph",
+            "description": "flow added (1x)",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "Reads the Patient and Registration Database",
+                "target": "Chooses the type of payment",
+                "source_id": "Id_9208b6617ddc01b4",
+                "target_id": "Id_8eafa80be592dd67"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "ground_truth_operations": [
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "DELETE_NODE",
+        "legacy_type": "DELETE",
+        "category": 1,
+        "category_name": "Steps (tasks and events)",
+        "element": "node",
+        "before": {
+          "id": "Id_259b95ad-426d-4d16-8f7b-6371212aaf57",
+          "name": "Displays the query results",
+          "kind": "task",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "lane": "System",
+          "pool": "General patient cashier"
+        },
+        "after": null,
+        "detail": "removed task: Displays the query results",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "removed task: Displays the query results",
+            "value": {
+              "before": {
+                "id": "Id_259b95ad-426d-4d16-8f7b-6371212aaf57",
+                "name": "Displays the query results",
+                "kind": "task",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "none",
+                "lane": "System",
+                "pool": "General patient cashier"
+              },
+              "after": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "RENAME_NODE",
+        "legacy_type": "RENAME",
+        "category": 1,
+        "category_name": "Steps (tasks and events)",
+        "element": "node",
+        "before": {
+          "id": "Id_2235724b-6ca2-46d2-95a0-ab88837d316f",
+          "name": "Displays it to the table",
+          "kind": "task",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "lane": "System",
+          "pool": "General patient cashier"
+        },
+        "after": {
+          "id": "Id_f7499dbcc9931994",
+          "name": "Displays it to the table after verification",
+          "kind": "task",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "lane": "System",
+          "pool": "General patient cashier"
+        },
+        "detail": "\"Displays it to the table\" -> \"Displays it to the table after verification\" (synonym)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "synonym",
+        "subtype": "synonym",
+        "is_synonym": true,
+        "score": 0.88
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "\"Displays it to the table\" -> \"Displays it to the table after verification\" (synonym)",
+            "value": {
+              "before": {
+                "id": "Id_2235724b-6ca2-46d2-95a0-ab88837d316f",
+                "name": "Displays it to the table",
+                "kind": "task",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "none",
+                "lane": "System",
+                "pool": "General patient cashier"
+              },
+              "after": {
+                "id": "Id_f7499dbcc9931994",
+                "name": "Displays it to the table after verification",
+                "kind": "task",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "none",
+                "lane": "System",
+                "pool": "General patient cashier"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "MOVE_LANE",
+        "legacy_type": "CHANGE_SWIMLANE",
+        "category": 2,
+        "category_name": "Actors (lanes and pools)",
+        "element": "swimlane",
+        "before": {
+          "id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+          "name": "Enter the medical record ID",
+          "kind": "task",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "lane": "Cashier",
+          "pool": "General patient cashier"
+        },
+        "after": {
+          "id": "Id_cf86ec4e2b47929d",
+          "name": "Enter the medical record ID",
+          "kind": "task",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "lane": "System",
+          "pool": "General patient cashier"
+        },
+        "detail": "Enter the medical record ID: \"Cashier\" -> \"System\"",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "Enter the medical record ID: \"Cashier\" -> \"System\"",
+            "value": {
+              "before": {
+                "id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+                "name": "Enter the medical record ID",
+                "kind": "task",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "none",
+                "lane": "Cashier",
+                "pool": "General patient cashier"
+              },
+              "after": {
+                "id": "Id_cf86ec4e2b47929d",
+                "name": "Enter the medical record ID",
+                "kind": "task",
+                "task_type": "abstract",
+                "event_definition": "none",
+                "marker": "none",
+                "lane": "System",
+                "pool": "General patient cashier"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "FLOW_CONDITION_CHANGE",
+        "legacy_type": "FLOW_CONDITION_CHANGE",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": {
+          "source": "<exclusive gateway (XOR)>",
+          "target": "Saves the Transaction",
+          "source_id": "Id_9cecd4c0-b94d-457c-99d3-52cc97ee020f",
+          "target_id": "Id_89298069-ad05-4a3d-983b-b4c085ac8852",
+          "condition": "",
+          "is_default": false
+        },
+        "after": {
+          "source": "<exclusive gateway (XOR)>",
+          "target": "Saves the Transaction",
+          "source_id": "Id_814874a8fe2330df",
+          "target_id": "Id_0e2c1001ae0d62a8",
+          "condition": "paymentStatus = 'Approved'",
+          "is_default": false
+        },
+        "detail": "condition: \"\" -> \"paymentStatus = 'Approved'\"",
+        "confidence": "high",
+        "needs_review": false
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "condition: \"\" -> \"paymentStatus = 'Approved'\"",
+            "value": {
+              "before": {
+                "source": "<exclusive gateway (XOR)>",
+                "target": "Saves the Transaction",
+                "source_id": "Id_9cecd4c0-b94d-457c-99d3-52cc97ee020f",
+                "target_id": "Id_89298069-ad05-4a3d-983b-b4c085ac8852",
+                "condition": "",
+                "is_default": false
+              },
+              "after": {
+                "source": "<exclusive gateway (XOR)>",
+                "target": "Saves the Transaction",
+                "source_id": "Id_814874a8fe2330df",
+                "target_id": "Id_0e2c1001ae0d62a8",
+                "condition": "paymentStatus = 'Approved'",
+                "is_default": false
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "schema_version": "change-v1",
+      "change": {
+        "type": "INSERT_FLOW",
+        "legacy_type": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Reads the Patient and Registration Database",
+          "target": "Chooses the type of payment",
+          "source_id": "Id_9208b6617ddc01b4",
+          "target_id": "Id_8eafa80be592dd67",
+          "condition": "",
+          "is_default": false
+        },
+        "detail": "flow added from \"Reads the Patient and Registration Database\" to \"Chooses the type of payment\" (1x)",
+        "confidence": "high",
+        "needs_review": false,
+        "label": "unmatched"
+      },
+      "evidence": {
+        "alignment": [],
+        "structural_context": [],
+        "observations": [
+          {
+            "source": "operation",
+            "description": "flow added from \"Reads the Patient and Registration Database\" to \"Chooses the type of payment\" (1x)",
+            "value": {
+              "before": null,
+              "after": {
+                "source": "Reads the Patient and Registration Database",
+                "target": "Chooses the type of payment",
+                "source_id": "Id_9208b6617ddc01b4",
+                "target_id": "Id_8eafa80be592dd67",
+                "condition": "",
+                "is_default": false
+              }
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "comparison": {
+    "mode": "A",
+    "alignment_strategy": "hybrid",
+    "reference": {
+      "id": "Id_531812ec-35ec-47d2-9ab9-f583d13fc209",
+      "name": "reference_k4.bpmn",
+      "source": "C:\\Users\\User\\Documents\\Kuliah\\Semester 5\\Sistem Enterprise\\bpmndiff\\dataset\\synthetic_taxonomy\\58\\reference_k4.bpmn",
+      "format": "bpmn",
+      "pool": "General patient cashier",
+      "stats": {
+        "nodes": 23,
+        "edges": 24,
+        "tasks": 17,
+        "gateways": 4,
+        "events": 2,
+        "lanes": 2,
+        "message_flows": 0,
+        "data_elements": 14
+      }
+    },
+    "variant": {
+      "id": "Id_412ca560bddc73c1",
+      "name": "k4_newids.bpmn",
+      "source": "C:\\Users\\User\\Documents\\Kuliah\\Semester 5\\Sistem Enterprise\\bpmndiff\\dataset\\synthetic_taxonomy\\58\\k4_newids.bpmn",
+      "format": "bpmn",
+      "pool": "General patient cashier",
+      "stats": {
+        "nodes": 22,
+        "edges": 23,
+        "tasks": 16,
+        "gateways": 4,
+        "events": 2,
+        "lanes": 2,
+        "message_flows": 0,
+        "data_elements": 14
+      }
+    },
+    "alignment": {
+      "counts": {
+        "identical": 21,
+        "synonym": 1,
+        "meaning_changed": 0,
+        "unmatched": 1,
+        "matched": 22,
+        "needs_review": 0
+      },
+      "pairs": [
+        {
+          "a": "Adds it to the list",
+          "b": "Adds it to the list",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_b8597b55-b0fd-4a78-8049-693d8d2203c7",
+          "b_id": "Id_5a1dce55d965d934"
+        },
+        {
+          "a": "Chooses the type of payment",
+          "b": "Chooses the type of payment",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_467aec19-4802-4dfb-959a-96d262adf979",
+          "b_id": "Id_8eafa80be592dd67"
+        },
+        {
+          "a": "Displays a general patient payment form",
+          "b": "Displays a general patient payment form",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+          "b_id": "Id_afb8a55ab5d1d570"
+        },
+        {
+          "a": "Displays the price",
+          "b": "Displays the price",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_eb1c9f06-7a54-4aff-91bb-e0594c6b655a",
+          "b_id": "Id_93dd4b6b7430cc2a"
+        },
+        {
+          "a": "Enter the medical record ID",
+          "b": "Enter the medical record ID",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+          "b_id": "Id_cf86ec4e2b47929d"
+        },
+        {
+          "a": "Enters the transaction code, transaction type, quantity",
+          "b": "Enters the transaction code, transaction type, quantity",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_e024b86e-10e6-46f3-891a-4cf17601323b",
+          "b_id": "Id_75e4572495089f3d"
+        },
+        {
+          "a": "Prints the transaction to the printer",
+          "b": "Prints the transaction to the printer",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_691d30ec-9bd8-420f-afc5-26b933f76c01",
+          "b_id": "Id_e471b64c315be574"
+        },
+        {
+          "a": "Reads the Patient and Registration Database",
+          "b": "Reads the Patient and Registration Database",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_c9ee3cd8-78da-417a-9cf9-0edac7cbbf33",
+          "b_id": "Id_9208b6617ddc01b4"
+        },
+        {
+          "a": "Reads the Transaction Master database",
+          "b": "Reads the Transaction Master database",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_883fd3b8-cdea-4fa5-bf5a-c8924b712021",
+          "b_id": "Id_ba27afb758bb4650"
+        },
+        {
+          "a": "Saves the Transaction",
+          "b": "Saves the Transaction",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_5347b8df-2a52-44ed-9503-4f9b9d6a5243",
+          "b_id": "Id_4beae3b7697601da"
+        },
+        {
+          "a": "Saves the Transaction",
+          "b": "Saves the Transaction",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_89298069-ad05-4a3d-983b-b4c085ac8852",
+          "b_id": "Id_0e2c1001ae0d62a8"
+        },
+        {
+          "a": "Selects a save button",
+          "b": "Selects a save button",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_5a51b47a-2646-4727-bfe8-11cb6cf8135a",
+          "b_id": "Id_b533d3152840770a"
+        },
+        {
+          "a": "Selects an add button",
+          "b": "Selects an add button",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_65aaccf1-8026-4183-bb2c-7a5746f87b67",
+          "b_id": "Id_c233fcf941423aef"
+        },
+        {
+          "a": "Wants to make a general patient payment",
+          "b": "Wants to make a general patient payment",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "exact normalised label",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_8d8ff637-b07c-4252-a38a-d6864657c6a7",
+          "b_id": "Id_41ea732b70269140"
+        },
+        {
+          "a": "Displays it to the table",
+          "b": "Displays it to the table after verification",
+          "label": "synonym",
+          "score": 0.88,
+          "reason": "token overlap 0.67, string 0.91, sequence 0.72",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_2235724b-6ca2-46d2-95a0-ab88837d316f",
+          "b_id": "Id_f7499dbcc9931994"
+        },
+        {
+          "a": "<exclusive gateway (XOR)>",
+          "b": "<exclusive gateway (XOR)>",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "structural context 1.00, degree 1.00",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_05603d03-8106-47d8-a069-8e37915278b5",
+          "b_id": "Id_edfe7bcd57952f2a"
+        },
+        {
+          "a": "<exclusive gateway (XOR)>",
+          "b": "<exclusive gateway (XOR)>",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "structural context 1.00, degree 1.00",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_6bc7314b-ee04-4f16-af27-1f79dcebf3d1",
+          "b_id": "Id_52d9f6f841b92f1d"
+        },
+        {
+          "a": "<start event>",
+          "b": "<start event>",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "structural context 1.00, degree 1.00",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_92cb515c-ae81-4364-a587-772f1bcc50f5",
+          "b_id": "Id_5808eb9d2ca1aecd"
+        },
+        {
+          "a": "<exclusive gateway (XOR)>",
+          "b": "<exclusive gateway (XOR)>",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "structural context 1.00, degree 1.00",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_9cecd4c0-b94d-457c-99d3-52cc97ee020f",
+          "b_id": "Id_814874a8fe2330df"
+        },
+        {
+          "a": "<exclusive gateway (XOR)>",
+          "b": "<exclusive gateway (XOR)>",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "structural context 1.00, degree 1.00",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_e06571e0-a23d-405d-9bde-427856a91d60",
+          "b_id": "Id_341e31c194690801"
+        },
+        {
+          "a": "<end event>",
+          "b": "<end event>",
+          "label": "identical",
+          "score": 0.38,
+          "reason": "structural context 0.00, degree 1.00",
+          "confidence": "medium",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_b210868a-cf5c-4157-b86e-b21d426d3851",
+          "b_id": "Id_6dc9ed38f881128b"
+        },
+        {
+          "a": "Invisible Task",
+          "b": "Invisible Task",
+          "label": "identical",
+          "score": 1.0,
+          "reason": "structural context 1.00, degree 1.00",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_ee3de915-745e-439b-bb67-c19333dfb907",
+          "b_id": "Id_939841070adc33e1"
+        },
+        {
+          "a": "Displays the query results",
+          "b": null,
+          "label": "unmatched",
+          "score": 0.0,
+          "reason": "",
+          "confidence": "high",
+          "needs_review": false,
+          "llm_reason": "",
+          "a_id": "Id_259b95ad-426d-4d16-8f7b-6371212aaf57"
+        }
+      ]
+    },
+    "change_schema_version": "change-v1",
+    "operations": [
+      {
+        "op": "DELETE_NODE",
+        "legacy_op": "DELETE",
+        "category": 1,
+        "category_name": "Steps (tasks and events)",
+        "element": "node",
+        "before": {
+          "id": "Id_259b95ad-426d-4d16-8f7b-6371212aaf57",
+          "name": "Displays the query results",
+          "kind": "task",
+          "kind_label": "task",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "attached_to": null,
+          "cancel_activity": true,
+          "lane": "System",
+          "pool": "General patient cashier"
+        },
+        "after": null,
+        "detail": "removed task",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false,
+        "schema_version": "change-v1",
+        "change": {
+          "type": "DELETE_NODE",
+          "legacy_type": "DELETE",
+          "category": 1,
+          "category_name": "Steps (tasks and events)",
+          "element": "node",
+          "before": {
+            "id": "Id_259b95ad-426d-4d16-8f7b-6371212aaf57",
+            "name": "Displays the query results",
+            "kind": "task",
+            "kind_label": "task",
+            "task_type": "abstract",
+            "event_definition": "none",
+            "marker": "none",
+            "attached_to": null,
+            "cancel_activity": true,
+            "lane": "System",
+            "pool": "General patient cashier"
+          },
+          "after": null,
+          "detail": "removed task",
+          "label": "unmatched",
+          "confidence": "high",
+          "needs_review": false
+        },
+        "evidence": {
+          "alignment": [
+            {
+              "reference_node_id": "Id_259b95ad-426d-4d16-8f7b-6371212aaf57",
+              "variant_node_id": null,
+              "label": "unmatched",
+              "score": 0.0,
+              "reason": "",
+              "confidence": "high",
+              "needs_review": false
+            }
+          ],
+          "structural_context": [
+            {
+              "reference": {
+                "node_id": "Id_259b95ad-426d-4d16-8f7b-6371212aaf57",
+                "predecessor_ids": [
+                  "Id_c9ee3cd8-78da-417a-9cf9-0edac7cbbf33"
+                ],
+                "successor_ids": [
+                  "Id_467aec19-4802-4dfb-959a-96d262adf979"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": null,
+              "matched_neighbors": []
+            }
+          ],
+          "observations": [
+            {
+              "source": "alignment",
+              "description": "Alignment label: unmatched."
+            },
+            {
+              "source": "graph",
+              "description": "Direct predecessor and successor context for aligned nodes."
+            },
+            {
+              "source": "operation",
+              "description": "removed task",
+              "value": {
+                "before": {
+                  "id": "Id_259b95ad-426d-4d16-8f7b-6371212aaf57",
+                  "name": "Displays the query results",
+                  "kind": "task",
+                  "kind_label": "task",
+                  "task_type": "abstract",
+                  "event_definition": "none",
+                  "marker": "none",
+                  "attached_to": null,
+                  "cancel_activity": true,
+                  "lane": "System",
+                  "pool": "General patient cashier"
+                },
+                "after": null
+              }
+            }
+          ]
+        }
+      },
+      {
+        "op": "RENAME_NODE",
+        "legacy_op": "RENAME",
+        "category": 1,
+        "category_name": "Steps (tasks and events)",
+        "element": "node",
+        "before": {
+          "id": "Id_2235724b-6ca2-46d2-95a0-ab88837d316f",
+          "name": "Displays it to the table",
+          "kind": "task",
+          "kind_label": "task",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "attached_to": null,
+          "cancel_activity": true,
+          "lane": "System",
+          "pool": "General patient cashier"
+        },
+        "after": {
+          "id": "Id_f7499dbcc9931994",
+          "name": "Displays it to the table after verification",
+          "kind": "task",
+          "kind_label": "task",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "attached_to": null,
+          "cancel_activity": true,
+          "lane": "System",
+          "pool": "General patient cashier"
+        },
+        "detail": "\"Displays it to the table\" -> \"Displays it to the table after verification\" (synonym)",
+        "label": "synonym",
+        "is_synonym": true,
+        "subtype": "synonym",
+        "score": 0.88,
+        "confidence": "high",
+        "needs_review": false,
+        "schema_version": "change-v1",
+        "change": {
+          "type": "RENAME_NODE",
+          "legacy_type": "RENAME",
+          "category": 1,
+          "category_name": "Steps (tasks and events)",
+          "element": "node",
+          "before": {
+            "id": "Id_2235724b-6ca2-46d2-95a0-ab88837d316f",
+            "name": "Displays it to the table",
+            "kind": "task",
+            "kind_label": "task",
+            "task_type": "abstract",
+            "event_definition": "none",
+            "marker": "none",
+            "attached_to": null,
+            "cancel_activity": true,
+            "lane": "System",
+            "pool": "General patient cashier"
+          },
+          "after": {
+            "id": "Id_f7499dbcc9931994",
+            "name": "Displays it to the table after verification",
+            "kind": "task",
+            "kind_label": "task",
+            "task_type": "abstract",
+            "event_definition": "none",
+            "marker": "none",
+            "attached_to": null,
+            "cancel_activity": true,
+            "lane": "System",
+            "pool": "General patient cashier"
+          },
+          "detail": "\"Displays it to the table\" -> \"Displays it to the table after verification\" (synonym)",
+          "label": "synonym",
+          "subtype": "synonym",
+          "is_synonym": true,
+          "score": 0.88,
+          "confidence": "high",
+          "needs_review": false
+        },
+        "evidence": {
+          "alignment": [
+            {
+              "reference_node_id": "Id_2235724b-6ca2-46d2-95a0-ab88837d316f",
+              "variant_node_id": "Id_f7499dbcc9931994",
+              "label": "synonym",
+              "score": 0.88,
+              "reason": "token overlap 0.67, string 0.91, sequence 0.72",
+              "confidence": "high",
+              "needs_review": false
+            }
+          ],
+          "structural_context": [
+            {
+              "reference": {
+                "node_id": "Id_2235724b-6ca2-46d2-95a0-ab88837d316f",
+                "predecessor_ids": [
+                  "Id_b8597b55-b0fd-4a78-8049-693d8d2203c7"
+                ],
+                "successor_ids": [
+                  "Id_65aaccf1-8026-4183-bb2c-7a5746f87b67"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_f7499dbcc9931994",
+                "predecessor_ids": [
+                  "Id_5a1dce55d965d934"
+                ],
+                "successor_ids": [
+                  "Id_c233fcf941423aef"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "matched_neighbors": [
+                {
+                  "direction": "predecessor",
+                  "reference_node_id": "Id_b8597b55-b0fd-4a78-8049-693d8d2203c7",
+                  "variant_node_id": "Id_5a1dce55d965d934"
+                },
+                {
+                  "direction": "successor",
+                  "reference_node_id": "Id_65aaccf1-8026-4183-bb2c-7a5746f87b67",
+                  "variant_node_id": "Id_c233fcf941423aef"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            {
+              "source": "alignment",
+              "description": "token overlap 0.67, string 0.91, sequence 0.72"
+            },
+            {
+              "source": "graph",
+              "description": "Direct predecessor and successor context for aligned nodes."
+            },
+            {
+              "source": "attribute",
+              "description": "\"Displays it to the table\" -> \"Displays it to the table after verification\" (synonym)",
+              "value": {
+                "before": {
+                  "id": "Id_2235724b-6ca2-46d2-95a0-ab88837d316f",
+                  "name": "Displays it to the table",
+                  "kind": "task",
+                  "kind_label": "task",
+                  "task_type": "abstract",
+                  "event_definition": "none",
+                  "marker": "none",
+                  "attached_to": null,
+                  "cancel_activity": true,
+                  "lane": "System",
+                  "pool": "General patient cashier"
+                },
+                "after": {
+                  "id": "Id_f7499dbcc9931994",
+                  "name": "Displays it to the table after verification",
+                  "kind": "task",
+                  "kind_label": "task",
+                  "task_type": "abstract",
+                  "event_definition": "none",
+                  "marker": "none",
+                  "attached_to": null,
+                  "cancel_activity": true,
+                  "lane": "System",
+                  "pool": "General patient cashier"
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "op": "MOVE_LANE",
+        "legacy_op": "CHANGE_SWIMLANE",
+        "category": 2,
+        "category_name": "Actors (lanes and pools)",
+        "element": "swimlane",
+        "before": {
+          "id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+          "name": "Enter the medical record ID",
+          "kind": "task",
+          "kind_label": "task",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "attached_to": null,
+          "cancel_activity": true,
+          "lane": "Cashier",
+          "pool": "General patient cashier"
+        },
+        "after": {
+          "id": "Id_cf86ec4e2b47929d",
+          "name": "Enter the medical record ID",
+          "kind": "task",
+          "kind_label": "task",
+          "task_type": "abstract",
+          "event_definition": "none",
+          "marker": "none",
+          "attached_to": null,
+          "cancel_activity": true,
+          "lane": "System",
+          "pool": "General patient cashier"
+        },
+        "detail": "Enter the medical record ID: \"Cashier\" -> \"System\"",
+        "confidence": "high",
+        "needs_review": false,
+        "schema_version": "change-v1",
+        "change": {
+          "type": "MOVE_LANE",
+          "legacy_type": "CHANGE_SWIMLANE",
+          "category": 2,
+          "category_name": "Actors (lanes and pools)",
+          "element": "swimlane",
+          "before": {
+            "id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+            "name": "Enter the medical record ID",
+            "kind": "task",
+            "kind_label": "task",
+            "task_type": "abstract",
+            "event_definition": "none",
+            "marker": "none",
+            "attached_to": null,
+            "cancel_activity": true,
+            "lane": "Cashier",
+            "pool": "General patient cashier"
+          },
+          "after": {
+            "id": "Id_cf86ec4e2b47929d",
+            "name": "Enter the medical record ID",
+            "kind": "task",
+            "kind_label": "task",
+            "task_type": "abstract",
+            "event_definition": "none",
+            "marker": "none",
+            "attached_to": null,
+            "cancel_activity": true,
+            "lane": "System",
+            "pool": "General patient cashier"
+          },
+          "detail": "Enter the medical record ID: \"Cashier\" -> \"System\"",
+          "confidence": "high",
+          "needs_review": false
+        },
+        "evidence": {
+          "alignment": [
+            {
+              "reference_node_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+              "variant_node_id": "Id_cf86ec4e2b47929d",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "exact normalised label",
+              "confidence": "high",
+              "needs_review": false
+            }
+          ],
+          "structural_context": [
+            {
+              "reference": {
+                "node_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+                "predecessor_ids": [
+                  "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646"
+                ],
+                "successor_ids": [
+                  "Id_c9ee3cd8-78da-417a-9cf9-0edac7cbbf33"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_cf86ec4e2b47929d",
+                "predecessor_ids": [
+                  "Id_afb8a55ab5d1d570"
+                ],
+                "successor_ids": [
+                  "Id_9208b6617ddc01b4"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "matched_neighbors": [
+                {
+                  "direction": "predecessor",
+                  "reference_node_id": "Id_baf5345e-3bb0-4235-bb5f-c58fa8217646",
+                  "variant_node_id": "Id_afb8a55ab5d1d570"
+                },
+                {
+                  "direction": "successor",
+                  "reference_node_id": "Id_c9ee3cd8-78da-417a-9cf9-0edac7cbbf33",
+                  "variant_node_id": "Id_9208b6617ddc01b4"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            {
+              "source": "alignment",
+              "description": "exact normalised label"
+            },
+            {
+              "source": "graph",
+              "description": "Direct predecessor and successor context for aligned nodes."
+            },
+            {
+              "source": "lane",
+              "description": "Enter the medical record ID: \"Cashier\" -> \"System\"",
+              "value": {
+                "before": {
+                  "id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+                  "name": "Enter the medical record ID",
+                  "kind": "task",
+                  "kind_label": "task",
+                  "task_type": "abstract",
+                  "event_definition": "none",
+                  "marker": "none",
+                  "attached_to": null,
+                  "cancel_activity": true,
+                  "lane": "Cashier",
+                  "pool": "General patient cashier"
+                },
+                "after": {
+                  "id": "Id_cf86ec4e2b47929d",
+                  "name": "Enter the medical record ID",
+                  "kind": "task",
+                  "kind_label": "task",
+                  "task_type": "abstract",
+                  "event_definition": "none",
+                  "marker": "none",
+                  "attached_to": null,
+                  "cancel_activity": true,
+                  "lane": "System",
+                  "pool": "General patient cashier"
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "op": "FLOW_CONDITION_CHANGE",
+        "legacy_op": "FLOW_CONDITION_CHANGE",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": {
+          "condition": "",
+          "is_default": false,
+          "source": "<exclusive gateway (XOR)>",
+          "target": "Saves the Transaction",
+          "source_id": "Id_9cecd4c0-b94d-457c-99d3-52cc97ee020f",
+          "target_id": "Id_89298069-ad05-4a3d-983b-b4c085ac8852"
+        },
+        "after": {
+          "condition": "paymentStatus = 'Approved'",
+          "is_default": false,
+          "source": "<exclusive gateway (XOR)>",
+          "target": "Saves the Transaction",
+          "source_id": "Id_814874a8fe2330df",
+          "target_id": "Id_0e2c1001ae0d62a8"
+        },
+        "detail": "condition: \"\" -> \"paymentStatus = 'Approved'\"",
+        "confidence": "high",
+        "needs_review": false,
+        "schema_version": "change-v1",
+        "change": {
+          "type": "FLOW_CONDITION_CHANGE",
+          "legacy_type": "FLOW_CONDITION_CHANGE",
+          "category": 3,
+          "category_name": "Sequence, flow, and branching",
+          "element": "flow",
+          "before": {
+            "condition": "",
+            "is_default": false,
+            "source": "<exclusive gateway (XOR)>",
+            "target": "Saves the Transaction",
+            "source_id": "Id_9cecd4c0-b94d-457c-99d3-52cc97ee020f",
+            "target_id": "Id_89298069-ad05-4a3d-983b-b4c085ac8852"
+          },
+          "after": {
+            "condition": "paymentStatus = 'Approved'",
+            "is_default": false,
+            "source": "<exclusive gateway (XOR)>",
+            "target": "Saves the Transaction",
+            "source_id": "Id_814874a8fe2330df",
+            "target_id": "Id_0e2c1001ae0d62a8"
+          },
+          "detail": "condition: \"\" -> \"paymentStatus = 'Approved'\"",
+          "confidence": "high",
+          "needs_review": false
+        },
+        "evidence": {
+          "alignment": [
+            {
+              "reference_node_id": "Id_9cecd4c0-b94d-457c-99d3-52cc97ee020f",
+              "variant_node_id": "Id_814874a8fe2330df",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "structural context 1.00, degree 1.00",
+              "confidence": "high",
+              "needs_review": false
+            },
+            {
+              "reference_node_id": "Id_89298069-ad05-4a3d-983b-b4c085ac8852",
+              "variant_node_id": "Id_0e2c1001ae0d62a8",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "exact normalised label",
+              "confidence": "high",
+              "needs_review": false
+            }
+          ],
+          "structural_context": [
+            {
+              "reference": {
+                "node_id": "Id_9cecd4c0-b94d-457c-99d3-52cc97ee020f",
+                "predecessor_ids": [
+                  "Id_5a51b47a-2646-4727-bfe8-11cb6cf8135a"
+                ],
+                "successor_ids": [
+                  "Id_89298069-ad05-4a3d-983b-b4c085ac8852",
+                  "Id_5347b8df-2a52-44ed-9503-4f9b9d6a5243"
+                ],
+                "in_degree": 1,
+                "out_degree": 2
+              },
+              "variant": {
+                "node_id": "Id_814874a8fe2330df",
+                "predecessor_ids": [
+                  "Id_b533d3152840770a"
+                ],
+                "successor_ids": [
+                  "Id_0e2c1001ae0d62a8",
+                  "Id_4beae3b7697601da"
+                ],
+                "in_degree": 1,
+                "out_degree": 2
+              },
+              "matched_neighbors": [
+                {
+                  "direction": "predecessor",
+                  "reference_node_id": "Id_5a51b47a-2646-4727-bfe8-11cb6cf8135a",
+                  "variant_node_id": "Id_b533d3152840770a"
+                },
+                {
+                  "direction": "successor",
+                  "reference_node_id": "Id_89298069-ad05-4a3d-983b-b4c085ac8852",
+                  "variant_node_id": "Id_0e2c1001ae0d62a8"
+                },
+                {
+                  "direction": "successor",
+                  "reference_node_id": "Id_5347b8df-2a52-44ed-9503-4f9b9d6a5243",
+                  "variant_node_id": "Id_4beae3b7697601da"
+                }
+              ]
+            },
+            {
+              "reference": {
+                "node_id": "Id_89298069-ad05-4a3d-983b-b4c085ac8852",
+                "predecessor_ids": [
+                  "Id_9cecd4c0-b94d-457c-99d3-52cc97ee020f"
+                ],
+                "successor_ids": [
+                  "Id_691d30ec-9bd8-420f-afc5-26b933f76c01"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_0e2c1001ae0d62a8",
+                "predecessor_ids": [
+                  "Id_814874a8fe2330df"
+                ],
+                "successor_ids": [
+                  "Id_e471b64c315be574"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "matched_neighbors": [
+                {
+                  "direction": "predecessor",
+                  "reference_node_id": "Id_9cecd4c0-b94d-457c-99d3-52cc97ee020f",
+                  "variant_node_id": "Id_814874a8fe2330df"
+                },
+                {
+                  "direction": "successor",
+                  "reference_node_id": "Id_691d30ec-9bd8-420f-afc5-26b933f76c01",
+                  "variant_node_id": "Id_e471b64c315be574"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            {
+              "source": "alignment",
+              "description": "structural context 1.00, degree 1.00"
+            },
+            {
+              "source": "alignment",
+              "description": "exact normalised label"
+            },
+            {
+              "source": "graph",
+              "description": "Direct predecessor and successor context for aligned nodes."
+            },
+            {
+              "source": "graph",
+              "description": "condition: \"\" -> \"paymentStatus = 'Approved'\"",
+              "value": {
+                "before": {
+                  "condition": "",
+                  "is_default": false,
+                  "source": "<exclusive gateway (XOR)>",
+                  "target": "Saves the Transaction",
+                  "source_id": "Id_9cecd4c0-b94d-457c-99d3-52cc97ee020f",
+                  "target_id": "Id_89298069-ad05-4a3d-983b-b4c085ac8852"
+                },
+                "after": {
+                  "condition": "paymentStatus = 'Approved'",
+                  "is_default": false,
+                  "source": "<exclusive gateway (XOR)>",
+                  "target": "Saves the Transaction",
+                  "source_id": "Id_814874a8fe2330df",
+                  "target_id": "Id_0e2c1001ae0d62a8"
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "op": "INSERT_FLOW",
+        "legacy_op": "INSERT_FLOW",
+        "category": 3,
+        "category_name": "Sequence, flow, and branching",
+        "element": "flow",
+        "before": null,
+        "after": {
+          "source": "Reads the Patient and Registration Database",
+          "target": "Chooses the type of payment",
+          "source_id": "Id_9208b6617ddc01b4",
+          "target_id": "Id_8eafa80be592dd67"
+        },
+        "detail": "flow added (1x)",
+        "label": "unmatched",
+        "confidence": "high",
+        "needs_review": false,
+        "schema_version": "change-v1",
+        "change": {
+          "type": "INSERT_FLOW",
+          "legacy_type": "INSERT_FLOW",
+          "category": 3,
+          "category_name": "Sequence, flow, and branching",
+          "element": "flow",
+          "before": null,
+          "after": {
+            "source": "Reads the Patient and Registration Database",
+            "target": "Chooses the type of payment",
+            "source_id": "Id_9208b6617ddc01b4",
+            "target_id": "Id_8eafa80be592dd67"
+          },
+          "detail": "flow added (1x)",
+          "label": "unmatched",
+          "confidence": "high",
+          "needs_review": false
+        },
+        "evidence": {
+          "alignment": [
+            {
+              "reference_node_id": "Id_c9ee3cd8-78da-417a-9cf9-0edac7cbbf33",
+              "variant_node_id": "Id_9208b6617ddc01b4",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "exact normalised label",
+              "confidence": "high",
+              "needs_review": false
+            },
+            {
+              "reference_node_id": "Id_467aec19-4802-4dfb-959a-96d262adf979",
+              "variant_node_id": "Id_8eafa80be592dd67",
+              "label": "identical",
+              "score": 1.0,
+              "reason": "exact normalised label",
+              "confidence": "high",
+              "needs_review": false
+            }
+          ],
+          "structural_context": [
+            {
+              "reference": {
+                "node_id": "Id_c9ee3cd8-78da-417a-9cf9-0edac7cbbf33",
+                "predecessor_ids": [
+                  "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde"
+                ],
+                "successor_ids": [
+                  "Id_259b95ad-426d-4d16-8f7b-6371212aaf57"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_9208b6617ddc01b4",
+                "predecessor_ids": [
+                  "Id_cf86ec4e2b47929d"
+                ],
+                "successor_ids": [
+                  "Id_8eafa80be592dd67"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "matched_neighbors": [
+                {
+                  "direction": "predecessor",
+                  "reference_node_id": "Id_0a7a1082-affb-4bc8-bfb1-91f073d72dde",
+                  "variant_node_id": "Id_cf86ec4e2b47929d"
+                }
+              ]
+            },
+            {
+              "reference": {
+                "node_id": "Id_467aec19-4802-4dfb-959a-96d262adf979",
+                "predecessor_ids": [
+                  "Id_259b95ad-426d-4d16-8f7b-6371212aaf57"
+                ],
+                "successor_ids": [
+                  "Id_883fd3b8-cdea-4fa5-bf5a-c8924b712021"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "variant": {
+                "node_id": "Id_8eafa80be592dd67",
+                "predecessor_ids": [
+                  "Id_9208b6617ddc01b4"
+                ],
+                "successor_ids": [
+                  "Id_ba27afb758bb4650"
+                ],
+                "in_degree": 1,
+                "out_degree": 1
+              },
+              "matched_neighbors": [
+                {
+                  "direction": "successor",
+                  "reference_node_id": "Id_883fd3b8-cdea-4fa5-bf5a-c8924b712021",
+                  "variant_node_id": "Id_ba27afb758bb4650"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            {
+              "source": "alignment",
+              "description": "exact normalised label"
+            },
+            {
+              "source": "alignment",
+              "description": "exact normalised label"
+            },
+            {
+              "source": "graph",
+              "description": "Direct predecessor and successor context for aligned nodes."
+            },
+            {
+              "source": "graph",
+              "description": "flow added (1x)",
+              "value": {
+                "before": null,
+                "after": {
+                  "source": "Reads the Patient and Registration Database",
+                  "target": "Chooses the type of payment",
+                  "source_id": "Id_9208b6617ddc01b4",
+                  "target_id": "Id_8eafa80be592dd67"
+                }
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "behavior": {
+      "equivalent": false,
+      "inconclusive": false,
+      "method": "trace_equivalence (tau-closure + subset construction)",
+      "counterexample": {
+        "direction": "variant_only",
+        "trace": [
+          "Wants to make a general patient payment",
+          "Displays a general patient payment form",
+          "Enter the medical record ID",
+          "Reads the Patient and Registration Database",
+          "Chooses the type of payment",
+          "Reads the Transaction Master database",
+          "Enters the transaction code, transaction type, quantity",
+          "Displays the price",
+          "Adds it to the list",
+          "Displays it to the table",
+          "Selects an add button",
+          "Selects a save button",
+          "Saves the Transaction"
+        ],
+        "detail": "only this model can execute the differing task and still complete"
+      },
+      "dfa_states": {
+        "reference": 16,
+        "variant": 15
+      },
+      "truncated": false,
+      "reference_lts": {
+        "states": 24,
+        "transitions": 25,
+        "final_states": 1,
+        "deadlock_states": 0,
+        "truncated": false
+      },
+      "variant_lts": {
+        "states": 23,
+        "transitions": 24,
+        "final_states": 1,
+        "deadlock_states": 0,
+        "truncated": false
+      },
+      "trace_samples": {
+        "reference": {
+          "count": 0,
+          "traces": [],
+          "truncated": true
+        },
+        "variant": {
+          "count": 0,
+          "traces": [],
+          "truncated": true
+        }
+      }
+    },
+    "fragments": {
+      "count": 69,
+      "affected": [
+        {
+          "id": "R12",
+          "entry": "Reads the Patient and Registration Database",
+          "exit": "Chooses the type of payment",
+          "size": 3,
+          "nodes": [
+            "Displays the query results",
+            "Chooses the type of payment",
+            "Reads the Patient and Registration Database"
+          ],
+          "node_ids": [
+            "Id_259b95ad-426d-4d16-8f7b-6371212aaf57",
+            "Id_467aec19-4802-4dfb-959a-96d262adf979",
+            "Id_c9ee3cd8-78da-417a-9cf9-0edac7cbbf33"
+          ],
+          "status": "checked",
+          "equivalent": false,
+          "method": "trace_equivalence (tau-closure + subset construction)",
+          "counterexample": {
+            "direction": "variant_only",
+            "trace": [
+              "Reads the Patient and Registration Database",
+              "Chooses the type of payment"
+            ],
+            "detail": "only this model can execute the differing task and still complete"
+          },
+          "states": {
+            "reference": 4,
+            "variant": 3
+          }
+        },
+        {
+          "id": "R23",
+          "entry": "<exclusive gateway (XOR)>",
+          "exit": "<exclusive gateway (XOR)>",
+          "size": 5,
+          "nodes": [
+            "Saves the Transaction",
+            "Prints the transaction to the printer",
+            "Saves the Transaction",
+            "<exclusive gateway (XOR)>",
+            "<exclusive gateway (XOR)>"
+          ],
+          "node_ids": [
+            "Id_5347b8df-2a52-44ed-9503-4f9b9d6a5243",
+            "Id_691d30ec-9bd8-420f-afc5-26b933f76c01",
+            "Id_89298069-ad05-4a3d-983b-b4c085ac8852",
+            "Id_9cecd4c0-b94d-457c-99d3-52cc97ee020f",
+            "Id_e06571e0-a23d-405d-9bde-427856a91d60"
+          ],
+          "status": "checked",
+          "equivalent": true,
+          "method": "trace_equivalence (tau-closure + subset construction)",
+          "counterexample": null,
+          "states": {
+            "reference": 6,
+            "variant": 6
+          }
+        },
+        {
+          "id": "R32",
+          "entry": "<exclusive gateway (XOR)>",
+          "exit": "<exclusive gateway (XOR)>",
+          "size": 8,
+          "nodes": [
+            "<exclusive gateway (XOR)>",
+            "Displays it to the table",
+            "Selects an add button",
+            "<exclusive gateway (XOR)>",
+            "Adds it to the list",
+            "Enters the transaction code, transaction type, quantity",
+            "Displays the price",
+            "Invisible Task"
+          ],
+          "node_ids": [
+            "Id_05603d03-8106-47d8-a069-8e37915278b5",
+            "Id_2235724b-6ca2-46d2-95a0-ab88837d316f",
+            "Id_65aaccf1-8026-4183-bb2c-7a5746f87b67",
+            "Id_6bc7314b-ee04-4f16-af27-1f79dcebf3d1",
+            "Id_b8597b55-b0fd-4a78-8049-693d8d2203c7",
+            "Id_e024b86e-10e6-46f3-891a-4cf17601323b",
+            "Id_eb1c9f06-7a54-4aff-91bb-e0594c6b655a",
+            "Id_ee3de915-745e-439b-bb67-c19333dfb907"
+          ],
+          "status": "skipped",
+          "reason": "fragment has no entry point"
+        }
+      ]
+    },
+    "fusion": {
+      "overall": "behavioral_change",
+      "needs_review": false,
+      "element_verdicts": [
+        {
+          "a": "Adds it to the list",
+          "b": "Adds it to the list",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Chooses the type of payment",
+          "b": "Chooses the type of payment",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Displays a general patient payment form",
+          "b": "Displays a general patient payment form",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Displays the price",
+          "b": "Displays the price",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Enter the medical record ID",
+          "b": "Enter the medical record ID",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Enters the transaction code, transaction type, quantity",
+          "b": "Enters the transaction code, transaction type, quantity",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Prints the transaction to the printer",
+          "b": "Prints the transaction to the printer",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Reads the Patient and Registration Database",
+          "b": "Reads the Patient and Registration Database",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Reads the Transaction Master database",
+          "b": "Reads the Transaction Master database",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Saves the Transaction",
+          "b": "Saves the Transaction",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Saves the Transaction",
+          "b": "Saves the Transaction",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Selects a save button",
+          "b": "Selects a save button",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Selects an add button",
+          "b": "Selects an add button",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Wants to make a general patient payment",
+          "b": "Wants to make a general patient payment",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Displays it to the table",
+          "b": "Displays it to the table after verification",
+          "label": "synonym",
+          "verdict": "behavioral_change",
+          "behaviour_scope": "whole-model",
+          "equivalent": false,
+          "needs_review": false
+        },
+        {
+          "a": "<exclusive gateway (XOR)>",
+          "b": "<exclusive gateway (XOR)>",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "<exclusive gateway (XOR)>",
+          "b": "<exclusive gateway (XOR)>",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "<start event>",
+          "b": "<start event>",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "<exclusive gateway (XOR)>",
+          "b": "<exclusive gateway (XOR)>",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "<exclusive gateway (XOR)>",
+          "b": "<exclusive gateway (XOR)>",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "<end event>",
+          "b": "<end event>",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Invisible Task",
+          "b": "Invisible Task",
+          "label": "identical",
+          "verdict": "unchanged",
+          "behaviour_scope": "unchanged",
+          "equivalent": true,
+          "needs_review": false
+        },
+        {
+          "a": "Displays the query results",
+          "b": null,
+          "label": "unmatched",
+          "verdict": "structural_change",
+          "behaviour_scope": "element",
+          "equivalent": false,
+          "needs_review": false
+        }
+      ],
+      "verdict_counts": {
+        "unchanged": 21,
+        "behavioral_change": 1,
+        "structural_change": 1
+      },
+      "operation_counts": {
+        "DELETE_NODE": 1,
+        "RENAME_NODE": 1,
+        "MOVE_LANE": 1,
+        "FLOW_CONDITION_CHANGE": 1,
+        "INSERT_FLOW": 1
+      },
+      "legacy_operation_counts": {
+        "DELETE": 1,
+        "RENAME": 1,
+        "CHANGE_SWIMLANE": 1,
+        "FLOW_CONDITION_CHANGE": 1,
+        "INSERT_FLOW": 1
+      }
+    }
+  }
+}
